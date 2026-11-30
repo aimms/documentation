@@ -15,3 +15,6 @@ _build
 /.claude/settings.local.json
 /aimms-plugins/aimms-pygments-style/aimms_pygments_style.egg-info
 /aimms-plugins/sphinx-aimms-theme/sphinx_aimms_theme.egg-info
+
+# uv environment
+.venv/

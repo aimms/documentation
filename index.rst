@@ -1,89 +1,183 @@
-.. image:: Images/cloud-checked-32.png
-   :scale: 0
+.. meta::
+   :description: Find help for the aimms platform: reference manuals, aimms Cloud, PRO, SENSAI, libraries for data integration, release notes and downloads.
+   :keywords: aimms documentation, reference manuals, aimms Cloud, aimms PRO, SENSAI, release notes, libraries, downloads
 
-.. image:: Images/library-bulleted-list-32.png
-   :scale: 0
+Documentation
+=============
 
-.. image:: Images/pro-calendar-32.png
-   :scale: 0
+.. grid:: 1 1 3 3
+    :gutter: 3
+    :class-container: aimms-home-paths
 
-.. image:: Images/webui-design-32.png
-   :scale: 0
+    .. grid-item-card:: Getting started
+        :link: platform/index
+        :link-type: doc
+        :class-card: aimms-path aimms-path-lime
 
-.. image:: Images/sensai-sparkle-32.svg
-   :scale: 0
+        New to aimms? What the optimization tooling is and how the parts fit together.
 
-.. raw:: html
+    .. grid-item-card:: Cloud Platform
+        :link: cloud/index
+        :link-type: doc
+        :class-card: aimms-path aimms-path-beige
 
-    <br>
-    <h1 class="home_header">WELCOME TO THE DOCUMENTATION</h1>
-    <h3 class="home_header">Find out how AIMMS Software works</h3>
+        Run and manage aimms apps in the cloud: the portal, publishing and configuration.
 
-.. raw:: html
-    
-    <div id="content_home_page">
+    .. grid-item-card:: Product lifecycle
+        :link: deprecation-table
+        :link-type: doc
+        :class-card: aimms-path aimms-path-black
 
-        <p>AIMMS Documentation is a help resource containing detailed product documentation and other reference materials including user guide, function list, modeling manual, language reference.</p>
+        Supported versions, deprecations and end of life dates.
 
-        <div class="boxes">
-            <a class="box_home_page" href="webui/index.html">
-                <img alt="webui" src="_images/webui-design-32.png">
-                <h1>WebUI</h1>
-                <div>Documentation for AIMMS WebUI</div>
-            </a>
-            <a class="box_home_page" href="pro/index.html">
-                <img alt="pro" src="_images/pro-calendar-32.png">
-                <h1>PRO</h1>
-                <div>Documentation for the AIMMS PRO deployment platform</div>
-            </a>
-            <a class="box_home_page" href="cloud/index.html">
-                <img alt="dataintegration" src="_images/cloud-checked-32.png">
-                <h1>Cloud Platform</h1>
-                <div>Documentation for the AIMMS Cloud platform</div>
-            </a>
-            <a class="box_home_page" href="dataintegration/index.html">
-                <img alt="cloud" src="_images/cloud-checked-32.png">
-                <h1>Data integration</h1>
-                <div>Documentation for data integration with AIMMS</div>
-            </a>
-            <a class="box_home_page" href="library-repository.html">
-                <img alt="library" src="_images/library-bulleted-list-32.png">
-                <h1>Library Repository</h1>
-                <div>Documentation for the AIMMS Library repository</div>
-            </a>
-            <a class="box_home_page" href="licsrv/index.html">
-                <img alt="licsrv" src="_images/cloud-checked-32.png">
-                <h1>Aimms Network License Server</h1>
-                <div>Documentation for the AIMMS Network License Server</div>
-            </a>
-            <a class="box_home_page" href="sensai/index.html">
-                <img alt="sensai" src="_images/sensai-sparkle-32.svg">
-                <h1>SENSAI</h1>
-                <div>Documentation for the AIMMS SENSAI family of AI assistants</div>
-            </a>
-        </div>
-    </div>
-    
------------------------------------------------------------
-      
-.. toctree::
 
-   platform/index
-   Function Reference <https://documentation.aimms.com/functionreference/index.html>
-   User's Guide <https://documentation.aimms.com/user-guide/index.html>
-   Language Reference <https://documentation.aimms.com/language-reference/index.html>
-   aimms_modeling
-   webui <https://documentation.aimms.com/webui/index.html>
-   sensai/index
-   python-bridge <https://documentation.aimms.com/python-bridge/index.html>
-   pro/index
-   cloud/index  
-   dataintegration/index   
-   library-repository
-   licsrv/index  
-   infosec/index
+What's new
+----------
+
+.. aimms-latest::
+   :limit: 1
+
    release-notes
-   AIMMS Cloud Platform Release Notes <cloud/release-notes>
-   AIMMS PRO On-premise Release Notes <pro/release-notes>
-   pro-release-notes
-   deprecation-table
+   cloud/release-notes-cloud-portal
+   pro/release-notes
+
+Reference manuals
+-----------------
+
+.. grid:: 1 2 3 3
+    :gutter: 2
+    :class-container: aimms-home-topics
+
+    .. grid-item-card:: Function Reference
+        :link: https://documentation.aimms.com/functionreference/index.html
+
+        Every intrinsic function, procedure and predefined identifier.
+
+    .. grid-item-card:: Language Reference
+        :link: https://documentation.aimms.com/language-reference/index.html
+
+        The aimms language: sets, parameters, constraints, procedures.
+
+    .. grid-item-card:: User's Guide
+        :link: https://documentation.aimms.com/user-guide/index.html
+
+        Working in the aimms IDE: models, data, solvers and tools.
+
+    .. grid-item-card:: Modeling Guide
+        :link: aimms_modeling
+        :link-type: doc
+
+        Optimization modeling: from problem to mathematical program.
+
+    .. grid-item-card:: WebUI
+        :link: https://documentation.aimms.com/webui/index.html
+
+        Build web apps on top of your aimms model.
+
+    .. grid-item-card:: Python Bridge
+        :link: https://documentation.aimms.com/aimmspy/index.html
+
+        aimmspy and pyaimms: aimms and Python together.
+
+
+Platform and deployment
+-----------------------
+
+.. grid:: 1 2 3 3
+    :gutter: 2
+    :class-container: aimms-home-topics
+
+    .. grid-item-card:: PRO Platform
+        :link: pro/index
+        :link-type: doc
+
+        Deploy aimms apps on premise with PRO.
+
+    .. grid-item-card:: SENSAI
+        :link: sensai/index
+        :link-type: doc
+
+        The aimms family of AI assistants.
+
+    .. grid-item-card:: Data Integration
+        :link: dataintegration/index
+        :link-type: doc
+
+        Connect aimms to databases, files and REST services.
+
+    .. grid-item-card:: Library Repository
+        :link: library-repository
+        :link-type: doc
+
+        Ready made aimms libraries you can add to a project.
+
+    .. grid-item-card:: Network License Server
+        :link: licsrv/index
+        :link-type: doc
+
+        Install and run the aimms network license server.
+
+    .. grid-item-card:: Information Security
+        :link: infosec/index
+        :link-type: doc
+
+        How aimms handles security, privacy and compliance.
+
+
+Learn and download
+------------------
+
+.. grid:: 1 2 3 3
+    :gutter: 2
+    :class-container: aimms-home-topics
+
+    .. grid-item-card:: Courses on eLearning
+        :link: https://elearning.aimms.com/
+
+        Online courses, from your first model to WebUI apps.
+
+    .. grid-item-card:: How-To
+        :link: https://how-to.aimms.com/
+
+        Practical guides, examples and fixes.
+
+    .. grid-item-card:: Download aimms
+        :link: https://www.aimms.com/support/downloads/#aimms-dev-download
+
+        The latest aimms Developer release.
+
+    .. grid-item-card:: Other downloads
+        :link: https://www.aimms.com/support/downloads/#aimms-other-download
+
+        Other aimms installers and tools.
+
+
+Recently added
+--------------
+
+.. aimms-recent::
+    :limit: 6
+    :exclude: *release-notes* deprecation-table
+    :sites: https://documentation.aimms.com/functionreference/ https://documentation.aimms.com/user-guide/ https://documentation.aimms.com/language-reference/ https://documentation.aimms.com/webui/ https://documentation.aimms.com/aimmspy/
+
+
+.. toctree::
+    :maxdepth: 1
+    :hidden:
+
+    platform/index
+    Function Reference <https://documentation.aimms.com/functionreference/index.html>
+    User's Guide <https://documentation.aimms.com/user-guide/index.html>
+    Language Reference <https://documentation.aimms.com/language-reference/index.html>
+    WebUI <https://documentation.aimms.com/webui/index.html>
+    Python Bridge <https://documentation.aimms.com/aimmspy/index.html>
+    aimms_modeling
+    sensai/index
+    cloud/index
+    pro/index
+    licsrv/index
+    dataintegration/index
+    library-repository
+    infosec/index
+    release-notes
+    deprecation-table
