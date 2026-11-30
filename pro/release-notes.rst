@@ -1,6 +1,10 @@
 AIMMS PRO On-Premise Release Notes
 ==================================
 
+.. meta::
+   :description: Release notes of aimms PRO on-premise builds: new features, fixes and changes per release, newest first, since Cloud and on-premise were split.
+   :keywords: aimms PRO, on-premise, release notes, changelog, bug fixes, new features
+
 This page lists everything released on the AIMMS PRO on-premise build pipeline going forward. For Cloud Platform releases (Portal, PRO Cloud builds, and REST API), see :doc:`AIMMS Cloud Platform Release Notes </cloud/release-notes>`. For everything released before the Cloud and on-premise pipelines diverged, see the :doc:`AIMMS PRO Release Notes Archive </pro-release-notes>`.
 
 PRO 26.6

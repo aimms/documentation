@@ -1,6 +1,10 @@
 Comparison with other tools
 ===============================
 
+.. meta::
+   :description: How aimms compares to other tools for decision support apps, such as spreadsheets, programming languages and other modeling systems.
+   :keywords: comparison, spreadsheets, modeling languages, decision support, optimization tools, aimms
+
 .. rubric:: Development tools
 
 There are several tools available that can, in principle,

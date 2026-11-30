@@ -1,6 +1,10 @@
 Project Setup
 *************
 
+.. meta::
+   :description: Prepare an aimms project for aimms PRO: add the PRO client and GUI libraries, change the procedures to run on the server and publish it.
+   :keywords: aimms PRO, project setup, PRO library, server procedures, publish, aimmspack
+
 To prepare a project to be used with the AIMMS PRO platform in its most basic Outline
 form, you should perform the following steps:
  
@@ -13,6 +17,7 @@ form, you should perform the following steps:
 We will describe each of these steps. In addition, we describe the additional features offered by the AIMMS PRO framework that will allow you to create customized workflows between your client application and a server-side session executing your (optimization) requests.
 
 .. toctree::
+    :maxdepth: 1
 
     library
     basic-workflow

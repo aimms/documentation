@@ -1,6 +1,10 @@
 AIMMS Network License Server Release Notes
 ==========================================
 
+.. meta::
+   :description: Release notes of the aimms Network License Server: hotfixes, new features and bug fixes in each version, newest first, so you know when to upgrade.
+   :keywords: network license server, release notes, licsrv, hotfixes, bug fixes, changelog
+
 .. topic:: Hotfix Releases
 
    We release Hotfixes for severe bugs as soon as possible after internal testing. For less severe bugs, we may combine several fixes into a single release.

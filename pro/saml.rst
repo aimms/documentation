@@ -1,6 +1,10 @@
 SAML Support
 ============
 
+.. meta::
+   :description: Link an aimms PRO environment to a SAML identity provider such as ADFS for single sign-on, role-based authentication and user information.
+   :keywords: SAML, single sign-on, SSO, identity provider, ADFS, aimms PRO, authentication
+
 Starting from AIMMS PRO 2.20.0, the AIMMS PRO framework allows you to link any environment to a SAML identity provider (e.g. ADFS) so that your users may be authenticated using your own user management system.
 
 In order to enable SAML authentication, you need to configure few things, 

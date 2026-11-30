@@ -1,6 +1,9 @@
 Linux Setup
 ============
 
+.. meta::
+   :description: Set up the aimms Network License Server on Linux: the daemon and its tools, how to install a license and which ports the server uses.
+   :keywords: network license server, Linux, licsrv, daemon, ports, license setup
 
 This chapter describes how to set up the AIMMS Network License Server on a Linux machine. 
 

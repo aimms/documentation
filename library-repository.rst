@@ -1,10 +1,9 @@
-.. image:: Images/library-bulleted-list-128.png
-   :scale: 100
-   :align: right
-   :alt: AIMMS Library Repository
-
 Library Repository
 ******************
+
+.. meta::
+   :description: Add generic libraries from the aimms Library Repository to your model with the Library Manager, and keep them up to date with newer versions.
+   :keywords: library repository, Library Manager, aimms libraries, add library, update library, system libraries
 
 The AIMMS Library Repository is accessible from within the Library Manager within your model. It provides a growing number of generic libraries you can add to your model.
 
