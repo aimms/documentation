@@ -1,6 +1,10 @@
 Communication Between client-side and Server-side Sessions
 ----------------------------------------------------------
 
+.. meta::
+   :description: Let client and server sessions in aimms PRO talk to each other in both directions, asynchronously or synchronously, during a solve.
+   :keywords: client-server communication, aimms PRO, sessions, asynchronous, synchronous, callbacks
+
 Bidirectional Communication Between Sessions
 ++++++++++++++++++++++++++++++++++++++++++++
 

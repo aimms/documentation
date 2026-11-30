@@ -1,6 +1,10 @@
 Skills
 ======
 
+.. meta::
+   :description: SENSAI skills hold plain-language instructions for recurring work, so the same request gives the same kind of result: how to write and scope them.
+   :keywords: SENSAI Apps, skills, instructions, recurring tasks, annotations, procedures, flows
+
 A skill holds plain-language instructions for a recurring piece of work, written
 down once so that the same request produces the same kind of result next week, or
 for a different planner. Skills are optional, and the assistant writes them from

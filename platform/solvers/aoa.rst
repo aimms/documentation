@@ -1,6 +1,10 @@
 AIMMS Outer Approximation (AOA)
 =================================
 
+.. meta::
+   :description: Solve mixed integer nonlinear programs with the aimms Outer Approximation (AOA) solver, available in every aimms system, and its GMP library.
+   :keywords: AOA, outer approximation, MINLP, GMP library, solver, mixed integer nonlinear
+
 AOA is a Default AIMMS Solver, available in every AIMMS system.
 
 AOA for Mixed Integer Nonlinear Programming

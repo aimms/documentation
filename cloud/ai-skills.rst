@@ -1,6 +1,10 @@
 AI Skills
 =========
 
+.. meta::
+   :description: View, filter, export and create the AI skills available on your aimms Cloud account on the AI Skills page of the Portal.
+   :keywords: AI skills, SENSAI, aimms Cloud Portal, AI assistant, skills table, create skill
+
 The **AI Skills** page in the AIMMS Cloud Portal lists the AI skills
 available on your AIMMS Cloud Platform account. From this page you can
 view, filter and export skills, and create new ones.

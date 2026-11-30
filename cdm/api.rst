@@ -1,6 +1,10 @@
 Low-level CDM API
 *****************
 
+.. meta::
+   :description: Reference of the low-level CDM API: the external procedures for application databases, branches, revisions, authorization, categories, commits and pulls.
+   :keywords: CDM, low-level API, external procedures, branches, revisions, commit, pull, collaborative data management
+
 Below you will find a description of the external procedures in the CDM library that make up the low-level CDM API. These methods will mostly be called by higher-level AIMMS procedures in the CDM library, but may potentially also be called independently to implement functionality beyond that of the higher level functions.
 
 Library Management Functions

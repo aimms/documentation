@@ -1,6 +1,10 @@
 Install UI of GuardServerSession Library
 =========================================
 
+.. meta::
+   :description: Build the GuardServerSession interface for specialists in your WebUI app: the side panel widgets, the main page and how to test it.
+   :keywords: GuardServerSession, GSS, install, specialists, WebUI, widgets, side panel
+
 .. image:: images/preview-install-main-ui-for-specialists.png
     :align: center
 

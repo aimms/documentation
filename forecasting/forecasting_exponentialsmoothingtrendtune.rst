@@ -3,6 +3,10 @@
 forecasting::ExponentialSmoothingTrendTune
 ==========================================
 
+.. meta::
+   :description: Find the alpha and beta that minimize the mean squared error of exponential smoothing with trend, with forecasting::ExponentialSmoothingTrendTune.
+   :keywords: ExponentialSmoothingTrendTune, tuning, alpha, beta, trend, forecasting, mean squared error
+
 The :aimms:func:`forecasting::ExponentialSmoothingTrendTune` procedure is a time
 series forecasting helper procedure of :aimms:func:`forecasting::ExponentialSmoothingTrend` by computing the
 :math:`\alpha` and :math:`\beta` for which the mean squared error is

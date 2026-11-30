@@ -1,9 +1,14 @@
 AIMMS Cloud Portal
 ******************
 
+.. meta::
+   :description: The aimms Cloud Portal is where you manage apps, sessions, tasks, secrets and users, with an overview of each page for users and administrators.
+   :keywords: aimms Cloud Portal, portal, apps, sessions, tasks, secrets, user management
+
 The AIMMS Cloud Portal provides a modern, intuitive interface for managing your apps, sessions, tasks, secrets, and users. Behind the scenes, the architecture has been built for reliability and ease of maintenance.
 
 .. toctree::
+   :maxdepth: 1
    :hidden:
 
    newportal-apps

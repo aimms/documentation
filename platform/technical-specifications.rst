@@ -1,6 +1,10 @@
 Technical Specifications
 ========================
 
+.. meta::
+   :description: Which platforms aimms runs on and what your machine needs: platform versions, system requirements and the dataset sizes aimms can handle.
+   :keywords: technical specifications, system requirements, platform availability, dataset size, Windows, Linux
+
 On this page you'll find information about platform availability and system requirements.
 
 Platform availability

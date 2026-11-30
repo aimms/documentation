@@ -1,6 +1,10 @@
 CDM Authentication and Authorization
 ************************************
 
+.. meta::
+   :description: How aimms CDM controls who can read and change data: roles, permissions, the system branch and category, and authorization profiles on aimms PRO.
+   :keywords: CDM, authentication, authorization, roles, permissions, aimms PRO, security
+
 AIMMS CDM possesses a role-based security model that is designed to work together with the security model implemented by AIMMS PRO. 
 
 When a CDM-enabled application is deployed through an AIMMS PRO installation, you as an app developer can create *authorization profiles* in which you assign particular permissions on categories in your model to CDM *roles* which are associated in a one-to-one fashion with AIMMS PRO groups. You can subsequently assign an authorization profile to every branch in your application database. In this manner you can provide fine-grained access to every branch within every category.

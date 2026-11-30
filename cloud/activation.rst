@@ -3,6 +3,10 @@
 Activate AIMMS Version
 ======================
 
+.. meta::
+   :description: Since aimms PRO 2.47.1, all recent aimms versions are available on the Cloud automatically, so you no longer activate or delete versions by hand.
+   :keywords: aimms versions, activate version, aimms Cloud, PRO portal, version management, deprecated page
+
 .. note::
  
     Starting with AIMMS PRO **2.47.1**, AIMMS Versions page is removed from the Portal. As from this release all the latest AIMMS Versions are automatically available on the cloud when publishing or updating an App and thus AIMMS Versions does not need to be activated on your cloud environment.

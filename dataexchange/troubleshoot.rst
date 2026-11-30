@@ -1,6 +1,10 @@
 DEX Troubleshooting
 ====================
 
+.. meta::
+   :description: Explanations and fixes for the errors and warnings the Data Exchange library can give when reading or writing data, such as too-long CSV strings.
+   :keywords: Data Exchange, DEX, troubleshooting, errors, warnings, CSV, ReadFromFile
+
 Here you will find explanations and tips on how errors and warnings that may occur. 
 
 Errors and Warnings

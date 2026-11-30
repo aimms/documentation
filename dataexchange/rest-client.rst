@@ -1,6 +1,10 @@
 Consuming REST APIs
 ===================
 
+.. meta::
+   :description: Call REST APIs from your aimms model with the Data Exchange library: send HTTP requests, use OAuth2 or AWS Signature V4 and debug requests.
+   :keywords: REST client, HTTP requests, OAuth2, AWS Signature V4, Data Exchange, debugging
+
 In addition to reading from and writing data to JSON, CSV, XML, Excel and Parquet files, the Data Exchange library also supports sending HTTP client requests to an HTTP (REST) service, as well as exposing procedures in your model through a built-in HTTP service component. This makes it the one-stop solution for communicating JSON, CSV, XML and Excel data with external REST APIs.
 
 Asynchronous HTTP client

@@ -1,6 +1,9 @@
 Tips and Tricks
 ***************
 
+.. meta::
+   :description: Practical DataLink tips: read files whose table and column names differ from the model's data map, and other tricks for reading and writing.
+   :keywords: DataLink, tips, data map, read file, column names, tricks
 
 Read from file
 ==============

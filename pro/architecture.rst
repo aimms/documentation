@@ -1,6 +1,10 @@
 General Architecture
 ====================
 
+.. meta::
+   :description: The architecture of an on-premise aimms PRO installation: what users see, provisions, resources, high availability and failover.
+   :keywords: aimms PRO, architecture, on-premise, high availability, failover, server components
+
 .. note::
 
     This section of the AIMMS PRO documentation does *not* apply to the `AIMMS Cloud Platform <../cloud/index.html>`_. See `here <../cloud/architecture.html>`_ for AIMMS Cloud Platform specific architecture.

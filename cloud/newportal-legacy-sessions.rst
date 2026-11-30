@@ -1,6 +1,10 @@
 Legacy Sessions
 ===============
 
+.. meta::
+   :description: Find WebUI and solve sessions from before the new Sessions page under Legacy Sessions: inspect, terminate, delete, filter and sort them.
+   :keywords: legacy sessions, aimms Cloud Portal, WebUI sessions, solve sessions, terminate session, filter
+
 The WebUI and Solve sessions recorded before the new Sessions page was introduced can be found under Legacy Sessions. Task sessions are listed on a separate page, Tasks.
 
 If you are an administrator, you will not only see your own sessions but also all sessions created by other users.

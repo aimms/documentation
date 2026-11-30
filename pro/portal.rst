@@ -1,6 +1,10 @@
 AIMMS PRO End-User Portal
 *************************
 
+.. meta::
+   :description: Use the aimms PRO end-user portal: start the apps you are entitled to, follow your jobs and requests, and stop jobs that are still running.
+   :keywords: aimms PRO, end-user portal, apps, jobs, requests, terminate job
+
 The AIMMS PRO portal page is the entrance to all functionality of the AIMMS PRO server. For ordinary end-users, the portal displays 
  
 * all applications which they are entitled to use, as well as 

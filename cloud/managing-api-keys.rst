@@ -1,6 +1,10 @@
 Managing API Keys
 =================
 
+.. meta::
+   :description: Retrieve, create and delete the API keys of your aimms Cloud environment with the REST API, and see where API key management lives now.
+   :keywords: API keys, REST API, aimms Cloud, authentication, create API key, delete API key
+
 This REST API Service allows you to retrieve all API Keys, create and delete an API Key on your cloud environment. Please see the API specs (Authentication section) for the detailed usage.
 
 API Key management has moved from the PRO REST API to the **User Manager API Service**. Both endpoints are currently supported, however we recommend updating your integrations to use the new service endpoint as the previous endpoint will be deprecated in a future release.

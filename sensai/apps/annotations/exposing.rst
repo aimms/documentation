@@ -1,6 +1,10 @@
 Exposing procedures and data
 ============================
 
+.. meta::
+   :description: Expose procedures and data to the SENSAI assistant: procedure arguments, data it can read, data it may change and writes without asking the user.
+   :keywords: SENSAI Apps, exposing, procedures, data, annotations, permissions, write access
+
 Everything the assistant can do in your application comes from the procedures and
 identifiers you expose, and from the descriptions attached to them.
 

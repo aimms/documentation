@@ -1,6 +1,10 @@
 AD Settings
 -----------
 
+.. meta::
+   :description: aimms PRO configuration settings: Active Directory credentials, retention, portal customization, tunnels and queue priorities.
+   :keywords: aimms PRO, configuration, AD settings, retention, portal customization, tunnels, queue priorities
+
 This subsection allows you to specify the Active Directory credentials to allow logging in to non-domain computers
 
 .. image:: images/ad-settings-new.jpg

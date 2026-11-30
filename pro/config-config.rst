@@ -1,6 +1,10 @@
 Configuring the configurator
 ============================
 
+.. meta::
+   :description: Change how the aimms PRO Configurator runs as a web service: its HTTP and HTTPS ports and other settings in its configuration file.
+   :keywords: aimms PRO, Configurator, configuration, HTTP port, HTTPS, web service
+
 The configurator runs as a web service, thus it is available via HTTP/HTTPS on a specific port (by default, HTTP port 9191). These values can be changed in the *configurator.properties* file, found in ``dataDir/config``. An empty value means disabled.
 
 * ``http.port`` - change this if the default 9191 does not work for you

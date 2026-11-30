@@ -1,6 +1,10 @@
 AIMMSXL Library Release Notes
 ==================================
 
+.. meta::
+   :description: Release notes of the AimmsXLLibrary: new features, bug fixes and the aimms version each library version needs, newest first.
+   :keywords: AimmsXLLibrary, release notes, Excel library, changelog, bug fixes, library versions
+
 The first public release of the AIMMSXL Library was version 1.1.0.8, release date June 8, 2021. 
 
 New Features and Bug Fixes

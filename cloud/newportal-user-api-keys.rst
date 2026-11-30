@@ -1,6 +1,10 @@
 User API Keys
 =============
 
+.. meta::
+   :description: Create and manage your API keys for the aimms PRO REST API on the User API Keys page of the Cloud Portal, and choose the scopes each key has.
+   :keywords: API keys, user API keys, scopes, REST API, aimms Cloud Portal, authentication
+
 Requests made to the AIMMS PRO REST API are authenticated and authorized using API Keys. The **User API Keys** page is now a dedicated section in the AIMMS Cloud Portal, providing a centralized place to manage all your API keys for programmatic access.
 
 .. note::

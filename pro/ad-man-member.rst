@@ -1,6 +1,10 @@
 Link to Active Directory for AD Member Servers
 ----------------------------------------------
 
+.. meta::
+   :description: Link an aimms PRO environment to Active Directory when the PRO server is a member of the AD domain, on-premise only, not on the Cloud.
+   :keywords: Active Directory, AD, aimms PRO, on-premise, domain member, authentication
+
 .. note::
 
     This section of the AIMMS PRO documentation does *not* apply to the `AIMMS Cloud Platform <../cloud/index.html>`_. AD integration into the AIMMS Cloud Platform always need to follow the `Active Directory integration for non-AD member servers <ad-man-non-member.html>`_.

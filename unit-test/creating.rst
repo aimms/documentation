@@ -1,6 +1,10 @@
 Creating unit test suites
 *************************
 
+.. meta::
+   :description: Create unit test suites in your aimms model with annotations: setup and teardown procedures, duplicate suites, assertions and data comparisons.
+   :keywords: unit testing, test suites, annotations, setup, teardown, assertions, Unit Test library
+
 You can create suites of unit tests through the model annotations 
 
 * :token:`aimmsunit::TestSuite`

@@ -1,6 +1,10 @@
 Testing and troubleshooting
 ===========================
 
+.. meta::
+   :description: Test the SENSAI assistant in your app: let it check its own work, ask it your users' questions, read the validation report and fix common problems.
+   :keywords: SENSAI Apps, testing, troubleshooting, validation, semantic check, common problems
+
 Testing has three parts: have the assistant check its own work, put your users'
 questions to it yourself, and read what the validation checks report. The last
 section lists the problems that come up most and what causes them.

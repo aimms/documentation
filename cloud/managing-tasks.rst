@@ -1,6 +1,10 @@
 Managing Tasks
 ==============
 
+.. meta::
+   :description: Run, schedule and follow tasks that DEX exposes as a REST API on the aimms Cloud: the latest app version, callbacks and the Tasks API v2.
+   :keywords: tasks, Tasks API, DEX, REST API, schedule tasks, callback, aimms Cloud
+
 The Data Exchange (DEX) library is capable of exposing procedures in an AIMMS model as a REST API. Invoking such
 procedures via this (DEX-exposed) REST API creates ``tasks`` which run in the same AIMMS session as the DEX library
 exposing them. Consuming and providing REST APIs using the DEX library is documented `here <../dataexchange/rest-server.html>`__.

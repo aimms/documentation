@@ -1,6 +1,10 @@
 Using Solver leases instead of DelegateToServer
 -------------------------------------------------
 
+.. meta::
+   :description: Use solver leases instead of DelegateToServer in WebUI apps on the aimms Cloud, so the solve runs in the same session without sending data.
+   :keywords: solver lease, DelegateToServer, aimms Cloud, WebUI, solve, server session
+
 .. note::
 
 	This feature is ONLY available on the AIMMS Cloud Platform starting with AIMMS 4.57 or higher for WebUI applications.

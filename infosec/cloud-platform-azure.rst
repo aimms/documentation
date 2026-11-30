@@ -1,6 +1,10 @@
 Information security for the AIMMS Cloud Platform (on Azure)
 ============================================================================
 
+.. meta::
+   :description: How the aimms Cloud Platform on Azure keeps your data safe: backups, disaster recovery, tenancy, password security and user management.
+   :keywords: information security, aimms Cloud, Azure, backups, disaster recovery, data security, tenancy
+
 Backups / Business Continuity / Disaster Recovery
 ----------------------------------------------------
 * File storage is on Azure *Blob Storage*, an Azure service with a durability of ‘twelve nines’. This storage is also used for the *Azure Data Lake Storage Gen2* service available to each account. The data is replicated across at least two *Availability Zones* (Data Centers) within the Azure *Region* and an additional copy is stored in the Azure *Partner Region*. **Backups** are made every 24 hours to an isolated *Vault Region* and are retained for at least 30 days.

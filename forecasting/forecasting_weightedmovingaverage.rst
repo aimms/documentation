@@ -3,6 +3,10 @@
 forecasting::WeightedMovingAverage
 ==================================
 
+.. meta::
+   :description: Forecast a time series as a weighted average of the last N observations with forecasting::WeightedMovingAverage: formulas, arguments and example.
+   :keywords: WeightedMovingAverage, weighted moving average, forecasting, time series, weights, Forecasting library
+
 The weighted moving average procedure is a time series forecasting
 procedure. Essentially, this procedure forecasts by taking the weighted
 average over the last :math:`N` observations.

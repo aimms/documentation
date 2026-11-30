@@ -1,6 +1,10 @@
 Conversion Guidelines
 =====================
 
+.. meta::
+   :description: Guidelines for making an aimms project run on aimms PRO, what goes wrong when you break them, and how to keep a good app experience.
+   :keywords: aimms PRO, conversion, PRO-enabled project, guidelines, limitations, server sessions
+
 Because part of the execution of your project is now disconnected from the computer of the end-user, you must keep in mind that the PRO-enabled project itself, and more specifically, the procedure that is to be run on the server (i.e. the procedure that contains the call to :token:`pro::DelegateToServer`), will be subject to certain limitations. Below you will find guidelines for the constructs to avoid when PRO-enabling your model, and ways around certain limitations.
 
 Constructs to Avoid

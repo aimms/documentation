@@ -1,6 +1,10 @@
 Installing AIMMS CDM
 ********************
 
+.. meta::
+   :description: Install aimms CDM: set up the CDM service, run several instances, choose the database behind it and add the client library to your model.
+   :keywords: CDM, install, CDM service, stand-alone service, database, client library, setup
+
 In order to use AIMMS CDM, you need both a server-side component to manage the CDM data repository, and a client-side component that must be added to your model which connects to the server-side component and provides all version control functionality to the model. 
 
 The server-side components use a relational database to for the actual storage of all data. Because the CDM service is very database-intensive, we strongly recommend to host the CDM service on the same machine where the database server is hosted, or at least within the same local area network. This ensures the lowest possible latency in the connection between the CDM service and the database, which results into the highest possible performance for CDM clients. The CDM client and server components communicate using relatively few, larger-sized packets where latency is less of a problem.

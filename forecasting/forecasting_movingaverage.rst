@@ -3,6 +3,10 @@
 forecasting::MovingAverage
 ==========================
 
+.. meta::
+   :description: Forecast a time series as the average of the last N observations with forecasting::MovingAverage: formulas, function prototype, arguments and example.
+   :keywords: MovingAverage, moving average, forecasting, time series, Forecasting library, observations
+
 The moving average procedure is a time series forecasting procedure.
 Essentially, this procedure forecasts by taking the average over the
 last :math:`N` observations.

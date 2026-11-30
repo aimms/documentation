@@ -1,6 +1,10 @@
 Workflow for accessing cloud-hosted services
 ============================================
 
+.. meta::
+   :description: Call a service hosted next to your aimms Cloud session: get its URI and an auth token, then access it from aimms or through the REST API.
+   :keywords: cloud-hosted services, service URI, auth token, session manager, REST API, aimms Cloud
+
 API Information
 ---------------
 

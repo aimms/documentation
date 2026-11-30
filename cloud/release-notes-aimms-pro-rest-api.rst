@@ -1,6 +1,10 @@
 AIMMS PRO REST API Updates
 ==========================
 
+.. meta::
+   :description: What changed in the aimms PRO REST API services on the Cloud, such as the Task Scheduler and Secret Manager: new features and fixes per version.
+   :keywords: aimms PRO REST API, release notes, Task Scheduler, Secret Manager, aimms Cloud, changelog
+
 The AIMMS PRO REST API is available only on the AIMMS Cloud Platform; it is not supported on on-premise PRO installations.
 
 Task Scheduler (Version 26.2.1.0 - September 1, 2026)

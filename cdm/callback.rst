@@ -1,6 +1,10 @@
 Callbacks and hooks provided by CDM
 ***********************************
 
+.. meta::
+   :description: The callbacks and hooks of the CDM library, their default behavior and how to override them, for example to add commit info or react to data changes.
+   :keywords: CDM, callbacks, hooks, commit info, data change notification, override, CDM library
+
 For many functionalities in the CDM library, the CDM library will specify default behavior, which can be overwritten for specific applications, might the need arise. In this section we will describe all hooks and callbacks that you can provide to override the default CDM behavior.
 
 Remote commit notification

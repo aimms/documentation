@@ -1,6 +1,10 @@
 Designing the exposed set
 =========================
 
+.. meta::
+   :description: Decide which identifiers to expose to the SENSAI assistant, review the descriptions it writes, allow writes narrowly and pick one or several assistants.
+   :keywords: SENSAI Apps, exposed set, design, identifiers, descriptions, read-only, permissions
+
 The assistant writes the annotations and works out which identifiers they belong
 on. You decide what belongs in the exposed set and whether what it wrote is
 correct. :doc:`/sensai/apps/annotations/index` lists what it cannot work out from the

@@ -1,6 +1,10 @@
 Managing Sessions
 =================
 
+.. meta::
+   :description: List and control WebUI, solve and task sessions with the session-manager REST API of aimms PRO, authorized with an API key of session scope.
+   :keywords: sessions, session manager, REST API, WebUI sessions, solve sessions, task sessions, API key
+
 AIMMS PRO REST API is extended with a new API service called session-manager, which allows you to interact with WebUI, Solve and Task Sessions. Requests made to the session-manager are authenticated/authorized by API Key with *session* scope.
 
 The full OpenAPI specification of this service can be downloaded in YAML/JSON format from the link ``https://[account-name].aimms.cloud/pro/session-manager/v1/openapi.yaml``.

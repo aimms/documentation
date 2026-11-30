@@ -1,6 +1,10 @@
 AIMMSUnitTest Library Release Notes
 ------------------------------------------
 
+.. meta::
+   :description: Release notes of the AIMMSUnitTest library: new features, changes and fixes of each version since the first public release in 2017.
+   :keywords: AIMMSUnitTest, Unit Test library, release notes, changelog, bug fixes
+
 The first public release of AIMMSUnitTest was version 1.0.0.32, release date December 13, 2017
 
 New Features and Bug Fixes

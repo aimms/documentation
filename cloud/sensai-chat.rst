@@ -1,6 +1,10 @@
 SENSAI on AIMMS Cloud
 =====================
 
+.. meta::
+   :description: Where SENSAI is available on aimms Cloud (the Portal, the aimms IDE and WebUI apps), what your account needs, and how to use the chat panel.
+   :keywords: SENSAI, chat panel, aimms Cloud, aimms IDE, WebUI apps, AI assistant, requirements
+
 SENSAI is the AI assistant of the AIMMS Cloud Platform. It is available
 in three places:
 

@@ -1,6 +1,10 @@
 HTTP Client API
 ===============
 
+.. meta::
+   :description: Reference of the HTTP Client library: create and configure requests, the request getters and setters, utility functions and library management.
+   :keywords: HTTP Client, API, requests, getters, setters, function reference, web requests
+
 .. _HTTPClient_API_RequestManagement:
 
 Request Management

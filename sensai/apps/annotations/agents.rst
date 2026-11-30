@@ -1,6 +1,10 @@
 Agents
 ======
 
+.. meta::
+   :description: SENSAI agents are focused assistants with their own instructions and tools, such as a reporting agent: when to use one and how to describe it.
+   :keywords: SENSAI Apps, agents, agent instructions, tools, annotations, AI assistant
+
 An agent is a focused assistant with its own instructions and its own set of
 tools, such as a reporting agent or a data-entry agent. The assistant creates
 them — this page is for deciding when you need one and for checking its work.

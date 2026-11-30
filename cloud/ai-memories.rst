@@ -1,6 +1,10 @@
 AI Memories
 ===========
 
+.. meta::
+   :description: Manage the memories the aimms AI assistant keeps for you or your account: view, create, edit and delete them on the AI Memories page.
+   :keywords: AI memories, SENSAI, AI assistant, aimms Cloud Portal, instructions, memory scope
+
 The **AI Memories** page in the AIMMS Cloud Portal lists the memories
 the AI assistant uses. A memory is an instruction or fact that the AI
 assistant keeps in mind in every conversation it applies to, for example

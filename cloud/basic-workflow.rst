@@ -1,6 +1,10 @@
 Basic AIMMS Cloud Workflow
 ==========================
 
+.. meta::
+   :description: Send an optimization request from your app to a server session on the aimms Cloud, then create an .aimmspack file and publish the app.
+   :keywords: aimms Cloud, basic workflow, server session, solve, aimmspack, publish app, request manager
+
 Basic Usage
 -----------
 

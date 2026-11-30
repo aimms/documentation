@@ -1,5 +1,10 @@
 COPT
 =====
+
+.. meta::
+   :description: Use the COPT solver from Cardinal Operations in aimms for LP, MIP and QP problems, run it in parallel and see its supported versions.
+   :keywords: COPT, Cardinal Operations, linear programming, MIP, quadratic programming, solver
+
 The COPT solver from Cardinal Operations is a high performance solver for :doc:`Linear Programming (LP) <../math-program/linear-programming>`, :doc:`Mixed Integer Programming (MIP) <../math-program/mixed-integer-programming>` and Quadratic Programming (QP/QCP) problems. A detailed list of all features supported by COPT can be found on our :doc:`Solvers <solvers>` page.
 
 COPT Linear Programming

@@ -1,5 +1,10 @@
 Nonlinear Programming
 ======================
+
+.. meta::
+   :description: Nonlinear programming in aimms: NLP problems with nonlinear constraints or objectives, the solvers available and application examples.
+   :keywords: nonlinear programming, NLP, CONOPT, IPOPT, Knitro, solvers, optimization
+
 Nonlinear programming (NLP) is the process of solving a system of equalities and inequalities, collectively termed constraints, over a set of unknown real variables, along with an objective function to be maximized or minimized, where some of the constraints or the objective function are nonlinear.
 
 Nonlinear programming problems are in general more difficult to solve than linear programming problems, and often the solution found is only a local optimum. The solution methods for nonlinear programming models vary, which can result in different nonlinear solvers giving different local optima for the same problem.

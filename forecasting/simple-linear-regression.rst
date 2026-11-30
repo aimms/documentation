@@ -1,6 +1,10 @@
 Simple Linear Regression
 *************************
 
+.. meta::
+   :description: The conventions behind simple linear regression in the Forecasting library: observations, estimates, residuals, variation components and the vcs index.
+   :keywords: simple linear regression, residuals, variation components, vcs, Forecasting library, statistics
+
 For simple linear regression we follow the conventions below.
 
 Observations and Estimates

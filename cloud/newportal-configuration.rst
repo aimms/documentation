@@ -1,6 +1,10 @@
 Configuration
 =============
 
+.. meta::
+   :description: Configure your aimms Cloud account in the Portal: customize its look, set retention for sessions, enforce multi-factor authentication and add tunnels.
+   :keywords: configuration, aimms Cloud Portal, portal customization, retention, MFA, tunnels
+
 Configuration lets administrators manage Account level settings and configure tunnels.
 
 Account Settings

@@ -1,5 +1,10 @@
 CP Optimizer
 ============
+
+.. meta::
+   :description: Use IBM ILOG CP Optimizer in aimms for constraint programming and scheduling problems, in parallel, and see its supported versions.
+   :keywords: CP Optimizer, IBM ILOG, constraint programming, scheduling, solver, parallel
+
 The CP Optimizer solver (also known as CPOPT or CPO) from IBM ILOG is a state-of-the-art solver for :doc:`Constraint Programming (CP) <../math-program/constraint-programming>` problems.
 
 CP Optimizer Constraint Programming

@@ -1,6 +1,10 @@
 Flows
 =====
 
+.. meta::
+   :description: SENSAI flows are fixed multi-step routines declared in JSON, so the same input always takes the same path: step types, values and running a flow.
+   :keywords: SENSAI Apps, flows, JSON, multi-step, annotations, routines, advanced
+
 A flow is a fixed, multi-step routine declared in JSON. You declare the steps and
 their order, and the same input always takes the same path.
 

@@ -1,6 +1,10 @@
 The action log
 ===============
 
+.. meta::
+   :description: The GuardServerSession action log: what happened in a session before an incident, how it fits in the session history and how to use it.
+   :keywords: GuardServerSession, GSS, action log, logging, session history, incidents
+
 The action log is part of the Session History. 
 Where the Profiling information and errors as data provide deep insight into an incident, 
 the action log provides insight into what happened before.

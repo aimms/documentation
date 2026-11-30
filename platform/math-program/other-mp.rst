@@ -1,5 +1,10 @@
 Other Mathematical Programming Types
 ========================================
+
+.. meta::
+   :description: Other model types aimms supports besides LP, MIP, NLP, MINLP and CP, such as quadratic programming and mixed complementarity problems.
+   :keywords: quadratic programming, QP, MIQP, complementarity, MCP, model types, mathematical programming
+
 Besides the mathematical programming types LP, MIP, NLP, MINLP and CP, AIMMS supports the following model types:
 
 * Quadratic Programming (QP)

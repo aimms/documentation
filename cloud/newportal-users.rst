@@ -1,6 +1,10 @@
 Users (User Management)
 =======================
 
+.. meta::
+   :description: Manage environments, groups, users and roles in the aimms Cloud Portal, from the ROOT environment to new environments for your teams.
+   :keywords: user management, environments, groups, roles, ROOT environment, aimms Cloud Portal
+
 In the Users area of the portal, you can perform all user management tasks related to AIMMS PRO. The following user management concepts are supported:
 
 * Environments

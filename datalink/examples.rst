@@ -1,6 +1,10 @@
 Examples
 ********
 
+.. meta::
+   :description: A complete DataLink example: a temperature table as data source, the aimms model, the data map and the code that reads the data into the model.
+   :keywords: DataLink, example, data map, read data, aimms model, CSV
+
 The data source
 ===============
 For this example we make a data source by fetching some data from Wikipedia. For some of the smaller countries it shows a nice table with average high and low temperatures per month and year. When we copy this data for some countries into an excel spreadsheet, we can use the XLSProvider to read this data into AIMMS. A screenshot of parts of our resulting data source is shown in the picture.

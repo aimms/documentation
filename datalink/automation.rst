@@ -1,6 +1,10 @@
 Data Map Automation
 *******************
 
+.. meta::
+   :description: Build DataLink data maps automatically by calling methods instead of writing the whole map by hand, so mappings follow your sources.
+   :keywords: DataLink, data map, automation, column mapping, identifiers, data import
+
 The data map requires to manually specify a lot of details about the mapping of the columns and the identifiers. Data map automation is about not having to specify the whole data map by hand but instead call methods to do so. The price we pay for automation is that we cannot control all aspects of the mapping. What we gain, besides convenience, is that the model and the source get decoupled more.
 
 

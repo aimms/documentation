@@ -1,6 +1,10 @@
 The Data Map
 ******************
 
+.. meta::
+   :description: Describe with a DataLink data map how source columns map onto aimms identifiers, with the classic and the new data map and column indices.
+   :keywords: DataLink, data map, columns, identifiers, column indices, tables, domains
+
 The data map is a string parameter that describes how columns in the source are mapped onto identifiers in AIMMS. You can add it to DataLink and give it a name. Then this data map can be used for reading and writing by using its name. 
 
 

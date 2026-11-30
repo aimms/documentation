@@ -1,6 +1,10 @@
 Tunneling Support
 =================
 
+.. meta::
+   :description: Let the aimms PRO client reach the license server and Cloud backend over HTTPS with tunnels: configuration, security, model changes and known issues.
+   :keywords: tunneling, WebSockets, HTTPS, aimms PRO, aimms Cloud, license server, firewall
+
 The AIMMS Cloud Platform allows the AIMMS PRO client to connect to the AIMMS license server and the Cloud backend via a WebSockets proxy running on the HTTPS port of the Cloud Platform. By configuring tunnels through the Portal, any port and host reachable by the Cloud backend (but not by the client) can be made available via this proxy.
 
 General Design

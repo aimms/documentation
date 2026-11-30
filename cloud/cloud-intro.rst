@@ -1,6 +1,10 @@
 Introduction to AIMMS Cloud Platform
 ============================================
 
+.. meta::
+   :description: Frequently asked questions about the aimms Cloud Platform: what it is, why run aimms PRO on it, how it is managed and what the portal offers.
+   :keywords: aimms Cloud, introduction, FAQ, aimms PRO, managed service, PRO portal
+
 On this page you'll find some frequently asked questions (FAQs) as an introduction to AIMMS PRO running on the AIMMS Cloud Platform.
 
 * :ref:`cloud-pro-what-is`

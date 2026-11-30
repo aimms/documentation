@@ -1,6 +1,10 @@
 Advanced Usage of :token:`pro::DelegateToServer`
 ------------------------------------------------------
 
+.. meta::
+   :description: Advanced use of pro::DelegateToServer in aimms PRO: give requests a description, add callbacks, use the predefined ones and count completed requests.
+   :keywords: DelegateToServer, aimms PRO, callbacks, delegation, server session, requests
+
 :token:`pro::DelegateToServer` arguments
 +++++++++++++++++++++++++++++++++++++++++
 

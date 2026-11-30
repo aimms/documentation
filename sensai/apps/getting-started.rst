@@ -1,6 +1,10 @@
 Getting started
 ===============
 
+.. meta::
+   :description: A first session with SENSAI Apps: let the assistant learn what your application is for, read one of your parameters and run a procedure.
+   :keywords: SENSAI Apps, getting started, annotations, AI assistant, aimms model, first session
+
 This page walks through a first session with the assistant. By the end it will
 know what your application is for, be able to read one of your parameters, and be
 able to run one of your procedures.

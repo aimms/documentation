@@ -1,6 +1,10 @@
 Time Series Forecasting
 *************************
 
+.. meta::
+   :description: The conventions behind time series forecasting in the Forecasting library: observations, estimates, residuals, error measures and the ems index.
+   :keywords: time series forecasting, residuals, error measures, ems, Forecasting library, moving average
+
 For time series forecasting, such as **moving average** and
 **exponential smoothing**, we follow the notational conventions below.
 

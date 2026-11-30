@@ -1,6 +1,10 @@
 AIMMS Version Management
 ========================
 
+.. meta::
+   :description: Install and manage the aimms versions that an on-premise aimms PRO server uses to run apps, and remove versions you no longer need.
+   :keywords: aimms versions, version management, aimms PRO, on-premise, install version
+
 .. note::
 
     This section of the AIMMS PRO documentation does *not* apply to the `AIMMS Cloud Platform <../cloud/index.html>`_. See `here <../cloud/activation.html>`_ for AIMMS Cloud Platform specific instructions for activating AIMMS versions.

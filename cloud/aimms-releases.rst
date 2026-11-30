@@ -1,6 +1,10 @@
 Getting the latest AIMMS Releases on AIMMS Cloud Platform
 *********************************************************
 
+.. meta::
+   :description: How new aimms releases reach the aimms Cloud Platform: every major release is available automatically, with no activation step needed.
+   :keywords: aimms releases, aimms Cloud, version management, new versions, automatic updates, aimms PRO
+
 On the AIMMS Cloud Platform, AIMMS version management is handled automatically. Every AIMMS major feature release is made available to you without any manual activation step, and you are always guaranteed to run on the most recent hotfix of your chosen release.
 
 How it works

@@ -1,6 +1,10 @@
 Usage
 =====
 
+.. meta::
+   :description: Check the features and quotas of your aimms Cloud Platform contract on the Usage page, and how much of each quota your account has used.
+   :keywords: usage, quotas, contract, aimms Cloud Portal, features, consumption
+
 The **Usage** page gives all users a view of the features and quotas
 included in their AIMMS Cloud Platform contract, if one is configured
 for their account.

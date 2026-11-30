@@ -1,6 +1,10 @@
 Monitoring
 ==========
 
+.. meta::
+   :description: Monitor an on-premise aimms PRO server from the PRO Portal as an administrator: sessions, jobs, resources and server health.
+   :keywords: aimms PRO, monitoring, administrator, PRO Portal, server health, on-premise
+
 .. note::
 
     This section of the AIMMS PRO documentation does *not* apply to the `AIMMS Cloud Platform <../cloud/index.html>`_. 

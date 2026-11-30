@@ -3,6 +3,10 @@
 Using the AIMMSXL Library
 =============================
 
+.. meta::
+   :description: Add the AimmsXLLibrary to your aimms project, then open and close Excel files and read and write sets, parameters and tables in your model.
+   :keywords: AimmsXLLibrary, use library, open workbook, read data, write data, Excel, aimms project
+
 The workflow for integrating external Excel files with your AIMMS model is illustrated below. 
 
 |axll-workflow|

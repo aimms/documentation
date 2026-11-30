@@ -1,5 +1,10 @@
 Mixed Integer Programming
 ==============================
+
+.. meta::
+   :description: Mixed integer programming in aimms: MIP problems with integer variables, the solvers available, the Open Solver Interface and examples.
+   :keywords: mixed integer programming, MIP, integer variables, CPLEX, Gurobi, solvers
+
 Mixed integer programming (MIP) problems involve the optimization of a linear objective function, subject to linear equality and inequality constraints. Some or all of the variables are required to be integer. Mixed integer programming problems are in general more difficult to solve than linear programming problems but AIMMS is equipped with the best high-performance solvers available.
 
 AIMMS for Mixed Integer Programming

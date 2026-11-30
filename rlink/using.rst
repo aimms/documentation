@@ -1,6 +1,10 @@
 Using RLink
 ***********
 
+.. meta::
+   :description: Use RLink to call R code from aimms: start an R session, run code, and pass data between aimms identifiers and R data frames.
+   :keywords: RLink, R session, R code, data frame, data exchange, using RLink
+
 The purpose of RLink is that it allows us to execute R code from AIMMS. This alone is not very useful if AIMMS and R cannot exchange data. So to use RLink you need to know:
 
 * How to execute R code from AIMMS

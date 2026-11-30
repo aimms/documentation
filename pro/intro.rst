@@ -1,6 +1,10 @@
 Introduction to the AIMMS PRO Platform
 **************************************
 
+.. meta::
+   :description: What aimms PRO is and why you need it: deploy optimization apps in your organization, its main features and the PRO portal.
+   :keywords: aimms PRO, introduction, deployment, optimization apps, PRO portal, platform
+
 Why do you need AIMMS PRO?
 ==========================
 

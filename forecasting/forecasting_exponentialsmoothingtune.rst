@@ -3,6 +3,10 @@
 forecasting::ExponentialSmoothingTune
 =====================================
 
+.. meta::
+   :description: Find the alpha that minimizes the mean squared error of exponential smoothing with forecasting::ExponentialSmoothingTune: prototype, arguments, example.
+   :keywords: ExponentialSmoothingTune, tuning, alpha, exponential smoothing, forecasting, mean squared error
+
 The :aimms:func:`forecasting::ExponentialSmoothingTune` procedure is a time series
 forecasting helper procedure of :aimms:func:`forecasting::ExponentialSmoothing` by computing the
 :math:`\alpha` for which the mean squared error is minimized.

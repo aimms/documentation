@@ -1,6 +1,10 @@
 User Settings
 =============
 
+.. meta::
+   :description: Manage your personal profile and security settings, such as your password and multi-factor authentication, on the User Settings page of the Portal.
+   :keywords: user settings, profile, security, password, MFA, aimms Cloud Portal
+
 The **User Settings** page allows users to manage their *personal profile* and *security preferences*.
 
 .. image:: images/newportal-user-settings.png

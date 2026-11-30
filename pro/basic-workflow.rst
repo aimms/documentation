@@ -1,6 +1,10 @@
 Basic AIMMS PRO Workflow
 ========================
 
+.. meta::
+   :description: Send an optimization request from your client app to an aimms PRO server session, then create an .aimmspack file and publish the app.
+   :keywords: aimms PRO, basic workflow, server session, solve, aimmspack, publish app
+
 Basic Usage
 -----------
 

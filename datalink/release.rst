@@ -1,6 +1,10 @@
 DataLink Library Release Notes
 ********************************
 
+.. meta::
+   :description: Release notes of the DataLink library: new features and bug fixes of each version since the first public release in 2018, newest first.
+   :keywords: DataLink, release notes, changelog, bug fixes, library versions
+
 The first public release of DataLink was version 1.0.0.106, release date January 16, 2018. 
 
 New Features and Bug Fixes

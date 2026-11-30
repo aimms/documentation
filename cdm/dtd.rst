@@ -1,6 +1,10 @@
 Day-to-day CDM operations
 *************************
 
+.. meta::
+   :description: Day-to-day use of a CDM-enabled app: branches and revisions, checking out, committing and pulling data, error handling and the high-level API.
+   :keywords: CDM, branches, revisions, check out, commit, pull, high-level API, error handling
+
 While the previous chapter focused on adding support for CDM in your model, and adapting your model to using CDM, we will now focus on all aspects of the day-to-day use of a CDM-enabled application by the end-users of your model. 
 
 Most CDM functionality is implemented in a white-box implementation in the section ``Branch and Revision Overview Support`` of the ``AimmsCDM`` library, with some low-level functionality like determining and dealing with individual differences of identifiers at the tuple level, as well as all interaction with CDM service implemented through external functions in the CDM DLL. This approach allows you to inspect most of the inner workings of CDM, and, together with inspecting the `log files <config.html#logging-cdm-actions>`_ produced by CDM, will help analyze any problems there may with your CDM setup.

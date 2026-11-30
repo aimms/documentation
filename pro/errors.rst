@@ -1,6 +1,10 @@
 Commonly Encountered Errors
 ===========================
 
+.. meta::
+   :description: Common aimms PRO errors and how to fix them, such as jobs finishing with errors, Active Directory logon problems and a slow jobs page.
+   :keywords: aimms PRO, errors, troubleshooting, Active Directory, jobs, portal, common problems
+
 This section presents the most common errors that can be encountered during the use of an AIMMS PRO application.
 
 Job finished with errors

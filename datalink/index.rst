@@ -1,6 +1,9 @@
 DataLink Library
 *****************
 
+.. meta::
+   :description: Read and write table-based data sources, such as CSV and Excel files, from aimms with the DataLink library and a provider for each format.
+   :keywords: DataLink, data import, data export, CSV, Excel, providers, tables
 
 .. note:: Since AIMMS 24, the DataLink Library is no longer supported.  See also `AIMMS Product Lifecycle <https://documentation.aimms.com/deprecation-table.html>`_
 
@@ -39,6 +42,7 @@ As schema we consider data sources that are organized as a collection of tables,
 
 
 .. toctree::
+   :maxdepth: 1
 
    whatisdatalink
    datamap

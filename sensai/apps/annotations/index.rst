@@ -1,6 +1,10 @@
 Annotating your model
 =====================
 
+.. meta::
+   :description: How SENSAI annotations in your aimms model work: the syntax, the three levels, rules for every annotation and where errors are reported.
+   :keywords: SENSAI Apps, annotations, model annotations, syntax, errors, AI assistant
+
 .. note::
 
    You do not need to know the annotation syntax to use SENSAI Apps. In a
@@ -14,6 +18,7 @@ Annotating your model
    model, and what each annotation means when you are checking what it wrote.
 
 .. toctree::
+   :maxdepth: 1
 
    exposing
    agents

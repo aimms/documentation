@@ -1,6 +1,10 @@
 Various sections of the configurator
 ====================================
 
+.. meta::
+   :description: The sections of the aimms PRO Configurator: database connection, PRO configuration, migration from PRO 1.0, services and backup management.
+   :keywords: aimms PRO, Configurator, PostgreSQL, database connection, services, backup management
+
 Connection configuration
 ------------------------
 

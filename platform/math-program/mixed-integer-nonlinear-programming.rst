@@ -1,5 +1,10 @@
 Mixed Integer Nonlinear Programming
 ====================================
+
+.. meta::
+   :description: Mixed integer nonlinear programming in aimms: MINLP problems with integer variables and nonlinear terms, the solvers available and an example.
+   :keywords: MINLP, mixed integer nonlinear programming, AOA, BARON, Knitro, solvers
+
 Mixed Integer Nonlinear Programming (MINLP) problems contain nonlinear expressions and integer variables. Mixed integer nonlinear programming problems are in general more difficult to solve than mixed integer programming problems and nonlinear programming problems.
 
 For a full description of the AIMMS Presolver see `the Language Reference <https://documentation.aimms.com/language-reference/optimization-modeling-components/advanced-methods-for-nonlinear-programs/the-aimms-presolver.html>`__.

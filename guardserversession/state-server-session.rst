@@ -2,8 +2,8 @@ Investigate state solver session
 ===================================
 
 .. meta::
-   :description: The state of the solver session may be unexpected, and up for inspection
-   :keywords: data, state, solver session
+   :description: As a model builder, look at the data of a data session or solver session that end-users cannot see, with the GuardServerSession library.
+   :keywords: GuardServerSession, GSS, solver session, data session, investigate, model builder
 
 As an end user, you cannot directly inspect the data used by the data session or by the solver session. 
 As a model builder, you may need to investigate in detail what happens during these sessions.

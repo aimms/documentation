@@ -1,6 +1,10 @@
 What is DataLink?
 *****************
 
+.. meta::
+   :description: What DataLink is: a data importer and exporter library for aimms for table-based sources, how it solves the problem and how to set it up.
+   :keywords: DataLink, introduction, data importer, data exporter, tables, installation
+
 .. 
     Define the particular problem datalink is solving and give an overview on how it does this.
 

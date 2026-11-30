@@ -1,6 +1,10 @@
 AIMMS Application Management
 ============================
 
+.. meta::
+   :description: Publish aimms apps on aimms PRO as .aimmspack files, launch them directly, tag the latest version, manage categories and user access.
+   :keywords: application management, publish app, aimmspack, aimms PRO, app categories, user access
+
 .. |star-latest| image:: images/cog-star-latest.png
 
 Publishing Applications

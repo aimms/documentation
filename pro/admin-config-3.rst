@@ -1,6 +1,10 @@
 Active Data Sessions
 --------------------
 
+.. meta::
+   :description: See all active data sessions on the aimms PRO server and terminate them when needed, from the Configuration menu of the PRO Portal.
+   :keywords: active data sessions, aimms PRO, data sessions, terminate session, configuration
+
 Starting with AIMMS PRO 2.17.1, this page is added to the 'Configuration' menu. It displays the details of all active data sessions and ability to terminate the data session in order to release a seat(license). 
 
 .. image:: images/active-data-sessionsfinal.png

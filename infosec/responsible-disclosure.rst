@@ -1,6 +1,10 @@
 AIMMS Responsible Disclosure Policy
 ===========================================
 
+.. meta::
+   :description: Found a vulnerability in an aimms product or service? How to report it to us, what we promise in return and our hall of fame.
+   :keywords: responsible disclosure, vulnerability, security report, bug bounty, hall of fame, security
+
 Despite all our efforts, it can happen that a vulnerability exists in one of our products or services. AIMMS welcomes reports of security researchers and experts on possible vulnerabilities. If you discover a vulnerability, we would like to know about it so we can take steps to address it as quickly as possible. Help us to better protect our users by sending our security team a report containing information and detailed instructions on how to reproduce the problem. 
 
 Please report your findings to security@aimms.com.

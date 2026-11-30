@@ -3,6 +3,10 @@
 forecasting::ExponentialSmoothing
 =================================
 
+.. meta::
+   :description: Forecast a time series with forecasting::ExponentialSmoothing, a weighted average of the last observation and forecast: formulas, arguments and example.
+   :keywords: ExponentialSmoothing, exponential smoothing, forecasting, time series, Forecasting library, alpha
+
 The exponential smoothing procedure is a time series forecasting
 procedure. This procedure forecasts by weighted average of an
 observation and a previous forecast.

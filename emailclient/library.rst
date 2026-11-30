@@ -1,6 +1,10 @@
 Introduction
 ============
 
+.. meta::
+   :description: Get started with the Email Client library: an example that sends an email from your model, and how to build HTML and text templates for it.
+   :keywords: Email Client, introduction, example, HTML template, text template, send email
+
 The Email Client library provides you with a `API <api.html>`_ to create and send emails from within your model. You can use this library, for instance, to programmatically send emails containing the results of your optimization model to other users in your organization. 
 
 The Email Client library allows creating email message with text and/or HTML body template files on disk, both of which may contain placeholders that will be replaced by the actual text when creating the actual email bodies of an email message. The library also allows you to add attachments, which can be either *file attachments* that are directly visible to the recipient as downloadable files, or *related attachments* that contain, for instance, bitmaps to be displayed in the HTML body of an email that you are creating. 

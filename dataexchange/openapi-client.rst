@@ -1,6 +1,10 @@
 Generating API client code from an OpenAPI specification
 ========================================================
 
+.. meta::
+   :description: Generate aimms API client code from an OpenAPI specification with the Data Exchange library, including JSON schema support and generic clients.
+   :keywords: OpenAPI, API client, code generation, JSON schema, Data Exchange, REST API
+
 Many REST service providers deliver an `OpenAPI specification <https://www.openapis.org/>`_ describing the service endpoints provided by their service and JSON schema for the requests and responses associated with each endpoint.
 
 Auto-generating runtime libraries

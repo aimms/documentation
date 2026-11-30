@@ -1,6 +1,10 @@
 GuardServerSession Library
 **************************
 
+.. meta::
+   :description: Reduce the time to solve incidents in aimms apps with the GuardServerSession library: errors as data, interfaces for users and specialists, logging.
+   :keywords: GuardServerSession, GSS, incidents, support, logging, server sessions, library
+
 The purpose of the GuardServerSession (GSS) library is to reduce the time needed to resolve incidents.
 
 .. toctree::

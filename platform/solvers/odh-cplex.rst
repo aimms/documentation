@@ -1,5 +1,10 @@
 ODH-CPLEX
 ==========
+
+.. meta::
+   :description: Use ODH-CPLEX in aimms for large mixed integer problems on multiprocessor machines, and see which ODH-CPLEX versions are supported.
+   :keywords: ODH-CPLEX, mixed integer programming, MIP, MIQP, multiprocessor, solver
+
 ODH-CPLEX Solver for Mixed Integer Programming
 -------------------------------------------------
 ODH-CPLEX is a high performance solver for :doc:`Mixed Integer Programming (MIP) <../math-program/mixed-integer-programming>` and Mixed Integer Quadratic Programming (MIQP/MIQCP) problems. ODH-CPLEX uses the solver :doc:`CPLEX <cplex>` underneath.
