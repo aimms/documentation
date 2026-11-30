@@ -77,7 +77,7 @@ Reference manuals
     .. grid-item-card:: Python Bridge
         :link: https://documentation.aimms.com/aimmspy/index.html
 
-        aimmspy and pyaimms: aimms and Python together.
+        ``aimmspy`` and ``pyaimms``: aimms and Python together.
 
 
 Platform and deployment
