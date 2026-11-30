@@ -1,6 +1,10 @@
 Providers
 *********
 
+.. meta::
+   :description: DataLink providers translate a source format, such as CSV, into what DataLink understands: how to read and write with them and their limitations.
+   :keywords: DataLink, providers, CSVProvider, read, write, limitations, library repository
+
 The provider is a library from the library repository that is responsible for translating the data source specific format into something that DataLink understands. In the AIMMS model DataLink functions are called and DataLink will use the provider to read and write in the particular format of the data source. So the provider cannot act on its own, it always needs DataLink. For installation see :ref:`LinkDataLinkInstallation`.
 
 Providers are not used directly and so they can be used following the instruction via DataLink. Still, not all providers may behave the same. Because they all have to deal with the peculiarities of the specific format, not all features are guaranteed to work. Some providers may have some limitations. Also it may not be apparent directly how the source is translated to the schema of tables with column names. The extra information about specific providers are given below.

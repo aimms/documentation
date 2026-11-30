@@ -1,6 +1,10 @@
 Adding PRO Libraries to your Project
 ====================================
 
+.. meta::
+   :description: Add the aimms PRO libraries to your project, at creation or later, so your app can run on aimms PRO or the Cloud and talk to the server.
+   :keywords: aimms PRO library, PRO client library, add library, aimms Cloud, project setup, WebUI
+
 When creating a new project in AIMMS 4.40 or higher, you have the option to include the PRO libraries at project creation time. Note that if you include the WebUI library in your project, the PRO library will also be included automatically as a prerequisite.
 
 Install AIMMS PRO System libraries

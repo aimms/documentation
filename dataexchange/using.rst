@@ -1,6 +1,10 @@
 Using the Data Exchange library for communicating data
 ======================================================
 
+.. meta::
+   :description: Map multi-dimensional aimms data to JSON, XML, YAML, CSV, Excel or Parquet with the Data Exchange library, with an example for each format.
+   :keywords: Data Exchange, mappings, examples, JSON, XML, YAML, CSV, Parquet, Excel
+
 The AIMMS Data Exchange library allows mapping multi-dimensional AIMMS data onto tree-based data formats such as JSON, XML or table-based formats such as CSV, Parquet, Excel or database. It does so by letting you describe the repetitive structure of a given format in a mapping file that you can subsequently use to read data of a given format into multi-dimensional identifiers in your model, or write multi-dimensional data in your model to a given format. 
  
 In the mapping file you specify how repetitive structure in the tree-based data binds to indices in your model, and how actual values in the data map to multi-dimensional identifiers over such bound indices.

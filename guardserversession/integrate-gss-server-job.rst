@@ -1,6 +1,10 @@
 Integrate GuardServerSession library with your AIMMS Application
 ==================================================================
 
+.. meta::
+   :description: Integrate the GuardServerSession library in your aimms app to delegate jobs: changes to delegation, input and output cases and actions.
+   :keywords: GuardServerSession, GSS, integration, delegate jobs, server sessions, cases
+
 This article describes how to use the `GuardServerSession` library to delegate jobs from your AIMMS app. 
 The following steps need to be considered:
 

@@ -3,6 +3,10 @@
 forecasting::ExponentialSmoothingTrend
 ======================================
 
+.. meta::
+   :description: Forecast a time series with a trend with forecasting::ExponentialSmoothingTrend: the function prototype, its arguments and an example.
+   :keywords: ExponentialSmoothingTrend, exponential smoothing, trend, forecasting, time series, Forecasting library
+
 The exponential smoothing with trend procedure is a time series
 forecasting procedure. This procedure is an extension from the
 exponential smoothing whereby the forecast also captures a trend. The

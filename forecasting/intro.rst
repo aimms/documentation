@@ -1,6 +1,10 @@
 Introduction
 ************
 
+.. meta::
+   :description: Add the Forecasting library to your aimms model from the Library Repository, and learn its prefix and the restrictions on its use.
+   :keywords: Forecasting library, installation, Library Manager, prefix, restrictions, library repository
+
 Installation
 ------------
 

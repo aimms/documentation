@@ -1,6 +1,10 @@
 Introduction
 =============================================
 
+.. meta::
+   :description: Why the GuardServerSession library exists: end-users solve some incidents themselves, and for the rest specialists get clear session reports.
+   :keywords: GuardServerSession, GSS, introduction, incidents, end users, specialists, support
+
 Thanks to extensive checking and clear reporting of incidents; end-users can handle several incidents themselves.
 For other incidents, they may need to turn to the specialists in their team; 
 asking these specialists questions about the incidents similar to the following:

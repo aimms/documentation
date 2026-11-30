@@ -1,6 +1,10 @@
 Link to Active Directory for Non-AD Member Servers
 --------------------------------------------------
 
+.. meta::
+   :description: Link an aimms PRO environment to an Active Directory domain when the PRO server is not a member of that domain, step by step.
+   :keywords: Active Directory, AD, aimms PRO, non-member server, LDAP, authentication
+
 The AIMMS PRO framework also allows setting up a link to an Active Directory domain, if the PRO server is not a member of the Active Directory domain. In that case, some additional steps are required:
 
 * Your IT department needs to *set up a service account*, with rights to delegate to any service using Kerberos.

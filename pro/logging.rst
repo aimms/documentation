@@ -1,6 +1,10 @@
 Server-side Logging
 ===================
 
+.. meta::
+   :description: Find and configure the logs of the aimms PRO service, portal and server sessions, and change the logging level to trace unexpected errors.
+   :keywords: aimms PRO, logging, log files, log configuration, logging level, troubleshooting
+
 All activities of the AIMMS PRO Service, Portal Service and server-side sessions are logged. Such logs may be useful when tracing the cause of unexpected errors that may occur while running AIMMS PRO.
 
 .. note:: 

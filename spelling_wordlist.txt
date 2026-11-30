@@ -231,3 +231,4 @@ unescaped
 checkable
 recompiles
 labelled
+deprecations

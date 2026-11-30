@@ -1,6 +1,10 @@
 Installation of AIMMS PRO on Windows
 ====================================
 
+.. meta::
+   :description: Install aimms PRO on Windows after the license server: run the installer, choose where data is stored and see the default ports used.
+   :keywords: aimms PRO, installation, Windows, installer, data location, default ports
+
 Now that you have installed the AIMMS Network License Server and set up the required licenses and profiles, you can install AIMMS PRO 2.0. The installer will install three Windows services:
 
 * AIMMS PRO 2.0 Portal Service

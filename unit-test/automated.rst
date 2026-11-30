@@ -1,6 +1,10 @@
 Automated testing
 *****************
 
+.. meta::
+   :description: Run aimms unit tests automatically from the command line with the AIMMSUnitTests.py script, for example in a CI pipeline, with a real example.
+   :keywords: unit testing, automated testing, AIMMSUnitTests.py, command line, CI pipeline, Unit Test library
+
 To run tests in an automated fashion, the AIMMS Unit Test framework comes with a Python script :token:`AIMMSUnitTests.py` that you can call from the command line to run all, or selected tests. You can copy the :token:`AIMMSUnitTest.py` script to your project folder by calling the procedure :token:`aimmsunit::CopyPythonScript`. The arguments of the Python script are:
 
 * the AIMMS version to be used to run the test (e.g. :token:`4.53.1.8`), the test script will automatically download the AIMMS version from the AIMMS download site and unpack it in the *aimms* subfolder of the location from which you run the script. This may take some time when you run the script for the first time.

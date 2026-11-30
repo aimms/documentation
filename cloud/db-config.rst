@@ -1,6 +1,10 @@
 AIMMS Cloud Database and VPN Configuration
 ==========================================
 
+.. meta::
+   :description: Set up a database for your aimms Cloud apps and connect to it through a VPN or a database tunnel, for example with MySQL Workbench.
+   :keywords: aimms Cloud, database, VPN, tunnel, MySQL Workbench, data integration, cloud database
+
 .. note::
 
     This article describes one of the many options for data integration with the AIMMS Cloud. A VPN might not be the best solution for your situation. Use our integration helper in the article :doc:`/dataintegration/index` to see which option fits best.

@@ -1,6 +1,10 @@
 AIMMS Cloud Portal Updates
 ==========================
 
+.. meta::
+   :description: What changed in the aimms Cloud Portal in each release: new pages, improvements and fixes for apps, sessions, tasks and user management.
+   :keywords: aimms Cloud Portal, release notes, portal updates, improvements, bug fixes, changelog
+
 Portal 26.15.3.1 (November 12, 2026)
 ------------------------------------
 

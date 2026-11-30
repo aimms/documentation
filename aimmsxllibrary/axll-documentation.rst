@@ -1,6 +1,10 @@
 AIMMSXL Documentation
 ======================
 
+.. meta::
+   :description: Reference of every AimmsXLLibrary function: open and close workbooks, read and write scalars, sets and multi-dimensional data, and utilities for sheets.
+   :keywords: AimmsXLLibrary, axll, Excel functions, read Excel, write Excel, workbook, function reference
+
 .. aimms:module:: axll
 
 .. aimms:librarymodule:: Library_AimmsXLLibrary

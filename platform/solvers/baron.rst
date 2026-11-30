@@ -1,6 +1,10 @@
 BARON
 ======
 
+.. meta::
+   :description: Use the BARON global optimization solver in aimms for non-convex problems: how to use it, supported versions and options for academic users.
+   :keywords: BARON, global optimization, non-convex, MINLP, solver, academic license
+
 BARON Solver for Global Optimization
 -------------------------------------
 The BARON solver (Branch-And-Reduce Optimization Navigator) is a global optimization (GO) solver: it is a computational system for solving non-convex optimization problems to global optimality. Purely continuous, purely integer, and mixed-integer nonlinear problems can be solved with the software.

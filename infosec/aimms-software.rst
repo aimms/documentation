@@ -1,6 +1,10 @@
 Information security for AIMMS Developer (the software)
 ==========================================================
 
+.. meta::
+   :description: How aimms builds secure software: staff training, development processes, testing, code scanning and the technology stack of aimms Developer.
+   :keywords: information security, secure development, code scanning, testing, aimms Developer, technology stack
+
 We have implemented a collection of measures to make sure we deliver secure software to our customers. 
 
 Staff training

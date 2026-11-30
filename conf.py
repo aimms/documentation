@@ -122,7 +122,12 @@ language = 'en'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This patterns also effect to html_static_path and html_extra_path
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '.venv']
+# .venv: uv sync creates it in the repo (locally and in CI); Sphinx must not read it.
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '.venv', '.venv-*']
+
+# Sphinx 5+ no longer looks up a plain :doc:`page` in the intersphinx inventories
+# (default ['std:doc']). The articles rely on it, so keep the Sphinx 4 behaviour.
+intersphinx_disabled_reftypes = []
 
 # Suppress warnings for broken :doc: cross-references to pages that live in
 # other repos (e.g. language-reference, user-guide). These are pre-existing
@@ -168,6 +173,7 @@ html_theme_options = {
  #   'includehidden': True,
     'titles_only': True,
     'doc_title' : 'Documentation',
+    'home_search_suggestions': 'Cloud Portal, PRO REST API, Network License Server, Release notes, SENSAI, Data Exchange',
     'home_page_title': 'AIMMS Documentation',
     'home_page_description': "AIMMS Documentation is a help resource containing detailed product documentation and other reference materials including user guide, function list, modeling manual, language reference.",
     'display_community_embeddable' : Display_3rd_Party_Extensions,
@@ -178,9 +184,6 @@ html_theme_options = {
     'algolia_appkey': 'acafdefd4d3b6319f20faf2c9052a24b', 
     'algolia_indexname': 'aimms',
     'algolia_hitsperpage': 10,
-    'aimms_support_menu_id': 'documentation',
-    'generate_aimms_support_menu' : True,
-    'display_help_and_feedback' : True,
     'is_github' : True,
     'repo_url' : "https://github.com/aimms/documentation",
 
@@ -295,3 +298,35 @@ highlight_language = 'aimms'
 
 spelling_lang='en_US'
 
+# Icons for the big sections: next to the page title and on the home page cards.
+# The names are the icons in sphinx-aimms-theme (sphinx_aimms_theme/icons).
+html_theme_options['section_icons'] = {
+    'platform/index':                                                'layers',
+    'https://documentation.aimms.com/functionreference/index.html':  'function',
+    'https://documentation.aimms.com/user-guide/index.html':         'book',
+    'https://documentation.aimms.com/language-reference/index.html': 'code',
+    'aimms_modeling':                                                'sigma',
+    'https://documentation.aimms.com/webui/index.html':              'webui',
+    'sensai/index':                                                  'sparkle',
+    'https://documentation.aimms.com/python-bridge/index.html':      'python',
+    'https://documentation.aimms.com/aimmspy/index.html':            'python',
+    'pro/index':                                                     'server',
+    'cloud/index':                                                   'cloud',
+    'dataintegration/index':                                         'exchange',
+    'library-repository':                                            'books',
+    'licsrv/index':                                                  'key',
+    'infosec/index':                                                 'shield',
+    'release-notes':                                                 'release',
+    'cloud/release-notes':                                           'release',
+    'pro/release-notes':                                             'release',
+    'pro-release-notes':                                             'release',
+    'deprecation-table':                                             'hourglass',
+}
+
+# The Learn and download cards on the home page
+html_theme_options['section_icons'].update({
+    'https://elearning.aimms.com/': 'cap',
+    'https://how-to.aimms.com/': 'check',
+    'https://www.aimms.com/support/downloads/#aimms-dev-download': 'download',
+    'https://www.aimms.com/support/downloads/#aimms-other-download': 'box',
+})

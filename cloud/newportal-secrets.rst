@@ -1,6 +1,10 @@
 Secrets
 =======
 
+.. meta::
+   :description: Manage directories and secrets in the aimms Cloud Portal, and control which users and apps can read the sensitive information they hold.
+   :keywords: secrets, directories, aimms Cloud Portal, permissions, access control, sensitive data
+
 The Secrets page provides a centralized interface to manage directories and secrets within the AIMMS PRO environment. It allows authorized users to securely organize, store, and control access to sensitive information required by applications.
 
 Overview

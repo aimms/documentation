@@ -1,6 +1,10 @@
 Mathematical Programming
 ===========================
 
+.. meta::
+   :description: What mathematical programming is: optimize an objective over decision variables and parameters, and the problem types and solvers aimms supports.
+   :keywords: mathematical programming, optimization, objective function, decision variables, solvers, problem types
+
 Mathematical Programming (MP) problems involve the optimization of an objective function that depends on a set of decision variables and fixed parameters. The decision variables, that can be integer or continuous, can have bounds and/or constraints limiting the solution space. The characteristics of the variables and constraints determine the mathematical programming type.
 
 AIMMS as Mathematical Programming Software

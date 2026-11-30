@@ -1,5 +1,10 @@
 Constraint Programming
 =======================
+
+.. meta::
+   :description: Constraint programming in aimms: solve systems of constraints over discrete variables, the CP solvers available and application examples.
+   :keywords: constraint programming, CP, CP Optimizer, solvers, scheduling, discrete variables
+
 Constraint Programming (CP) is the process of solving a system of constraints of various types over a set of unknown discrete variables possibly along with an objective function to be maximized or minimized.  Part of the attraction of Constraint Programming is that it enables the capturing of many structures observed in reality in a very natural manner using e.g. ‘All Different’ and ‘Sequence’ constraints, element valued variables and the Resource and Activity concepts.
 
 AIMMS for Constraint Programming

@@ -1,5 +1,10 @@
 Gurobi
 =========
+
+.. meta::
+   :description: Use Gurobi in aimms for LP, MIP, quadratic and global optimization problems, how to get a Gurobi license and which versions are supported.
+   :keywords: Gurobi, linear programming, MIP, quadratic programming, global optimization, license, solver
+
 As of March 2016, AIMMS no longer resells the Gurobi Solver as part of an AIMMS license, nor is the Gurobi Solver part of the Free AIMMS Academic license going forward. 
 
 Commercial and Academic users that purchased the Gurobi Solver in the past as an add-on to an AIMMS license and have it active and keep it maintained will still receive Gurobi Solver updates with an AIMMS license update going forward. 

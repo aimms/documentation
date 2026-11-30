@@ -1,6 +1,10 @@
 RLink Library Release Notes
 ****************************
 
+.. meta::
+   :description: Release notes of the RLink library: new features and bug fixes of each version since the first public release in March 2018.
+   :keywords: RLink, release notes, changelog, bug fixes, library versions, R
+
 The first public release of RLink was version 1.0.0.1, release date March 14, 2018. 
 
 New Features and Bug Fixes

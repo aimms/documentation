@@ -3,6 +3,9 @@
 AIMMS SDK
 ==============
 
+.. meta::
+   :description: Download the aimms SDK or SDK Server to integrate an aimms optimization model with your own applications, and see its release history.
+   :keywords: aimms SDK, SDK Server, integration, Java, C#, download, release history
 
 The AIMMS SDK (Software Development Kit) extends the integration capabilities of your AIMMS applications. It allows you to integrate an AIMMS optimization model with your custom application through a Java, C# or C++ interface. Typically you would use the AIMMS SDK to start an AIMMS session (either locally or remote), assign data to AIMMS identifiers, run an AIMMS procedure to solve the AIMMS optimization model, and retrieve the (solution) data. Of course, this flow can be adjusted to your preference. For example, you can import data from databases directly into the AIMMS model by calling AIMMS procedures. The AIMMS SDK is backwards compatible and runs with all currently supported AIMMS versions. More details, as well as examples about the AIMMS SDK, can be found in the `AIMMS SDK documentation <http://download.aimms.com/aimms/AimmsSDK/frames.html?frmname=topic&frmfile=index.html>`_.
  

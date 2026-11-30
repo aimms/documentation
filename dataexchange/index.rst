@@ -1,6 +1,10 @@
 Data Exchange Library
 *********************
 
+.. meta::
+   :description: Consume and provide REST APIs from your aimms model and map JSON, XML, CSV, Excel and Parquet data onto identifiers with the Data Exchange library.
+   :keywords: Data Exchange library, DEX, REST API, JSON, XML, CSV, Parquet, mappings
+
 The AIMMS Data Exchange library is your one-stop resource for consuming and providing REST APIs, and map data formats regularly used in such APIs onto identifiers in your model.
 
 The library allows mapping multi-dimensional AIMMS data onto tree-based data formats such as JSON, YAML, XML and table-based formats such as CSV/TSV, Excel, Parquet and databases (as a trivial tree-based format). It does so by letting you describe the repetitive structure of a given JSON, YAML, XML, CSV, Excel, Parquet or database format in a mapping file that you can subsequently use to read data of a given format into multi-dimensional identifiers in your model, or write multi-dimensional data in your model to a given format. If you have an example JSON, YAML, XML, CSV, Excel or Parquet file, creating a mapping file with corresponding identifiers in the model to map the data onto is a fairly straightforward process. 
@@ -23,6 +27,7 @@ The following sections explain the Data Exchange library in more detail.
 .. ====================
 
 .. toctree::
+   :maxdepth: 1
     
    using
    mapping

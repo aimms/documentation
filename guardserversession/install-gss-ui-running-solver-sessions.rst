@@ -1,6 +1,10 @@
 Install UI Inspect Running Solver Sessions
 =============================================
 
+.. meta::
+   :description: Build the GuardServerSession page that shows running solver sessions in your WebUI app: layout, overview table, identifier settings and pivoting.
+   :keywords: GuardServerSession, GSS, solver sessions, running sessions, WebUI, page layout
+
 In this section, the installation of running solver sessions is detailed.
 
 Start

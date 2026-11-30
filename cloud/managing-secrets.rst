@@ -1,6 +1,10 @@
 Managing Secrets
 ================
 
+.. meta::
+   :description: Store and manage customer and user secrets securely on aimms PRO with the secret-manager REST API service and its OpenAPI specification.
+   :keywords: secrets, secret manager, REST API, aimms PRO, security, OpenAPI, credentials
+
 The AIMMS PRO REST API is extended with a new API service called secret-manager, which provides APIs for secure storage and management of customer and user secrets within the PRO environment.
 
 The full OpenAPI specification of this service can be downloaded in YAML/JSON format from the link ``https://[account-name].aimms.cloud/pro/secret-manager/v1/openapi.yaml``.

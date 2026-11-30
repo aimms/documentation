@@ -1,6 +1,10 @@
 AIMMS PRO Cloud Updates
 =======================
 
+.. meta::
+   :description: Release notes of aimms PRO builds on the aimms Cloud Platform since the Cloud and on-premise pipelines split: new features and fixes per release.
+   :keywords: aimms PRO, release notes, aimms Cloud, PRO Cloud, changelog, bug fixes
+
 PRO Cloud build release notes for the AIMMS Cloud Platform pipeline, starting from the point where AIMMS PRO Cloud and on-premise builds diverged. For releases before that split, see the :doc:`AIMMS PRO Release Notes Archive </pro-release-notes>`.
 
 PRO 26.6

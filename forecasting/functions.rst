@@ -1,6 +1,10 @@
 Functions
 **********
 
+.. meta::
+   :description: The forecasting functions of the aimms Forecasting library: moving averages, exponential smoothing with trend and seasonality, and linear regression.
+   :keywords: Forecasting library, functions, moving average, exponential smoothing, linear regression, time series
+
 AIMMS supports the following functions for making forecasts:
 
 .. toctree::

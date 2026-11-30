@@ -1,6 +1,10 @@
 EmailClient Library Release Notes
 **********************************
 
+.. meta::
+   :description: Release notes of the Email Client library: new features and bug fixes of each version since the first public release in 2018.
+   :keywords: Email Client, release notes, changelog, bug fixes, library versions
+
 The first public release of EmailClient was version 0.9.0.15, release date October 4, 2018. 
 
 New Features and Bug Fixes

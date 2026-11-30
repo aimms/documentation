@@ -1,6 +1,10 @@
 Debugging Cloud-enabled Projects
 =================================
 
+.. meta::
+   :description: Debug an aimms Cloud project: open it in developer mode, log on, debug the client session and find out why a server-side session fails.
+   :keywords: debugging, aimms Cloud, aimms PRO, developer mode, server session, client session, AppLauncher
+
 When you start an application via the Portal, the AIMMS AppLauncher downloads the ``.aimmspack`` file from the Cloud, extracts the contents, and starts the installation-free PRO client version of AIMMS with an end-user license obtained from the Cloud backend. Because a PRO client uses an end-user license, you cannot use the AIMMS debugging tools to inspect the client-side project in case of problems. To debug a Cloud-enabled AIMMS project, use the development version of your project with an AIMMS developer license.
 
 Connecting With the Cloud

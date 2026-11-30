@@ -1,11 +1,16 @@
 AIMMS Information Security
 =============================
 
+.. meta::
+   :description: Self-service information on aimms information security for prospects and customers: SOC 2, CSA questionnaires and shared responsibility.
+   :keywords: information security, SOC 2, CSA, shared responsibility, security questionnaire, compliance
+
 In this section of our documentation we provide self-service information on our information security management for our prospects and customers. 
 
 At the bottom of this page and in the navigation pane on the left you find the links to subsequent documentation pages with more details on information security management for both the AIMMS Cloud Platform and for the AIMMS software.
 
 .. toctree::
+    :maxdepth: 1
     :hidden:
 
     cloud-platform-azure

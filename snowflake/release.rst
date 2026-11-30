@@ -1,6 +1,10 @@
 Snowflake Library Release Notes
 **********************************
 
+.. meta::
+   :description: Release notes of the Snowflake library since its first release in 2024, and how Snowflake support moved into the Data Exchange library.
+   :keywords: Snowflake library, release notes, changelog, Data Exchange, bug fixes
+
 The first public release of Snowflake library was version 24.1.1.6, release date Januari 26, 2024. 
 
 .. note

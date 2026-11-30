@@ -1,6 +1,10 @@
 System Requirements
 ===================
 
+.. meta::
+   :description: System requirements of an on-premise aimms PRO server: client and network requirements, concurrent connections and license session counts.
+   :keywords: system requirements, aimms PRO, on-premise, network, concurrent connections, license sessions
+
 .. note::
 
     This section of the AIMMS PRO documentation does *not* apply to the `AIMMS Cloud Platform <../cloud/index.html>`_. See `here <../cloud/requirements.html>`_ for AIMMS Cloud Platform specific system requirements.

@@ -1,8 +1,9 @@
 Using the HTTP Client
 =====================
 
-
-
+.. meta::
+   :description: Use the HTTP Client: synchronous and asynchronous requests, the wait functions, configuration and how to build the request URL.
+   :keywords: HTTP Client, usage, synchronous, asynchronous, wait functions, configuration, URL
 
 Synchronous Request Management
 ------------------------------

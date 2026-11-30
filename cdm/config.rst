@@ -1,6 +1,10 @@
 Configuring your model for CDM
 ******************************
 
+.. meta::
+   :description: Configure your aimms model for CDM: define the data categories to manage, handle dependencies and root sets, and keep your data compatible.
+   :keywords: CDM, configuration, categories, dependencies, root sets, data compatibility, CDM library
+
 After adding the CDM library to your model, you need to configure your model as to how, and which, data in your model needs to be managed through CDM. The main mechanism for setting this up are CDM data *categories*. In this section we'll discuss how you should view CDM categories, and what you should keep in mind when setting up categories to prevent runtime problems.
 
 CDM categories

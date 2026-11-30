@@ -1,5 +1,9 @@
-﻿Data Integration with AIMMS
-================================================
+﻿Data integration
+================
+
+.. meta::
+   :description: Find the right way to bring data into and out of your aimms Cloud apps with the data integration helper: databases, files, APIs and more.
+   :keywords: data integration, aimms Cloud, integration methods, databases, REST API, files, helper
 
 Use this helper to find the right data integration method for your situation. Hover over the options to read more information about them.
 

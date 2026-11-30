@@ -1,6 +1,10 @@
 SAML Support
 ============
 
+.. meta::
+   :description: Link an aimms Cloud environment to a SAML identity provider such as ADFS for single sign-on, role-based authentication and publishing rights.
+   :keywords: SAML, single sign-on, SSO, identity provider, ADFS, authentication, aimms Cloud
+
 The AIMMS Cloud Platform allows you to link any environment to a SAML identity provider (e.g. ADFS) so that your users can be authenticated using your own user management system.
 
 To enable SAML authentication, configure both:

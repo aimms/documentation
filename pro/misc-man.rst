@@ -1,6 +1,10 @@
 Miscellaneous
 =============
 
+.. meta::
+   :description: Other aimms PRO topics: case sensitivity of names and values, and the installation healthcheck that tests whether your PRO server works.
+   :keywords: aimms PRO, case sensitivity, healthcheck, installation check, miscellaneous
+
 Case Sensitivity
 ----------------
 

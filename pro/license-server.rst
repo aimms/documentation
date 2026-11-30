@@ -1,6 +1,10 @@
 Installation and Configuration of the License Server
 ====================================================
 
+.. meta::
+   :description: Install and configure the aimms Network License Server for aimms PRO: set up licenses and license profiles, and maintain the server.
+   :keywords: license server, aimms PRO, licenses, license profiles, installation, maintenance
+
 Before installing AIMMS PRO, you must first install and configure the AIMMS Network License Server. AIMMS PRO requires that you run at least version 4.0 of the AIMMS Network License Server. The latest version is available `here <https://aimms.com/english/developers/downloads/download-aimms/aimms-network-license-server>`_. Executing the installer will install the AIMMS Network License Server service on your server. This service is configured to start automatically.
 
 Installation Location and Default Ports

@@ -1,6 +1,10 @@
 Determining the Application State to Transfer
 ---------------------------------------------
 
+.. meta::
+   :description: Decide which part of your client app's state to send to a server session in aimms PRO, and set the case content to transfer.
+   :keywords: application state, case content, server session, aimms PRO, data transfer, delegation
+
 In many cases, it is not necessary to transfer the entire state of your client application to initiate the server-side session appropriately. In some cases, you may not need to transfer any application state at all, because the arguments of the procedure call initiating the server-side session already provide all the information necessary to retrieve the data that is needed to successfully execute the request.
 
 Specifying Case Content

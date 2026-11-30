@@ -1,6 +1,10 @@
 IPOPT
 =========
 
+.. meta::
+   :description: Use IPOPT, an open source interior point solver for large-scale nonlinear programming, in aimms, and see which versions are supported.
+   :keywords: IPOPT, interior point, nonlinear programming, NLP, open source, solver
+
 IPOPT Solver for Nonlinear Programming
 ----------------------------------------
 The IPOPT solver is an open source :doc:`Nonlinear Programming (NLP) <../math-program/nonlinear-programming>` solver. IPOPT is an Interior Point Optimizer for large-scale nonlinear optimization.

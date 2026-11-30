@@ -1,6 +1,10 @@
 Log Management
 --------------
 
+.. meta::
+   :description: View and download the server logs of aimms PRO on the Log Management page, available to administrators in the ROOT environment.
+   :keywords: log management, aimms PRO, logs, administrator, ROOT environment, PRO Portal
+
 Log Management is the page at AIMMS PRO Portal (starting from AIMMS PRO 2.11) which is available only for admin user at ROOT environment. So to access this page, you need to login as a admin user to ROOT environment, then click on menu item "Configuration" and then click "Log Management". 
 
 This page consists of two sections.

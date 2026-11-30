@@ -1,6 +1,10 @@
 CDM Library Release Notes
 **************************
 
+.. meta::
+   :description: Release notes of the aimms CDM library and service: new features, fixes and which client and service versions work together, newest first.
+   :keywords: CDM, release notes, CDM service, CDM library, compatibility, changelog, bug fixes
+
 The first public release of CDM was version 1.5.0.0, release date April 15, 2018. 
 
 Versions with the same major and minor release number use the same protocol between CDM client and service, and can be interchanged freely. Higher release numbers for a given major and minor release number contain bug fixes and potentially new features that do not break the client-server protocol. The on-demand cloud CDM service, will always start a CDM service instance of the latest available release for a given major and minor release number.

@@ -1,6 +1,10 @@
 Email Client API
 ================
 
+.. meta::
+   :description: Reference of the Email Client library: set the SMTP server, create a message, add recipients and attachments, and send the email from aimms.
+   :keywords: Email Client, API, SMTP, SendMail, email, attachments, function reference
+
 .. js:function::  email::SetServer(_HostName,_Port,_ConnectionType,_AuthType,_UserName,_Password,_OAuth2Token,_CheckCertificate)
 
     Sets the STMP server to use for sending email messages through the :js:func:`email::SendMail` function. Returns 1 if successful, or 0 otherwise.

@@ -1,6 +1,10 @@
 CDM implementation details
 **************************
 
+.. meta::
+   :description: How aimms CDM works inside: the generic and app-specific database structure, element spaces, multi-dimensional data and structural model changes.
+   :keywords: CDM, implementation, database structure, element spaces, multi-dimensional data, structural changes
+
 In order to use CDM effectively, some knowledge of the internal working of CDM and its underlying database design may be useful. In this section we will, at a global level, describe the underlying principles on which CDM is implemented.
 
 General CDM database structure

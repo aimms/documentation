@@ -1,6 +1,10 @@
 Read and Write
 **************
 
+.. meta::
+   :description: Read and write data with DataLink: choose the source and data map, set the read-write attributes and see how types and columns are converted.
+   :keywords: DataLink, read, write, type conversion, column attributes, ReadWriteAttributes
+
 When reading or writing we have to select the source and data map. Also we have to set the ReadWriteAttribute. DataLink should take care of the rest. This include doing type conversions when needed.
 
 

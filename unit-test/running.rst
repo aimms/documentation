@@ -1,6 +1,10 @@
 Running test suites
 *******************
 
+.. meta::
+   :description: Run aimms unit test suites with aimmsunit::RunSelectedTestSuites, inspect the results in detail, name the result file and run from the command line.
+   :keywords: unit testing, run tests, RunSelectedTestSuites, test results, command line, Unit Test library
+
 The function :token:`aimmsunit::RunSelectedTestSuites` will run all, or a selected set of, test suites, determined by the set :token:`aimmsunit::TestSuitesToRun`. This set will be initialized to all available test suites at the start up of the project. If you add test suites, you can call :token:`aimmsunit::DetermineTestSuites` to determine the current collection of tests and test suites.
 
 The function :token:`aimmsunit::RunSelectedTestSuites` will return 1 if all tests succeeded, or 0 otherwise. In addition, the AIMMS Unit Test framework will also indicate the success or failure through the existence of the files :token:`log/AimmsUnit.succeeded` / :token:`log/AimmsUnit.failed` after the tests have been run. The latter provides an easy way to check the test outcome when the tests are run `in an automated fashion <automated.html>`_ from the command line.

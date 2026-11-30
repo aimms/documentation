@@ -1,6 +1,10 @@
 SENSAI
 ======
 
+.. meta::
+   :description: SENSAI is the aimms family of AI assistants: each works inside an optimization app and answers from that app's own model, data and procedures.
+   :keywords: SENSAI, AI assistant, aimms, optimization apps, SENSAI Apps, artificial intelligence
+
 SENSAI is the AIMMS family of AI assistants. Each one works inside an
 optimization application and answers from that application's own model — the data
 it holds and the procedures it runs. The numbers in an answer are the numbers the

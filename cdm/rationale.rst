@@ -1,6 +1,10 @@
 Introduction
 ************
 
+.. meta::
+   :description: Why multi-user scenario planning apps need CDM, how it compares to version control systems, and which data you should manage with it.
+   :keywords: CDM, introduction, scenario planning, version control, multi-user, data management, rationale
+
 In this section we will describe the aspects that make multi-user support for scenario planning applications different from most other database applications.
 
 

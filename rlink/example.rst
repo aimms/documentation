@@ -1,6 +1,10 @@
 Iris Example
 ************
 
+.. meta::
+   :description: A worked RLink example with the iris data set: set up the model, read data into R, read more data and call R scripts from aimms.
+   :keywords: RLink, example, iris data set, R, R scripts, data exchange
+
 This extended example is to demonstrate a simple application of using RLink, and to show what considerations to make when using it. It is not an AIMMS, or R tutorial, nor is it an introduction in machine learning. We will use the :token:`nnet` package that is part of the base install of R. This is a package for feed-forward neural networks with a single hidden layer, and for multinomial log-linear models. 
 
 The three elements of this example are:

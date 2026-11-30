@@ -1,6 +1,10 @@
 HTTP Client Library
 *******************
 
+.. meta::
+   :description: Create and run HTTP requests from your aimms model with the HTTP Client library, a basic low-level API provided as-is (prefer Data Exchange).
+   :keywords: HTTP Client library, HTTP requests, web services, REST, low-level API, aimms model
+
 .. note:: Since AIMMS 24, the HTTP Client Library is no longer supported.  See also `AIMMS Product Lifecycle <https://documentation.aimms.com/deprecation-table.html>`_
 
 
@@ -14,6 +18,7 @@ The HTTP Client library provides a basic API through which HTTP requests can be 
 
 
 .. toctree::
+    :maxdepth: 1
 
     library
     http

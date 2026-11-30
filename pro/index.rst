@@ -1,10 +1,9 @@
-.. image:: ../Images/pro-calendar-128.png
-   :scale: 100
-   :align: right
-   :alt: AIMMS PRO
-
 PRO Platform
 *************
+
+.. meta::
+   :description: Install, configure and run aimms PRO on-premise to deploy your aimms apps in your organization, with administration and release notes.
+   :keywords: aimms PRO, PRO platform, on-premise, deployment, installation, administration
 
 This is the documentation for the AIMMS PRO Platform
 
@@ -20,5 +19,6 @@ This is the documentation for the AIMMS PRO Platform
     project
     api
     Release Notes <release-notes>
+    Release Notes Archive </pro-release-notes>
 	
 

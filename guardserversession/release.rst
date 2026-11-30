@@ -1,6 +1,10 @@
 GuardServerSession Library Release Notes
 *****************************************
 
+.. meta::
+   :description: Release notes of the GuardServerSession library: new features, fixes and the aimms version each library version needs, newest first.
+   :keywords: GuardServerSession, GSS, release notes, changelog, bug fixes, library versions
+
 The first public release of GuardServerSession was version 1.0.0.9, release date November 09, 2022. 
 
 

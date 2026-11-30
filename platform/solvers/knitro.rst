@@ -1,5 +1,10 @@
 Knitro
 =======
+
+.. meta::
+   :description: Use Knitro in aimms for nonlinear and mixed integer nonlinear problems, see its supported versions and how academic users get a license.
+   :keywords: Knitro, nonlinear programming, MINLP, NLP, solver, academic license
+
 The Free Academic License does not contain a Knitro license. A special academic Knitro license is available within the paid academic program.
 
 Knitro Solver for (Mixed Integer) Nonlinear Programming

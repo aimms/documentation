@@ -1,6 +1,10 @@
 DataExchange Library Release Notes
 ==================================
 
+.. meta::
+   :description: Release notes of the Data Exchange library: new features, fixes and the roadmap, with the aimms version each library version needs.
+   :keywords: Data Exchange library, DEX, release notes, roadmap, changelog, bug fixes
+
 The first public release of the DataExchange library was version 1.0.0.18, release date July 10, 2020. 
 
 .. 

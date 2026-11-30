@@ -1,6 +1,10 @@
 Solvers availability
 ====================
 
+.. meta::
+   :description: Which solvers come with aimms, the robust optimization add-on, and which math program types each solver supports, in one overview table.
+   :keywords: solvers availability, solver overview, math program types, robust optimization, licenses
+
 AIMMS, as a complete optimization modeling system, comes with all
 functionality to develop and create complete optimization applications.
 This means that a large set of mathematical model types (Linear, Mixed

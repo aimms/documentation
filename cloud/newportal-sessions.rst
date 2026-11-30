@@ -1,6 +1,10 @@
 Sessions
 ========
 
+.. meta::
+   :description: See every app session of your aimms Cloud environment in one list on the Sessions page: filter, inspect the data tab and find external sessions.
+   :keywords: sessions, aimms Cloud Portal, session list, WebUI, solve, tasks, external sessions
+
 The Sessions page in the AIMMS Cloud Portal gives you a centralized overview of all application sessions that have run in your environment. The new Sessions page replaces the previous three-tab view (WebUI, Solver, Task) with a unified session list, bringing all session types i.e. WebUI, solve, external, verify sessions together in one place with significantly more data, filtering capabilities, and new analysis tools. 
 
 .. note::

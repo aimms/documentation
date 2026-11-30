@@ -1,6 +1,10 @@
 Using the assistant
 ===================
 
+.. meta::
+   :description: Use the AI assistant built into an aimms app: open it, ask it about your data and results, make changes and get better answers.
+   :keywords: SENSAI, AI assistant, using the assistant, questions, end users, better answers
+
 This page is for people who use an AIMMS application that has an AI assistant
 built in. You do not need to know anything about how the application was made.
 

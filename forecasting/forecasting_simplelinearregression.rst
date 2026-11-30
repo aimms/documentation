@@ -3,6 +3,10 @@
 forecasting::SimpleLinearRegression
 ===================================
 
+.. meta::
+   :description: Compute the regression line of two variables with forecasting::SimpleLinearRegression, plus estimates and residuals: formulas, arguments and example.
+   :keywords: SimpleLinearRegression, linear regression, regression line, residuals, forecasting, statistics
+
 The simple linear regression procedure computes the regression line
 coefficients based on the values of the observations for the independent
 and the dependent variables. If desired, the values for variation

@@ -1,6 +1,10 @@
 SENSAI in the Portal
 ====================
 
+.. meta::
+   :description: Ask SENSAI in the aimms Cloud Portal how to do things in the Portal, see what it can and cannot do, and which account feature it needs.
+   :keywords: SENSAI, Portal AI Assistant, aimms Cloud Portal, AI assistant, chat panel, help in the Portal
+
 If your AIMMS Cloud Platform account has a **Portal AI Assistant**
 feature under its contract (see the :doc:`Usage <newportal-usage>`
 page to check), you will see the **SENSAI** icon in the Portal. SENSAI is the AI

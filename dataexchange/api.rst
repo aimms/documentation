@@ -1,6 +1,10 @@
 Methods provided by the Data Exchange library
 =============================================
 
+.. meta::
+   :description: Reference of the Data Exchange library methods: read and write data with mappings, HTTP client and server calls, OAuth2, hashing and encoding.
+   :keywords: Data Exchange library, DEX, API, methods, HTTP client, OAuth2, mappings
+
 The following functions you can use within your model, are exposed by the Data Exchange library.
 
 Methods for reading and writing data

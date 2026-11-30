@@ -1,5 +1,10 @@
 CPLEX
 ==========
+
+.. meta::
+   :description: Use IBM ILOG CPLEX in aimms for LP, MIP and quadratic problems, run it in parallel and see which CPLEX versions aimms supports.
+   :keywords: CPLEX, IBM ILOG, linear programming, MIP, quadratic programming, parallel, solver
+
 IBM ILOG CPLEX Solver
 --------------------------
 The CPLEX solver from IBM ILOG is a high performance solver for :doc:`Linear Programming (LP) <../math-program/linear-programming>`, :doc:`Mixed Integer Programming (MIP) <../math-program/mixed-integer-programming>` and Quadratic Programming (QP/QCP/MIQP/MIQCP) problems. A detailed list of all features supported by CPLEX can be found on our :doc:`Solvers <solvers>` page.

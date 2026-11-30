@@ -1,6 +1,10 @@
 System Requirements
 ====================
 
+.. meta::
+   :description: What your network needs to work with the aimms Cloud Platform: the URLs and ports to allow for production, non-production and the app database.
+   :keywords: system requirements, network, firewall, URLs, ports, aimms Cloud, whitelist
+
 To access and work with the AIMMS Cloud Platform the customer’s network must meet the following requirements:
 
 

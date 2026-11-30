@@ -3,6 +3,10 @@
 What is HTTP?
 =============
 
+.. meta::
+   :description: A short introduction to HTTP for aimms users: the URL, request and response messages, methods, headers and status codes.
+   :keywords: HTTP, URL, request, response, headers, status codes, web protocol
+
 HTTP  (`HyperText Transfer Protocol <https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol>`_) originally was developed as a protocol for the World Wide Web that described how browsers fetch web pages and images from servers. Nowadays, its use case is generalized as one of the standardized ways information systems interact over the internet and exchange data. 
 
 An HTTP server is the system that has some resources and waits for an incoming HTTP request. An HTTP client is a program that can retrieve a resource from an HTTP server by making such request. In order to do so the HTTP client must follow these 4 steps: 

@@ -1,6 +1,10 @@
 AIMMS PRO Release Notes Archive
 ===============================
 
+.. meta::
+   :description: Release notes of aimms PRO up to version 26.6: new features, fixes and changes of each PRO release before the Cloud and on-premise notes were split.
+   :keywords: aimms PRO, release notes, PRO archive, changelog, bug fixes, new features, on-premise
+
 .. note::
 
    Starting from AIMMS PRO 26.6.7, the Cloud Platform and on-premise installations are

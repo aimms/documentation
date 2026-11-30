@@ -1,6 +1,10 @@
 Information security for the AIMMS AI-powered features
 ============================================================================
 
+.. meta::
+   :description: How aimms governs and secures its AI-powered features (SENSAI, SENSAI Pro, SENSAI Apps, SENSAI Data Ready): the EU AI Act, data and risk.
+   :keywords: information security, EU AI Act, SENSAI, Azure OpenAI, data protection, risk classification, AI governance
+
 This page describes how AIMMS governs and secures the AI-powered features available in its products (SENSAI, SENSAI Pro, SENSAI Apps, SENSAI Data Ready). It complements the existing :doc:`AIMMS Cloud Platform (Azure) <cloud-platform-azure>` and :doc:`AIMMS Developer <aimms-software>` information security pages, which cover the underlying platform; this page covers what is specific to the AI-powered features running on top of it.
 
 Provider status and scope

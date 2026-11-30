@@ -3,6 +3,10 @@
 Launching Python, R and other services
 ======================================
 
+.. meta::
+   :description: Launch Python, R and other services from an aimms Cloud app with pro::service::LaunchService (deprecated: move to the Python Bridge).
+   :keywords: LaunchService, Python, R, services, aimms Cloud, deprecated, Python Bridge
+
 .. warning::
 
    ``pro::service::LaunchService`` and ``pro::service::LaunchServiceJson`` described on this page are deprecated. See the :doc:`/deprecation-table` for details. We recommend migrating to `Python Bridge <https://documentation.aimms.com/python-bridge/index.html>`__.

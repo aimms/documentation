@@ -1,6 +1,10 @@
 General Architecture
 ====================
 
+.. meta::
+   :description: The architecture of the aimms Cloud Platform: what users see, the AKS cluster, customer-specific services, and high availability and failover.
+   :keywords: aimms Cloud, architecture, AKS, Kubernetes, high availability, failover, cloud services
+
 To provide you with a better understanding of what's going on in an AIMMS Cloud Platform setup in terms of communication between the various components, we created the following schema. 
 
 .. image:: images/gen-cloud-architecture.png

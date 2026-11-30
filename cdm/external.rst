@@ -3,6 +3,10 @@
 Dealing with external and derived data
 ======================================
 
+.. meta::
+   :description: How CDM deals with external and derived data: the CDM identifier modes, checking out categories with external data and updating external sources.
+   :keywords: CDM, external data, derived data, identifier mode, ExternalSource, ManagedExternalSource, data integration
+
 As discussed in :ref:`data_intro` CDM is designed to manage multi-user data that is owned and managed by an AIMMS scenario planning application, and you should refrain of storing large-scale
 
 - external data such as data imported in the app from e.g. external databases, APIs or ERP systems. Such external data typically is quite large and the app should typically use the latest version of such data. Maintaining multiple versions of such data is not the responsibility of the AIMMS application, but rather of the external system from which the data originates.

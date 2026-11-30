@@ -1,6 +1,10 @@
 Apps (AIMMS Application Management)
 ===================================
 
+.. meta::
+   :description: Create, organize and publish apps in the aimms Cloud Portal: app categories, new versions, app access and setting the latest version.
+   :keywords: aimms Cloud Portal, apps, publish app, app categories, app access, latest version
+
 The Apps page is the central hub for accessing/managing all available applications in your AIMMS Cloud Platform. It allows Admins and App Publishers to interact with and manage app deployments efficiently. And end users can access the apps available to them from this page.
 
 .. image:: images/newportal-app1.png

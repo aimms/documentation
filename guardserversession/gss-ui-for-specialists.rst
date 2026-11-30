@@ -1,6 +1,10 @@
 The GSS User Interface for specialists
 ======================================
 
+.. meta::
+   :description: The GuardServerSession interface for specialists: investigate the session history, errors and profiler data of an end-user's session.
+   :keywords: GuardServerSession, GSS, specialists, session history, investigation, support
+
 It describes the User Interface for specialists supporting end-users of the application at hand.
 
 The User Interface for specialists lets them investigate the components of a Session History easily.

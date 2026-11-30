@@ -1,6 +1,10 @@
 AIMMS Cloud and Data Management
 ================================
 
+.. meta::
+   :description: Where to store data for aimms Cloud apps: files in the published model, PRO central storage, user and shared cases, and central case URLs.
+   :keywords: data management, aimms Cloud, PRO storage, central storage, cases, shared cases, aimmspack
+
 Where to Locate Data
 --------------------
 

@@ -1,5 +1,10 @@
 CONOPT
 ==========
+
+.. meta::
+   :description: Use CONOPT, a large-scale nonlinear programming solver, in aimms with exact second order derivatives, and see its supported versions.
+   :keywords: CONOPT, nonlinear programming, NLP, solver, second order derivatives, supported versions
+
 CONOPT Solver for Nonlinear Programming
 ---------------------------------------
 CONOPT is an efficient large-scale :doc:`Nonlinear Programming (NLP) <../math-program/nonlinear-programming>` solver. AIMMS can compute exact second order derivatives, which can be used by CONOPT to solve certain classes of nonlinear programming models much more efficiently.

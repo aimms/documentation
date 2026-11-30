@@ -3,6 +3,10 @@
 forecasting::ExponentialSmoothingTrendSeasonalityTune
 =====================================================
 
+.. meta::
+   :description: Find the alpha, beta and gamma with the lowest error for exponential smoothing with trend and seasonality, with ExponentialSmoothingTrendSeasonalityTune.
+   :keywords: ExponentialSmoothingTrendSeasonalityTune, tuning, alpha, beta, gamma, seasonality, forecasting
+
 The :aimms:func:`forecasting::ExponentialSmoothingTrendSeasonalityTune` procedure
 is a time series forecasting helper procedure of :aimms:func:`forecasting::ExponentialSmoothingTrendSeasonality` by computing
 the :math:`\alpha`, :math:`\beta`, and :math:`\gamma` for which the mean

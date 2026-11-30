@@ -1,5 +1,10 @@
 Linear Programming
 =====================
+
+.. meta::
+   :description: Linear programming in aimms: what LP problems are, which solvers aimms offers for them and where to learn more in aimms eLearning.
+   :keywords: linear programming, LP, solvers, CPLEX, Gurobi, optimization, eLearning
+
 Linear programming is a mathematical technique used in solving a variety of problems related with management, from scheduling, media selection, financial planning to capital budgeting, transportation and many others, with the special characteristic that linear programming expect always to maximize or minimize some quantity.
 
 Linear programming helps to make the best possible use of available productive resources Linear Programming (LP) problems involve the Linear Optimization of a linear objective function, subject to linear equality and inequality constraints. In addition all variables in a linear programming model are continuous. There are efficient solution methods for linear programming models and even most very large linear programming models can be solved by the :doc:`available linear programming solvers <../solvers/solvers>`.

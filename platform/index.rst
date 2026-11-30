@@ -1,5 +1,9 @@
-AIMMS optimization tooling introduction
-=======================================
+Platform introduction
+=====================
+
+.. meta::
+   :description: Get to know the aimms optimization tooling: the development and deployment platform, technical specifications, solvers and math programming.
+   :keywords: aimms platform, introduction, optimization, solvers, mathematical programming, technical specifications
 
 Get to know the basics about the AIMMS Development & Deployment Platform.
 

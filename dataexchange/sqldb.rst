@@ -3,6 +3,10 @@
 Application Database
 ====================
 
+.. meta::
+   :description: Exchange data between your aimms model and a relational application database with the Data Exchange library: mappings, tables and versions.
+   :keywords: application database, SQL, relational database, Data Exchange, database mapping, tables
+
 In addition to reading and writing data from and to files, the DataExchange library also supports data transfer with relational databases. Together with the capability to create DataExchange mappings from identifier annotations, you can use this functionality for let the Data Exchange library generate an application database for you AIMMS application. Typically one interacts with databases using the query language SQL, but the DataExchange library lets you use mappings used by the row based format here as well.
 
 

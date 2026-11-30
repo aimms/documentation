@@ -1,6 +1,10 @@
 AIMMS PRO and Data Management
 =============================
 
+.. meta::
+   :description: Where to store data for aimms PRO apps: files in the published model, PRO central data management, user cases, shared cases and central storage.
+   :keywords: data management, aimms PRO, central storage, user cases, shared cases, aimmspack
+
 Where to Locate Data
 --------------------
 

@@ -1,6 +1,10 @@
 Install UI Request manager
 ===========================
 
+.. meta::
+   :description: Add the GuardServerSession request manager dialog to your WebUI app: the download and table widgets, identifier settings and widget extensions.
+   :keywords: GuardServerSession, GSS, request manager, WebUI, download widget, table widget
+
 The request manager is a dialog page with name ``gss_request_manager``.
 Please ensure that the slug of that page is ``gss_request_manager`` by closing AIMMS, and checking the ``webui.json`` file.
 

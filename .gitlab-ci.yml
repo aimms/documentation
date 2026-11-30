@@ -1,5 +1,8 @@
+# Full git history: the home page lists the newest pages by the date they were added,
+# and the pages show their last update. A shallow clone gets both wrong.
 variables:
     ANSIBLE_FORCE_COLOR: 'true'
+    GIT_DEPTH: "0"
 
 stages:
   - doc_test
@@ -48,6 +51,18 @@ linkcheck:
   script:
     - uv run sphinx-build -W --keep-going -b linkcheck . _build/linkcheck
 
+# AGENTS.md and CLAUDE.md are generated from sphinx-aimms-theme (the version in uv.lock).
+# Yellow when they are out of date: run `uv run python -m sphinx_aimms_theme.guidelines`
+# and commit the result. Does not block the pipeline.
+ai_guidelines:
+  <<: *on_docker_runner
+  stage: doc_test
+  image: python:3.11-slim
+  before_script: *install_uv
+  script:
+    - uv run python -m sphinx_aimms_theme.guidelines --check
+  allow_failure: true
+
 linkcheck_external:
   <<: *on_docker_runner
   stage: doc_test
@@ -76,6 +91,8 @@ build:
 deploy:
   <<: *on_docker_runner
   stage: doc_deploy
+  # one publish per target at a time: manuals can start this pipeline close together
+  resource_group: production-server
   image: python:3.11-slim
   before_script: *install_uv_with_rsync
   rules:
@@ -148,6 +165,8 @@ build_staging:
 az_deploy:
   <<: *on_docker_runner
   stage: doc_deploy
+  # one publish per target at a time: manuals can start this pipeline close together
+  resource_group: production-azure
   image: mcr.microsoft.com/azure-cli
   before_script: *install_uv_azure
   rules:
@@ -161,6 +180,8 @@ az_deploy:
 upload_html_to_rfx_blob:
   <<: *on_docker_runner
   stage: doc_deploy
+  # one publish per target at a time: manuals can start this pipeline close together
+  resource_group: production-rfx
   image: mcr.microsoft.com/azure-cli
   before_script: *install_uv_azure
   rules:
@@ -187,3 +208,45 @@ upload_html_to_rfx_blob:
       --container rfx-aimms-doc
       --source _build/flat
       --delete-destination true
+
+# --------------------------------------------------------------------------------------
+# One tree for documentation.aimms.com, although every manual is built on its own.
+# Every site reads the others' aimms-menu.json / aimms-recent.json when it is BUILT, so:
+#  - each manual starts this pipeline after its own production deploy
+#    (job update_documentation_site in the manual), so Recently added and the sidebar
+#    here pick up its new pages;
+#  - when this site's menu changes, the jobs below start the manuals that show this
+#    site's menu (parent_site), so their sidebars follow.
+# No loop: a pipeline started by another pipeline (CI_PIPELINE_SOURCE "pipeline")
+# never starts another one.
+.update_manual: &update_manual
+  stage: doc_deploy
+  needs: [deploy, az_deploy]
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "pipeline" || $CI_PIPELINE_SOURCE == "schedule"
+      when: never
+    - if: $CI_COMMIT_BRANCH == "master"
+      changes:
+        # the pages that make the menu: the home toctree and the top-level page titles
+        - index.rst
+        - "*.rst"
+        - "*/index.rst"
+  allow_failure: true
+
+update_function_reference:
+  <<: *update_manual
+  trigger:
+    project: aimms/customer-support/function-reference
+    branch: master
+
+update_user_guide:
+  <<: *update_manual
+  trigger:
+    project: aimms/customer-support/user-guide
+    branch: master
+
+update_language_reference:
+  <<: *update_manual
+  trigger:
+    project: aimms/customer-support/language-reference
+    branch: master

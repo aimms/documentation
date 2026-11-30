@@ -1,6 +1,10 @@
 User Management
 ===============
 
+.. meta::
+   :description: Manage environments, groups and users in the aimms PRO portal, from the ROOT environment to new environments for your organization.
+   :keywords: user management, aimms PRO, environments, groups, users, ROOT environment
+
 .. |star-environment| image:: images/cog-star-environment.png
 
 In the Users area of the portal, you can perform all user management tasks related to AIMMS PRO. The following user management concepts are supported:

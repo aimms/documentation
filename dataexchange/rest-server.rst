@@ -1,6 +1,10 @@
 Providing REST APIs
 ===================
 
+.. meta::
+   :description: Expose your aimms model as a REST API with the Data Exchange library: service end-points, the REST task service, activation and the echo service.
+   :keywords: REST server, REST API, end-points, task service, Data Exchange, expose model
+
 In addition to reading from and writing data to JSON, CSV, XML, Excel and Parquet files, the Data Exchange library also supports exposing your model through a REST API, accepting JSON, CSV, XML, Excel or Parquet data.
 
 Specifying REST task types in your model

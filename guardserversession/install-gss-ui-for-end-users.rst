@@ -1,6 +1,10 @@
 Install GSS interface for end-users
 =====================================
 
+.. meta::
+   :description: Create the GuardServerSession dialog page in your WebUI app where end-users submit an incident report to specialists, step by step.
+   :keywords: GuardServerSession, GSS, install, dialog page, end users, incident report, WebUI
+
 .. image:: images/preview-install-gss-interface-for-end-users.png
     :align: center
 

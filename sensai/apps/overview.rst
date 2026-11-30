@@ -1,6 +1,10 @@
 How SENSAI Apps works
 =====================
 
+.. meta::
+   :description: How SENSAI Apps works: what the assistant can do, where its answers come from, how you build it with the assistant and what you keep control of.
+   :keywords: SENSAI Apps, overview, AI assistant, how it works, model data, control
+
 This page covers what the assistant can do, where its answers come from, how you
 build with it, and what you control. Read it before you decide how much of your
 application to open up.

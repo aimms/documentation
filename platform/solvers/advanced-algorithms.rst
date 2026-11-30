@@ -1,6 +1,10 @@
 Advanced Algorithms for Mathematical Programs
 ==============================================
 
+.. meta::
+   :description: Advanced algorithms for math programs in aimms: outer approximation, Benders decomposition, parallel solver sessions and multi-start for NLP.
+   :keywords: advanced algorithms, outer approximation, Benders decomposition, multi-start, parallel solves, GMP
+
 The solve statement in AIMMS offers a convenient way to execute all necessary steps to generate and solve a single instance of a mathematical program in one simple statement. For most applications, this level of control over the individual steps required to execute the generation and solution process is sufficient. However, for advanced applications, you may need a finer-grained level of control, e.g. to
 
 * work with multiple, differing, instances of a single symbolic mathematical program,

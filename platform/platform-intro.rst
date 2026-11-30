@@ -1,6 +1,10 @@
 AIMMS Developer & Deployment Platform
 ======================================
 
+.. meta::
+   :description: What the aimms Developer and deployment platform offers: an IDE, a modeling language, a WebUI builder and ways to deploy decision support apps.
+   :keywords: aimms Developer, platform, IDE, modeling language, WebUI, deployment, decision support
+
 AIMMS offers a configurable and scalable platform to build and deploy decision support applications.
 
 The AIMMS development environment uniquely combines advanced modeling features and accessible design tools, such as the graphical model explorer, which allow you to build complex applications quickly.

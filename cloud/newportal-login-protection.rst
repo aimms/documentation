@@ -1,6 +1,10 @@
 Login Protection for AIMMS PRO Portal
 =====================================
 
+.. meta::
+   :description: How the aimms PRO Portal protects sign-in against brute-force attacks, what users may notice, such as slower or blocked logins, and the impact.
+   :keywords: login protection, brute force, sign-in, aimms PRO Portal, security, credential stuffing
+
 The AIMMS PRO Portal authentication service includes built-in protection against
 brute-force and credential-stuffing attacks. The authentication server monitors login attempts and applies progressive safeguards when
 repeated failures are detected from the same source. Users who sign in normally are not affected.

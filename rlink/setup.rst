@@ -1,6 +1,10 @@
 Setting up RLink
 ****************
 
+.. meta::
+   :description: Set up RLink: install R and Rcpp, add RLink and DataLink to your model and install the aimms R package, and who is responsible for each part.
+   :keywords: RLink, setup, installation, R, Rcpp, DataLink, R package
+
 In order to run RLink certain conditions should hold. We will explain how these conditions can be met and who is responsible for it.
 
 Requirements and responsibilities

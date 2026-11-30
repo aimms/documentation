@@ -2,6 +2,9 @@
 Source Information
 ******************
 
+.. meta::
+   :description: Get the schema of a data source with DataLink before reading or writing, so you know which tables and columns it contains.
+   :keywords: DataLink, schema, source information, tables, columns, GetSchema
 
 Before reading or writing form a source you may want to understand the source better. For this we need to obtain the schema of the source.
 

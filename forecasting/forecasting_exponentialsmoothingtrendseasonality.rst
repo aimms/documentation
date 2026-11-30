@@ -3,6 +3,10 @@
 forecasting::ExponentialSmoothingTrendSeasonality
 =================================================
 
+.. meta::
+   :description: Forecast a time series with trend and seasonality with forecasting::ExponentialSmoothingTrendSeasonality: prototype, arguments and example.
+   :keywords: ExponentialSmoothingTrendSeasonality, Holt-Winters, seasonality, trend, forecasting, time series
+
 The exponential smoothing with trend and seasonality procedure is a time
 series forecasting procedure. This procedure is an extension from the
 exponential smoothing whereby the forecast also captures both a trend

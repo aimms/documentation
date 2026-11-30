@@ -1,6 +1,10 @@
 App Development & Publishing
 ****************************
 
+.. meta::
+   :description: Prepare an aimms project for the aimms Cloud Platform: add the PRO client and GUI libraries, change the procedures to run on the server and publish.
+   :keywords: app development, publishing, aimms Cloud, aimms PRO library, server procedures, aimmspack
+
 To prepare an AIMMS project for use on the AIMMS Cloud Platform, perform the following steps:
 
 * Add the AIMMS PRO Client and GUI libraries to your project.
@@ -11,6 +15,7 @@ To prepare an AIMMS project for use on the AIMMS Cloud Platform, perform the fol
 Each of these steps is described in the sections below. In addition, we describe the additional features offered by the AIMMS PRO framework that allow you to create customized workflows between your client application and a server-side session executing your (optimization) requests.
 
 .. toctree::
+    :maxdepth: 1
 
     aimms-releases
     library

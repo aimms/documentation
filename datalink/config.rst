@@ -7,6 +7,10 @@
 DataLink configuration
 **********************
 
+.. meta::
+   :description: How to configure DataLink: add the DataLink library and a provider library, set the read and write attributes and define the column mapping.
+   :keywords: DataLink, configuration, provider library, read attributes, write attributes, mapping
+
 Installation and setup
 ======================
 

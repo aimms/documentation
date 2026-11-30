@@ -1,6 +1,10 @@
 Tasks
 =====
 
+.. meta::
+   :description: See and manage the scheduled and background tasks of your aimms apps on the Tasks page of the Cloud Portal, create tasks and run batch actions.
+   :keywords: tasks, aimms Cloud Portal, scheduled tasks, background tasks, create task, batch operations
+
 The Tasks page shows scheduled or background `tasks <https://documentation.aimms.com/cloud/tasks.html>`_ configured within the AIMMS app. Each task entry includes the following information:
 
 .. csv-table::

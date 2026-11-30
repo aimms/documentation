@@ -1,6 +1,10 @@
 Annotation reference
 ====================
 
+.. meta::
+   :description: Reference of every SENSAI annotation: exposure, naming and grouping, safety, prompts, agents, skills, flows, and query and output control.
+   :keywords: SENSAI Apps, annotation reference, exposure, safety, prompts, agents, skills, flows
+
 The assistant writes these annotations and works out which identifiers each one
 belongs on. This page is for checking its work, and for asking it for a specific
 annotation by name.

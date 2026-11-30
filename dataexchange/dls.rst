@@ -1,6 +1,10 @@
 Azure Data Lake Storage
 ***********************
 
+.. meta::
+   :description: Use the Azure Data Lake Storage of your aimms Cloud account: authorization, file systems, file transfers and storing datasets as Parquet files.
+   :keywords: Azure Data Lake Storage, DLS, Parquet, aimms Cloud, Data Exchange, file transfer
+
 Every AIMMS Cloud account is equipped with an Azure Data Lake Storage account. This storage account can be used for storing application data as, for instance, a collection of Parquet files. The use of Parquet files can serve as a faster replacement for storing application data in a database. Storing multiple scenarios of application data can be easily accomplished by storing each scenario as a separate collection of Parquet files in a separate directory in a Data Lake Storage file system. 
 
 Many applications are able to deal with Parquet files, and as such they can serve as an ideal method for data integration with other applications. Data warehouses such as Databricks are built on top of the Parquet format, and Snowflake has integrated support for importing and exporting data through Parquet files. Tools such as PowerBI can directly access Azure Data Lake Storage and work with the data offered in Parquet files.

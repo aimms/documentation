@@ -1,6 +1,10 @@
 Getting Started with AIMMS Library Repositories
 *****************************************************
 
+.. meta::
+   :description: Add a library from the aimms Library Repository to your model, use it, and delete it again when you no longer need it, step by step.
+   :keywords: library repository, add library, delete library, Library Manager, aimms libraries, getting started
+
 How to Add a Library from the Repository?
 ===========================================
 

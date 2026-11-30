@@ -1,6 +1,10 @@
 HTTPClient Library Release Notes
 **********************************
 
+.. meta::
+   :description: Release notes of the HTTP Client library: new features and bug fixes of each version since the first public release in 2017.
+   :keywords: HTTP Client, release notes, changelog, bug fixes, library versions
+
 The first public release of HTTPClient was version 1.0.0.3, release date December 13, 2017. 
 
 

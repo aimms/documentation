@@ -1,6 +1,10 @@
 AIMMS Release Notes
 =====================
 
+.. meta::
+   :description: What changed in each aimms release: new features, improvements and bug fixes per version and build, newest first, so you can decide when to upgrade.
+   :keywords: release notes, aimms versions, new features, bug fixes, changelog, upgrade, aimms Developer
+
 .. topic:: Hotfix Releases
 
    We release Hotfixes for severe bugs as soon as possible after internal testing. For less severe bugs, we may combine several fixes into a single release.

@@ -1,5 +1,9 @@
-AIMMS Product Lifecycle
-===========================
+Product lifecycle
+=================
+
+.. meta::
+   :description: Which aimms features are deprecated or at end of life, the version that removes them, and what to use instead so you can plan your migration in time.
+   :keywords: deprecation, end of life, product lifecycle, deprecated features, removed features, migration, aimms versions
 
 Deprecated and End of Life
 ------------------------------

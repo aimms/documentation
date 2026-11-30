@@ -1,6 +1,10 @@
 Snowflake API
 ================
 
+.. meta::
+   :description: Reference of the Snowflake library: run SQL statements in your Snowflake schema and download or upload bulk data from your aimms model.
+   :keywords: Snowflake library, API, SQL, bulk data, data warehouse, function reference
+
 .. js:function::  sf::ExecuteSQLStatement(stmt,timeout)
 
     Execute a SQL statement `stmt` in the configured schema of the configured Snowflake instance. By default, the function will wait for a maximum of 50 seconds for the execution of the statement to complete. If the execution is completed, the function will return a code of 200, if the execution is still in progress, the function will return 202. In case of any failure the function will return 0. If the execution is still in progress, you can call the function `sf::WaitForSQLStatements` to wait for any SQL statements still in progress.

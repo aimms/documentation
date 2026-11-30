@@ -1,6 +1,10 @@
 Using Messages in Your PRO Applications
 ---------------------------------------
 
+.. meta::
+   :description: Use the aimms PRO messaging between client and server sessions for your own purposes, such as sending updates or data from a running solve.
+   :keywords: aimms PRO, messaging, messages, client session, server session, communication
+
 The messaging mechanism through which client- and server-side sessions communicate, can also be used for other purposes in your own PRO-enabled applications. For instance, you can use it to implement a ’message bus’ through which multiple users of the same application can notify each other of data changes that are also relevant to other users.
 
 Implementing a Message Bus
