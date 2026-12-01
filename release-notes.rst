@@ -511,7 +511,7 @@ Download `here <https://www.aimms.com/support/downloads/#aimms-dev-download>`__.
 Resolved AIMMS Issues
 +++++++++++++++++++++++++
 
--  The `continued solve <https://how-to.aimms.com/Articles/685/685-continued-solve.html>`__ feature for CPLEX and Gurobi did not work for models with indicator constraints or semi-continuous variables.
+-  The `continued solve <https://how-to.aimms.com/articles/685/685-continued-solve.html>`__ feature for CPLEX and Gurobi did not work for models with indicator constraints or semi-continuous variables.
 -  On the introduction of mimalloc as an optional allocator, the default allocator on Linux was changed from malloc to dlmalloc in AIMMS 25.8.1, which could lead to crashes during combined execution of multi-threaded external functions and the AIMMS engine in concurrent memory requests.
 
 --------------
@@ -1230,7 +1230,7 @@ AIMMS Improvements
 Resolved AIMMS Issues
 +++++++++++++++++++++++++
 
--  If a definition of a parameter or set includes a call to a procedure, then this procedure should now have the new property 'UsedInDefinition' set. This new property is used to check that no changes to global identifiers take place within the body of the procedure. If the new procedure property 'UsedInDefinition' is set, a new attribute 'Defines Identifiers' can be specified. This attribute list the identifiers that use the procedure as their definition. See `this How-To article <https://how-to.aimms.com/Articles/672/672-support-for-defining-procedure.html>`__ for more information.
+-  If a definition of a parameter or set includes a call to a procedure, then this procedure should now have the new property 'UsedInDefinition' set. This new property is used to check that no changes to global identifiers take place within the body of the procedure. If the new procedure property 'UsedInDefinition' is set, a new attribute 'Defines Identifiers' can be specified. This attribute list the identifiers that use the procedure as their definition. See `this How-To article <https://how-to.aimms.com/articles/672/672-support-for-defining-procedure.html>`__ for more information.
 
 --------------
 
@@ -3267,7 +3267,7 @@ Resolved AIMMS Issues
 Resolved WebUI Issues
 +++++++++++++++++++++++++
 
--  The disabling/enabling of the Widget Actions for 'Upload...' and 'Download...' (for data or image snapshots) has been made more fine-grained, so you can now hide (but not really disable) them individually and for specific widgets or widget types. More information on how to achieve this through a few lines of CSS in your application specific resources can be found in `this How-to article <https://how-to.aimms.com/Articles/568/568-disable-standard-webui-functions.html>`_ on disabling standard WebUI functions.
+-  The disabling/enabling of the Widget Actions for 'Upload...' and 'Download...' (for data or image snapshots) has been made more fine-grained, so you can now hide (but not really disable) them individually and for specific widgets or widget types. More information on how to achieve this through a few lines of CSS in your application specific resources can be found in `this How-to article <https://how-to.aimms.com/articles/568/568-disable-standard-webui-functions.html>`_ on disabling standard WebUI functions.
 
 --------------
 
@@ -3630,7 +3630,7 @@ Resolved AIMMS Issues
 Resolved WebUI Issues
 +++++++++++++++++++++++++
 
--  The labels of a compact Scalar Widget will now use the available horizontal space better, before inserting an ellipsis. Styling also cooperates better with custom stylesheets and the code used in `this How-To article <https://how-to.aimms.com/Articles/94/94-using-the-scalar-switch-css.html>`__.
+-  The labels of a compact Scalar Widget will now use the available horizontal space better, before inserting an ellipsis. Styling also cooperates better with custom stylesheets and the code used in `this How-To article <https://how-to.aimms.com/articles/94/94-using-the-scalar-switch-css.html>`__.
 
 
 --------------
@@ -5578,7 +5578,7 @@ AIMMS Improvements
   - `DEBUG`: statement level 
   - `TRACE`: field level
 
-  more info on logging can be found `here <https://how-to.aimms.com/Articles/329/329-more-logging.html>`__.
+  more info on logging can be found `here <https://how-to.aimms.com/articles/329/329-more-logging.html>`__.
 
 -  In order to activate the logging configuration (LoggerConfig.xml), in addition to using the `--logcfg` command line option there is now another possibility. When AIMMS is started directly with a project name (for example, double-clicking on a ``.aimms`` project file) and there is a LoggerConfig.xml file in the same folder with the project file, then this LoggerConfig.xml file will be picked up automatically and no `--logcfg` option is needed anymore.   
 -  When exporting an end-user version (creating an ``.aimmspack``) if your application uses libraries from the online library repository, you can now choose to include the sources of these libraries in the ``.aimmspack``. This was already possible for the Windows part but not for the Linux part. So now, also when running on the (Linux) cloud, the sources don't need to be downloaded during startup.
@@ -6771,7 +6771,7 @@ Resolved AIMMS Issues
 -  A syntax error in the SQL query could occur when writing to a database table that uses other quotes than '"' for its column names if the database structure was loaded from a file.
 -  A nodelock license could give an error (error code 104) when a laptop awakes from a sleep/hibernate state while the AIMMS session was still active.
 -  Help was missing for the option ``Database string valued foreign keys``.
--  **IMPORTANT:** A few months later than originally announced, AIMMS does no longer accept compound set constructs in your model and now flags these as an error. Please take measures to reformulate your model to not use compound sets anymore. See also `Deprecation of Compound Sets <https://how-to.aimms.com/Articles/109/109-deprecate-compound-sets-overview.html>`__.
+-  **IMPORTANT:** A few months later than originally announced, AIMMS does no longer accept compound set constructs in your model and now flags these as an error. Please take measures to reformulate your model to not use compound sets anymore. See also `Deprecation of Compound Sets <https://how-to.aimms.com/articles/109/109-deprecate-compound-sets-overview.html>`__.
 -  When the .ams source file was edited in an other editor and tabs were used instead of spaces for the indentation of the model tree, in the attribute windows in AIMMS the code was indented too far. Now both spaces and tabs are recognized as indentation.
 
 WebUI Improvements

@@ -15,5 +15,5 @@ The AIMMS PRO API is tightly coupled with the PRO version. You can download the 
 
     Some examples about `how to use the AIMMS PRO API <https://how-to.aimms.com/C_Deployment/Sub_PRO_API/index.html>`__
     
-    - `Start a Job via PRO API using Java <https://how-to.aimms.com/Articles/98/98-starting-job-aimms-pro-api-java.html>`__
-    - `Start a Job via PRO API using C# <https://how-to.aimms.com/Articles/98/98-starting-job-aimms-pro-api-csharp.html>`__
+    - `Start a Job via PRO API using Java <https://how-to.aimms.com/articles/98/98-starting-job-aimms-pro-api-java.html>`__
+    - `Start a Job via PRO API using C# <https://how-to.aimms.com/articles/98/98-starting-job-aimms-pro-api-csharp.html>`__
