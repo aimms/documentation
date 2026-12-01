@@ -42,11 +42,11 @@ An example call is:
 Related Topics
 ----------------
 
-* `Opearation in PRO Storage <https://how-to.aimms.com/Articles/323/323-pro-storage-auth.html>`_
+* `Opearation in PRO Storage <https://how-to.aimms.com/articles/323/323-pro-storage-auth.html>`_
 
-* `Investigate Performance of AIMMS PRO Job <https://how-to.aimms.com/Articles/310/310-investigate-behavior-pro-job.html>`
+* `Investigate Performance of AIMMS PRO Job <https://how-to.aimms.com/articles/310/310-investigate-behavior-pro-job.html>`
 
-* `Retrieve Solver Log Files in AIMMS PRO <https://how-to.aimms.com/Articles/13/13-Solver-Logging-PRO.html>`
+* `Retrieve Solver Log Files in AIMMS PRO <https://how-to.aimms.com/articles/13/13-Solver-Logging-PRO.html>`
 
 
 

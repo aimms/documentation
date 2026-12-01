@@ -109,5 +109,5 @@ Arguments
 Example
 -------
 
-To further understand about this procedure and library, please use the `Demand Forecasting <https://how-to.aimms.com/Articles/550/550-demand-forecasting.html>`_ example. 
+To further understand about this procedure and library, please use the `Demand Forecasting <https://how-to.aimms.com/articles/550/550-demand-forecasting.html>`_ example. 
 

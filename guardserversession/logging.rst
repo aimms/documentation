@@ -120,7 +120,7 @@ Relevant identifiers for logging
     Log the entry of a procedure, including when the procedure was entered and how much memory was in use.
     In addition, it stores the entry time and the memory in use at entry in the output arguments ``sp_procEnterTimestamp`` and ``p_procEnterMemoryInUse``.
 
-    The techniques used by ``gss::pr_enter`` and ``gss::pr_leave`` are laid out in `Tracing <https://how-to.aimms.com/Articles/497/497-tracing-procedures.html>`_ .
+    The techniques used by ``gss::pr_enter`` and ``gss::pr_leave`` are laid out in `Tracing <https://how-to.aimms.com/articles/497/497-tracing-procedures.html>`_ .
 
     Arguments:
 

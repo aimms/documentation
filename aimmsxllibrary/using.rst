@@ -14,7 +14,7 @@ The workflow for integrating external Excel files with your AIMMS model is illus
 Import the Library in your Project
 ------------------------------------
 
-The ``AimmsXLLibrary`` is a collection of functions to do this and more. It is provided as a system library and you can add it to your project from the library manager, as detailed in :doc:`Articles/84/84-using-libraries`
+The ``AimmsXLLibrary`` is a collection of functions to do this and more. It is provided as a system library and you can add it to your project from the library manager, as detailed in :doc:`articles/84/84-using-libraries`
 
 You can read/write data both in tabular (a list or composite table) or matrix formats. Matrix formats are particularly popular when solving network problems because you need the distances between each nodes in your network and this is typically represented in the form of a distance matrix. 
 

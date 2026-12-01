@@ -15,7 +15,7 @@ However, beware that using the solver lease is not a general replacement for usi
 
 As an alternative to using solver leases, or after a failure acquiring a solver lease, you can use ``pro::delegateToServer``. 
 With ``pro::delegateToServer`` your job will be queued and executed whenever the appropriate resources become available. 
-As you may know, the call to ``pro::delegateToServer`` can be made without waiting for completion, such that the user of your application can continue to work with your application whilst the solve is queued or executed. See `Create responding applications <https://how-to.aimms.com/Articles/331/331-responding-applications.html>`_ for tips on making a long running solve in your application responding.
+As you may know, the call to ``pro::delegateToServer`` can be made without waiting for completion, such that the user of your application can continue to work with your application whilst the solve is queued or executed. See `Create responding applications <https://how-to.aimms.com/articles/331/331-responding-applications.html>`_ for tips on making a long running solve in your application responding.
 
 .. In addition, it should be noted that ``pro::solverlease::AcquireSolverLease`` is a blocking call. 
 .. Another difference with DelegateToServer is that running the leased solver is a blocking call, i.e. the user-interface will not be updated when that solve is running.
