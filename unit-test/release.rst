@@ -9,6 +9,11 @@ The first public release of AIMMSUnitTest was version 1.0.0.32, release date Dec
 
 New Features and Bug Fixes
 --------------------------
+27.1.1.1 [03-12-2026]
+	- Released with the aimms 27.1 version number, for the aimms 27.1 release.
+	- Updated third-party libraries to versions with security fixes.
+	- ``AIMMSUnitTest.py`` now stops with an error when downloading aimms stalls, instead of waiting forever.
+
 26.1.2.1 [07-10-2026]
 	- Changed semantics of the `SubString` function in AIMMS 26.6.1 caused `aimmsunit::DeterminePrefixes` to end up in an infinite loop.
 

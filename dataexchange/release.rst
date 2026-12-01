@@ -17,6 +17,13 @@ The first public release of the DataExchange library was version 1.0.0.18, relea
 
 New Features and Bug Fixes
 --------------------------
+27.1.1.2 [03-12-2026]
+	- Released with the aimms 27.1 version number, for the aimms 27.1 release.
+	- Updated third-party libraries to versions with security fixes.
+	- ``dex::JWTEncode`` with a payload that is not valid JSON could crash aimms. It now raises an error and returns 0.
+	- Writing a row-based table could leave cells of an integer index column empty.
+	- The ``DataExchange.APIClient`` log and the telemetry no longer show credentials that are part of a request URL, such as an Azure SAS signature or an AWS signature: their values are replaced by ``***``.
+
 26.3.4.1 [12-11-2026]
 	- Some symbols in the CDM shared libraries on Linux remained undefined during the build and could not resolve on stock Redhat 8.
 

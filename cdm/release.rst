@@ -11,6 +11,11 @@ Versions with the same major and minor release number use the same protocol betw
 
 New Features and Bug Fixes
 --------------------------
+27.1.1.1 [03-12-2026]
+	- Released with the aimms 27.1 version number, for the aimms 27.1 release.
+	- Updated third-party libraries to versions with security fixes.
+	- On Linux, the CDM service now refuses an upload URL or database path that contains ``$`` or a backtick (error 2193). A crafted URL could otherwise run commands on the server.
+
 26.4.4.1 [12-11-2026]
 	- Some symbols in the CDM shared libraries on Linux remained undefined during the build and could not resolve on stock Redhat 8.
 	
