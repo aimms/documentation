@@ -17,6 +17,9 @@ The first public release of the DataExchange library was version 1.0.0.18, relea
 
 New Features and Bug Fixes
 --------------------------
+27.1.1.2 [02-12-2026]
+	- Security related query parameters might end up visible in the log files, and and now redacted. 
+
 26.3.4.1 [12-11-2026]
 	- Some symbols in the CDM shared libraries on Linux remained undefined during the build and could not resolve on stock Redhat 8.
 
