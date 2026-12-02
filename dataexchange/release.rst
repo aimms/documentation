@@ -17,6 +17,9 @@ The first public release of the DataExchange library was version 1.0.0.18, relea
 
 New Features and Bug Fixes
 --------------------------
+27.1.2.1 [02-12-2026]
+	- The ``force-dense`` attribute can now be specified on a ``RowMapping`` in row-based mappings. When reading, every row for which all label columns hold a value is marked in the ``force-dense`` identifier, even if all of its data columns are empty. When writing, a row is written for every tuple in the identifier. See :ref:`DEX_force_dense`.
+
 27.1.1.2 [02-12-2026]
 	- Security related query parameters might end up visible in the log files, and are now redacted. 
 
