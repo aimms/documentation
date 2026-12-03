@@ -17,6 +17,22 @@ AIMMS 27.1
 
 
 
+AIMMS 27.1.2 Release (December 03, 2026 - build 27.1.2.1).
+------------------------------------------------------------------------------------------
+
+Download `here <https://www.aimms.com/support/downloads/#aimms-dev-download>`__.
+
+Resolved AIMMS Issues
++++++++++++++++++++++++++
+
+-  The Library Manager and the Library Repository showed the old aimms logo. They now show the new logo.
+
+--------------
+
+
+
+
+
 AIMMS 27.1.1 Release (December 03, 2026 - build 27.1.1.1).
 ------------------------------------------------------------------------------------------
 
