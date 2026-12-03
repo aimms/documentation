@@ -12,6 +12,32 @@ AIMMS Release Notes
 This page provides details of changes made in each AIMMS version. For an overview of our feature releases, see `New Features <https://www.aimms.com/support/new-features/>`__.
 
 #############
+AIMMS 27.1
+#############
+
+
+
+AIMMS 27.1.1 Release (December 03, 2026 - build 27.1.1.1).
+------------------------------------------------------------------------------------------
+
+Download `here <https://www.aimms.com/support/downloads/#aimms-dev-download>`__.
+
+SENSAI Improvements
++++++++++++++++++++++++++
+
+-  When SENSAI asked for approval before changing data in an app, the request named the identifier by its internal name and showed only the new value. It now names the identifier by its ``bridge::Title``, if specified, and also shows the value it holds now, for example "Set Demo Parameter = 10 (currently 5)".
+
+Resolved AIMMS Issues
++++++++++++++++++++++++++
+
+-  The procedure ``DirectoryGetFiles`` now reports errors when things go wrong. Before, it just silently continued.
+-  aimms has a new logo and brand. The application icon, splash screen, start page, About box and installer show the new logo, and the product name is written in lowercase.
+-  Updated the ``apr-util`` library inside ``log4cxx.dll`` to version 1.6.5, which has security fixes.
+
+--------------
+
+
+#############
 AIMMS 26.9
 #############
 
