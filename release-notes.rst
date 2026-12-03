@@ -32,7 +32,7 @@ Resolved AIMMS Issues
 
 -  The procedure ``DirectoryGetFiles`` now reports errors when things go wrong. Before, it just silently continued.
 -  aimms has a new logo and brand. The application icon, splash screen, start page, About box and installer show the new logo, and the product name is written in lowercase.
--  Updated the ``apr-util`` library inside ``log4cxx.dll`` to version 1.6.5, which has security fixes.
+-  Updated third-party libraries to versions with security fixes.
 
 --------------
 
