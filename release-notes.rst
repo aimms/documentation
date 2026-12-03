@@ -12,8 +12,133 @@ AIMMS Release Notes
 This page provides details of changes made in each AIMMS version. For an overview of our feature releases, see `New Features <https://www.aimms.com/support/new-features/>`__.
 
 #############
+AIMMS 27.1
+#############
+
+
+
+AIMMS 27.1.2 Release (December 03, 2026 - build 27.1.2.1).
+------------------------------------------------------------------------------------------
+
+Download `here <https://www.aimms.com/support/downloads/#aimms-dev-download>`__.
+
+Resolved AIMMS Issues
++++++++++++++++++++++++++
+
+-  The Library Manager and the Library Repository showed the old aimms logo. They now show the new logo.
+
+--------------
+
+
+
+
+
+AIMMS 27.1.1 Release (December 03, 2026 - build 27.1.1.1).
+------------------------------------------------------------------------------------------
+
+Download `here <https://www.aimms.com/support/downloads/#aimms-dev-download>`__.
+
+SENSAI Improvements
++++++++++++++++++++++++++
+
+-  When SENSAI asked for approval before changing data in an app, the request named the identifier by its internal name and showed only the new value. It now names the identifier by its ``bridge::Title``, if specified, and also shows the value it holds now, for example "Set Demo Parameter = 10 (currently 5)".
+
+Resolved AIMMS Issues
++++++++++++++++++++++++++
+
+-  The procedure ``DirectoryGetFiles`` now reports errors when things go wrong. Before, it just silently continued.
+-  aimms has a new logo and brand. The application icon, splash screen, start page, About box and installer show the new logo, and the product name is written in lowercase.
+-  Updated third-party libraries to versions with security fixes.
+
+--------------
+
+
+#############
+AIMMS 26.9
+#############
+
+
+
+AIMMS 26.9.1 Release (November 30, 2026 - build 26.9.1.1).
+------------------------------------------------------------------------------------------
+
+Download `here <https://www.aimms.com/support/downloads/#aimms-dev-download>`__.
+
+SENSAI Improvements
++++++++++++++++++++++++++
+
+-  When SENSAI added a procedure argument that was not declared yet, the whole edit was rolled back without saying how to fix it, and SENSAI spent a long time retrying. The reply now says to create the argument first and resend the change.
+-  App developers had to explain in their own annotations how SENSAI's data tools behave. The tool descriptions now cover cells that are not stored or locked, defined and conditioned identifiers, tooltips, sibling subsets and grouping without aggregations.
+-  SENSAI can now pass a list of elements or a table of values to a procedure, and read back its set and indexed results.
+-  SENSAI could read and write an element of a sibling subset outside an identifier's own domain, and a filter on a subset's index failed without a useful message. Such elements are now refused, and the filter error shows the form to use.
+-  When SENSAI read data with an expression that used one of AIMMS's own functions, such as ``Abs`` or ``Max``, WebUI showed an error about a function handle. Such expressions now run without that error.
+-  When SENSAI read data with an index that the query did not include, WebUI showed an error about the scope of that index. SENSAI now gets a message it can act on, and WebUI shows no error.
+-  In the AIMMS IDE, SENSAI's file search missed files in subfolders. It now finds them.
+-  For the end users of an application, SENSAI could show data and names that the application hides. They now stay hidden.
+-  Undo in SENSAI could also revert changes that the model made afterwards. SENSAI now refuses such an undo and says what to do instead.
+-  SENSAI could report a change as made when AIMMS had not made it. SENSAI now says why the change was not made.
+-  After an earlier error, SENSAI was not told when a definition failed, and an application could keep showing old values. SENSAI now gets the error and the current values.
+-  When SENSAI ran a procedure, special values such as ``na`` and ``inf`` and the units of its results were lost. They are now kept.
+-  SENSAI could report values that differ from what AIMMS shows, for example an average of temperatures in degrees Celsius or a sorted list of grouped data. SENSAI now reports the values AIMMS shows.
+-  SENSAI could change data that the app had made read-only with the ``webui::FlagsIdentifier`` annotation when asked to recalculate it (for example, to double it) or to clear it. It now leaves such read-only data unchanged and tells the user that these values cannot be changed.
+-  When SENSAI asked for app data grouped in a way that did not fit that data, it got an unclear error and needed extra attempts, which slowed down its answers. It now gets an explanation of the problem and an example that works, so it gets the data on its next try.
+
+Resolved AIMMS Issues
++++++++++++++++++++++++++
+
+-  On a computer whose name contains characters such as Chinese characters, AIMMS could not log on to a network license server and reported "No logon response". It now logs on.
+-  On Linux, when an external library failed to load, the error message showed a misleading follow-up error instead of the real reason. The message now names the library's full path and the actual cause.
+-  ``GMP::Instance::GetInfeasibleData`` is faster for some infeasible models solved with CPLEX or GUROBI. These solvers now tell AIMMS which bound of a variable is part of the irreducible infeasible set (IIS), so the IIS no longer has to be calculated a second time for variables with both a finite lower and upper bound. As a result, the reported parameters can differ slightly from before.
+-  If the range set of an element parameter was filled in ``MainInitialization`` and the element parameter had an ``InitialData`` specified, then that ``InitialData`` was not working correctly. Now for this specific situation the ``InitialData`` is applied after ``MainInitialization`` has run. The same mechanism also applies when a set in the index domain of a parameter is only filled during ``MainInitialization``. The old sequence was: first assign all initial data and then run ``MainInitialization`` (and library initialization) procedures. Now, after these procedures have run, the initial data that could not be assigned because of empty sets is tried to be assigned again.
+-  A ``raise warning`` statement with a text longer than 4096 characters could crash AIMMS. The text is now cut to fit.
+-  Reading a damaged case file could crash AIMMS. It now reports that the case file is corrupt.
+-  When a project had saved options for several CONOPT 3.14 versions that are no longer installed, AIMMS copied the options of the first one it found instead of the newest. It now copies the newest.
+-  ``IdentifierMemory`` reported too little memory for sets and horizons. It now includes the set itself.
+-  AimmsCmd could crash on a very long command or on a command with more than 32 indices, and hang on a set range that ends at 2147483647. It now reads long commands and such ranges, and reports an error for too many indices.
+-  When the presolver found a mathematical program infeasible, AIMMS could crash or report the wrong columns in the infeasibility details. It now reports the right columns.
+
+--------------
+
+
+#############
 AIMMS 26.8
 #############
+
+
+
+AIMMS 26.8.2 Release (November 25, 2026 - build 26.8.2.1).
+------------------------------------------------------------------------------------------
+
+Download `here <https://www.aimms.com/support/downloads/#aimms-dev-download>`__.
+
+SENSAI Improvements
++++++++++++++++++++++++++
+
+-  SENSAI wrote into rows that the app locks through ``webui::FlagsIdentifier``, and could not see an identifier's tooltip or whether it is defined or conditioned. Locked rows are now skipped and listed (a write to locked rows only is refused), and describe and inspect show ``defined``, ``conditioned`` and the tooltip.
+-  SENSAI could not read a module's identifier through an expression that used one of the module's indices without its prefix: the query did not compile. The prefix is now added (for example ``ct`` becomes ``om::cts::ct``).
+-  SENSAI's writes to cells outside an identifier's domain condition were dropped without a word, and a write to a defined identifier gave no useful reason. Such cells are now listed as not stored (a write outside the condition only is refused), and a defined identifier is refused with a pointer to its inputs.
+-  When SENSAI compared data across cases, elements present in only some of the cases were silently left out of the comparison. Such elements are now included, SENSAI says in which cases they are not present, and it can read any case file in the project's data folder.
+-  SENSAI can now read model data in another unit, such as a distance in miles instead of kilometers or an energy amount in MWh instead of GWh, for whole tables, filters, totals and sorted lists, using the unit conversions defined in the model. Before, it could read only one number at a time in another unit this way.
+-  When SENSAI could not use a library identifier in a calculation because the library keeps it out of its interface, it did not say how to change the model to allow this. It now also suggests adding the identifier to the library's interface.
+-  After SENSAI changed data whose ``UponChange`` procedure is marked read-only (``bridge::ReadOnlyHint`` or ``bridge::SafeMode`` "readonly"), it told the user that this procedure had run, and it could refuse to undo the change. In an app, or in the IDE in end-user mode, SENSAI no longer mentions such a procedure, and it undoes the change when asked.
+-  When SENSAI was asked to list the elements of a set in a particular order, for example in reverse order, its first attempt to read them failed and it had to try again. SENSAI now gets the elements in the requested order in one step.
+-  Pressing Tab in the SENSAI chat could make AIMMS hang. Tab now moves around inside the chat.
+-  SENSAI skills for the end users of an application can now be kept as files in the project folder ``sensai/skills/app``, and an aimmspack now includes them, so they also work in the AIMMS Cloud; skills in ``sensai/skills/developer``, meant for the app developer only, are left out of the aimmspack. Skill files in the older Markdown format directly in ``sensai/skills`` are no longer read, but SENSAI in the AIMMS IDE converts them to the new format with its new skill "Convert old skill files", for example when you ask it to convert your old skill files.
+
+Resolved AIMMS Issues
++++++++++++++++++++++++++
+
+-  The attribute wizard for the range attribute of a variable or parameter is now showing more specifically what range 'integer' means in both cases.
+-  ``GMP::SolverSession::GetIIS`` and the IIS in the listing file only contained part of the conflict when the CPLEX conflict refiner stopped before the conflict was minimal, for example because of a time limit. Now the whole conflict is returned, and the listing file notes that the IIS may not be minimal.
+-  ``GMP::Instance::GetInfeasibleData`` could crash, run out of memory or report too many parameters when the infeasibility involved constraints with sums over large sets. It uses far less memory for such constraints, no longer reports parameters that multiply a variable that doesn't exist, and now also reports the domain restriction of a variable that could be switched off.
+-  A WebUI app on the AIMMS Cloud could stop responding, with the busy indicator staying on screen, when it refreshed the WebUI while loading the results of a solve delegated to the server and another procedure was started from the WebUI at that moment. Such apps now keep updating, and the busy indicator disappears when the work is done.
+-  Copying a unit parameter declaration with a definition to a procedure or function now does remove the definition attribute, as the confirmation dialog already mentioned.
+-  Passing an argument without a unit to a procedure argument whose unit is given by a local unit parameter no longer leads to a severe internal error; the unit parameter now gets the unitless unit.
+-  Passing unitless data to a procedure argument whose unit is [-] no longer gives warnings that the units are not commensurate.
+
+--------------
+
+
 
 
 

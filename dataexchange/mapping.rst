@@ -268,6 +268,8 @@ The range-existing attribute
 
 If the identifier associated with a ``maps-to`` attribute is an element parameter, the ``range-existing`` attribute can be used to that any values encountered that do not correspond to an existing element in the range set, should be skipped, rather than creating a new element in the range set for such a value. When an non-existing element is encountered, the Data Exchange library will follow the ``skip-non-existing`` attribute to determine whether to raise an error, to skip the value, or to skip the value but raise a warning to the model.
 
+.. _DEX_force_dense:
+
 The force-dense attribute
 -------------------------
 
@@ -280,6 +282,41 @@ Enforcing a density pattern may be important when the bound indices are generate
         None of the ``maps-to``, ``write-filter`` and ``force-dense`` attributes may contain an identifier *slice*, but must be bound to indices in the mapping for *all* dimensions of the given identifier. *Thus, for instance, specifying a value of 1 to the* ``force-dense`` *attribute to enforce full density is not allowed.* Instead you should create a full-dimensional parameter holding 1 for every tuple in its domain and assign that to the  ``force-dense`` attribute. 
         
         To enforce slicing for a particular index, you can specify an ``ExternalBinding`` node directly underneath the root node of the mapping.
+
+Force-dense on row mappings
++++++++++++++++++++++++++++
+
+For row-based formats (CSV/TSV, Excel, Parquet or database), you can also specify the ``force-dense`` attribute on a ``RowMapping``. The identifier must be defined over the indices bound by the label columns of the row, i.e., the ``ColumnMapping`` elements with a ``binds-to`` attribute, together with any index bound through an ``iterative-binds-to`` attribute on the ``RowMapping`` itself.
+
+* When reading, the library will assign a value of 1 to the ``force-dense`` identifier for every row in which *all* label columns hold a value, regardless of whether any of the data columns in that row hold a value. Rows in which one or more label columns are empty are skipped, and are not marked. This allows you to determine which rows were present in the file, even if all of its data cells were empty.
+* When writing, the library will write a row for every tuple in the ``force-dense`` identifier, and leave the cells of data columns for which no data is present empty (or fill them with the default value, if the ``write-defaults`` attribute is set).
+
+For example, with the mapping
+
+.. code-block:: xml
+
+    <AimmsCSVMapping>
+        <RowMapping name="table1" force-dense="RowExists(i,j)">
+            <ColumnMapping name="i" binds-to="i"/>
+            <ColumnMapping name="j" binds-to="j"/>
+            <ColumnMapping name="val" maps-to="Val(i,j)"/>
+        </RowMapping>
+    </AimmsCSVMapping>
+
+reading the CSV file
+
+.. code-block:: none
+
+    i,j,val
+    a,x,1
+    a,y,
+    ,y,3
+
+will assign ``RowExists('a','x')`` and ``RowExists('a','y')`` a value of 1, and ``Val('a','x')`` a value of 1. The last row is skipped because the label column ``i`` is empty.
+
+.. note::
+
+    The ``force-dense`` attribute on a ``ColumnMapping`` only marks the tuples of cells that actually hold a value. Thus, it cannot be used to detect rows that are present but contain no data. Use the ``force-dense`` attribute on the ``RowMapping`` for this purpose.
 
 The dense-children attribute
 ----------------------------
