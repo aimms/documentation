@@ -43,11 +43,15 @@ SENSAI Improvements
 
 -  When SENSAI asked for approval before changing data in an app, the request named the identifier by its internal name and showed only the new value. It now names the identifier by its ``bridge::Title``, if specified, and also shows the value it holds now, for example "Set Demo Parameter = 10 (currently 5)".
 
+AIMMS Improvements
++++++++++++++++++++++++++
+
+-  aimms now uses the new aimms logo. Nothing changes in how the app works. See the new look at `aimms.com <https://www.aimms.com>`__.
+
 Resolved AIMMS Issues
 +++++++++++++++++++++++++
 
 -  The procedure ``DirectoryGetFiles`` now reports errors when things go wrong. Before, it just silently continued.
--  aimms has a new logo and brand. The application icon, splash screen, start page, About box and installer show the new logo, and the product name is written in lowercase.
 -  Updated third-party libraries to versions with security fixes.
 
 --------------
