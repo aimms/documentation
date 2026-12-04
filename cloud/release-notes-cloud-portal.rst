@@ -5,8 +5,23 @@ AIMMS Cloud Portal Updates
    :description: What changed in the aimms Cloud Portal in each release: new pages, improvements and fixes for apps, sessions, tasks and user management.
    :keywords: aimms Cloud Portal, release notes, portal updates, improvements, bug fixes, changelog
 
+Portal 27.1.1.3 (December 4, 2026)
+----------------------------------
+
+**Improvements**
+
+* All lists in the Portal now look and work the same way. Each row has a ⋮ menu with its actions, and the toolbar shows only the actions you can use on the rows you selected. You can sort, resize, reorder and hide columns from the column header, and each list remembers your column settings. You can reset them in Manage columns. Every list also has the same filter bar.
+
+* Right-click any cell in a Portal list to copy its value or to filter the list on that value.
+
+* Browser tabs now show the name of the Portal page you are on, instead of "AIMMS Cloud Portal" for every tab. This makes it easier to tell tabs apart when you have more than one open.
+
+* The Usage page now shows features and quotas in separate sections, and each feature shows the name of the product it belongs to.
+
 Portal 27.1.1.0 (December 3, 2026)
 ----------------------------------
+
+**Improvements**
 
 * The aimms Cloud Portal has been updated to the new aimms branding, including the new aimms logo. Nothing changes in how the Portal works. See the new look at `aimms.com <https://www.aimms.com/>`_.
 
