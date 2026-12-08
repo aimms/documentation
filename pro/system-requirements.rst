@@ -7,9 +7,9 @@ System Requirements
 
 .. note::
 
-    This section of the AIMMS PRO documentation does *not* apply to the `AIMMS Cloud Platform <../cloud/index.html>`_. See `here <../cloud/requirements.html>`_ for AIMMS Cloud Platform specific system requirements.
+    This section of the aimms PRO documentation does *not* apply to the `aimms Cloud Platform <../cloud/index.html>`_. See `here <../cloud/requirements.html>`_ for aimms Cloud Platform specific system requirements.
 
-AIMMS PRO comprises both server- and client-side components. In this section we will describe the minimum server requirements for running AIMMS PRO, as well as requirements for desktop users connecting to the AIMMS PRO Server through the AIMMS PRO client.
+aimms PRO comprises both server- and client-side components. In this section we will describe the minimum server requirements for running aimms PRO, as well as requirements for desktop users connecting to the aimms PRO Server through the aimms PRO client.
 
 Minimum Server Requirements
 ---------------------------
@@ -25,12 +25,12 @@ The minimum server requirements for **Windows Server** are:
 
 	For Windows Server lower than 2016 you may need to install an update for Universal C Runtime (CRT). Please refer `Update for Universal C Runtime in Windows <https://support.microsoft.com/en-us/topic/update-for-universal-c-runtime-in-windows-c0514201-7fe6-95a3-b0a5-287930f3560c>`_.
 
-In assessing the actual server requirements, you have to take into account the anticipated number of concurrent server sessions n, in which case n + 1 cores would be advisable. Similarly, the memory requirements for the server are determined by the size of the data of the largest job running on the server multiplied by the number of concurrent server sessions. Using AIMMS PRO over time may accumulate application data in the PRO storage directory.
+In assessing the actual server requirements, you have to take into account the anticipated number of concurrent server sessions n, in which case n + 1 cores would be advisable. Similarly, the memory requirements for the server are determined by the size of the data of the largest job running on the server multiplied by the number of concurrent server sessions. Using aimms PRO over time may accumulate application data in the PRO storage directory.
 
 Client Requirements
 -------------------
 
-Client requirements differs a bit depending on the use (to develop or as a end user) and type (WinUI/WebUI) of the AIMMS Applications.
+Client requirements differs a bit depending on the use (to develop or as a end user) and type (WinUI/WebUI) of the aimms Applications.
 
 **For using WebUI applications:**
 
@@ -52,19 +52,19 @@ Network Requirements
 
 As a general rule of thumb we recommend for a network bandwidth of at least 4 Mbit/s per user.
 
-As far as network requirements are concerned, specifying an exact number for client apps is very application-specific. While for AIMMS apps with a WebUI the bandwidth requirements are mostly determined by the amount of data actually displayed on a page, and the rate at which this data needs to be updated, for AIMMS apps deploying a Windows desktop client bandwidth usage are of a much more spiky nature. The main bandwidth consumption in this case comes from streaming the runtime and app (if not already cached on the user's desktop), and case files containing the application inputs and results being communicated with the server. Depending the size of typical case files for a specific app, the maximum bandwidth requirements are mainly determined by the download times of case files, such that these still lead to an acceptable user experience.  
+As far as network requirements are concerned, specifying an exact number for client apps is very application-specific. While for aimms apps with a WebUI the bandwidth requirements are mostly determined by the amount of data actually displayed on a page, and the rate at which this data needs to be updated, for aimms apps deploying a Windows desktop client bandwidth usage are of a much more spiky nature. The main bandwidth consumption in this case comes from streaming the runtime and app (if not already cached on the user's desktop), and case files containing the application inputs and results being communicated with the server. Depending the size of typical case files for a specific app, the maximum bandwidth requirements are mainly determined by the download times of case files, such that these still lead to an acceptable user experience.  
 
-Please note that most AIMMS apps are intended to serve as *decision support* applications. Typical for such applications is the ability for the end-user to ''play'' with all available data in the application in order to understand and gain confidence in the presented solution, and observe the sensitivities of the model output with respect to changes in the input data. For this reason, AIMMS apps hold all available data in memory, which may lead to spikes in network traffic not seen in typical transaction systems.
+Please note that most aimms apps are intended to serve as *decision support* applications. Typical for such applications is the ability for the end-user to ''play'' with all available data in the application in order to understand and gain confidence in the presented solution, and observe the sensitivities of the model output with respect to changes in the input data. For this reason, aimms apps hold all available data in memory, which may lead to spikes in network traffic not seen in typical transaction systems.
 
 Concurrent Connections
 ----------------------
 
-By default AIMMS PRO allows 50 concurrent connections, that means it's possible to run 25 desktop applications(solver sessions) or 50 WebUI applications(data sessions) at the same time. Please note that any desktop application requires 2 connections and any WebUI application requires 1 connection. If you really want to make 50 concurrent connection then you should increase the memory limits for ``AimmsPROWebService``. (Go to ``C:\\Program Files\\AimmsPRO 2.0\\AimmsPROWebService.cfg``. Inside this config file you can find ``-Xms256m``,``-Xmx512m`` parameters under ``jvmOptions`` section. Change these parameters to ``-Xms512m``,``-Xmx1024m``).
+By default aimms PRO allows 50 concurrent connections, that means it's possible to run 25 desktop applications(solver sessions) or 50 WebUI applications(data sessions) at the same time. Please note that any desktop application requires 2 connections and any WebUI application requires 1 connection. If you really want to make 50 concurrent connection then you should increase the memory limits for ``AimmsPROWebService``. (Go to ``C:\\Program Files\\AimmsPRO 2.0\\AimmsPROWebService.cfg``. Inside this config file you can find ``-Xms256m``,``-Xmx512m`` parameters under ``jvmOptions`` section. Change these parameters to ``-Xms512m``,``-Xmx1024m``).
 
 License Session Count
 ---------------------
 
-Starting from *AIMMS PRO 2.13.3* and *AIMMS License Server 4.0.0.50*, Client license sessions are now counted per user/device combination, instead of per session. Which means one user can now run multiple apps whilst only occupying one session.
+Starting from *aimms PRO 2.13.3* and *aimms License Server 4.0.0.50*, Client license sessions are now counted per user/device combination, instead of per session. Which means one user can now run multiple apps whilst only occupying one session.
 
 
 .. spelling:word-list::

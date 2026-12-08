@@ -1,16 +1,16 @@
-SENSAI on AIMMS Cloud
+SENSAI on aimms Cloud
 =====================
 
 .. meta::
    :description: Where SENSAI is available on aimms Cloud (the Portal, the aimms IDE and WebUI apps), what your account needs, and how to use the chat panel.
    :keywords: SENSAI, chat panel, aimms Cloud, aimms IDE, WebUI apps, AI assistant, requirements
 
-SENSAI is the AI assistant of the AIMMS Cloud Platform. It is available
+SENSAI is the AI assistant of the aimms Cloud Platform. It is available
 in three places:
 
-- **The AIMMS Cloud Portal**, to answer your questions and guide you
+- **The aimms Cloud Portal**, to answer your questions and guide you
   step by step through what you want to do in the Portal.
-- **The AIMMS IDE**, to help you develop your model.
+- **The aimms IDE**, to help you develop your model.
 - **WebUI apps**, to help app users work with their plans and data.
 
 In each place, SENSAI opens in a chat panel. This page describes how to
@@ -19,7 +19,7 @@ panel. For more about what SENSAI can do, see the `SENSAI documentation
 <https://documentation.aimms.com/sensai>`_.
 
 .. note::
-   SENSAI is only available when you are connected to AIMMS Cloud, and
+   SENSAI is only available when you are connected to aimms Cloud, and
    only for accounts whose Cloud Platform contract includes the
    matching feature (see `Requirements`_).
 
@@ -37,14 +37,14 @@ for you. For example, if you ask for the log of a session, SENSAI
 explains where to find and download it in the Portal, but does not
 retrieve the log itself. See :doc:`portal-sensai` for details.
 
-In the AIMMS IDE
+In the aimms IDE
 ^^^^^^^^^^^^^^^^
 
-1. Open **Tools** > **Cloud login** and sign in to your AIMMS Cloud
+1. Open **Tools** > **Cloud login** and sign in to your aimms Cloud
    account.
 2. Open **Tools** > **SENSAI chat**. The chat docks beside your project.
 
-You have to sign in again each time you start a new AIMMS session. See
+You have to sign in again each time you start a new aimms session. See
 `Getting started
 <https://documentation.aimms.com/sensai/apps/getting-started.html#sign-in-and-open-the-assistant>`_
 in the SENSAI documentation for the full steps.
@@ -71,7 +71,7 @@ Your account's Cloud Platform contract must include the feature for the
 place where you want to use SENSAI:
 
 - **Portal AI Assistant**: SENSAI in the Portal.
-- **IDE AI Assistant**: SENSAI in the AIMMS IDE.
+- **IDE AI Assistant**: SENSAI in the aimms IDE.
 - **SENSAI Apps**: SENSAI in WebUI apps.
 
 Your contract may also set quotas, such as a maximum number of requests.
@@ -84,7 +84,7 @@ Things to Keep in Mind
 - **AI responses may contain errors**: always verify outputs before
   acting on them, particularly for critical or high-stakes decisions.
 - **SENSAI is a support tool, not an expert substitute**: it does not
-  replace the advice of qualified professionals or official AIMMS
+  replace the advice of qualified professionals or official aimms
   documentation.
 - **Use of SENSAI is subject to the AIMMS terms and conditions**, shown
   when you first open the chat panel.
@@ -92,7 +92,7 @@ Things to Keep in Mind
 Using the Chat Panel
 --------------------
 
-The chat panel works the same way in the Portal, the AIMMS IDE and WebUI
+The chat panel works the same way in the Portal, the aimms IDE and WebUI
 apps.
 
 Starting a Conversation
@@ -203,10 +203,10 @@ A skill is a set of instructions SENSAI follows for a specific job. To
 use a skill, type ``/`` in the message box. The list shows the skills
 available to you, with their name, description and where they come
 from: **you** for skills you created, or **platform** for skills
-provided by AIMMS. Keep typing to narrow the list, and select a skill
+provided by aimms. Keep typing to narrow the list, and select a skill
 to use it in your message.
 
-Any user on the AIMMS Cloud Platform can create their own skills on the
+Any user on the aimms Cloud Platform can create their own skills on the
 :doc:`ai-skills` page in the Portal. Administrators can also share
 skills with everyone in their account or environment.
 

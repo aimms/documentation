@@ -5,14 +5,14 @@ SAML Support
    :description: Link an aimms Cloud environment to a SAML identity provider such as ADFS for single sign-on, role-based authentication and publishing rights.
    :keywords: SAML, single sign-on, SSO, identity provider, ADFS, authentication, aimms Cloud
 
-The AIMMS Cloud Platform allows you to link any environment to a SAML identity provider (e.g. ADFS) so that your users can be authenticated using your own user management system.
+The aimms Cloud Platform allows you to link any environment to a SAML identity provider (e.g. ADFS) so that your users can be authenticated using your own user management system.
 
 To enable SAML authentication, configure both:
 
-* AIMMS Cloud Platform (via the Portal)
+* aimms Cloud Platform (via the Portal)
 * SAML Identity Provider (IDP)
 
-AIMMS Cloud Platform Configuration
+aimms Cloud Platform Configuration
 ------------------------------------
 
 Setting up the link is straightforward: in the Portal, go to **User Management**, select the environment you want to configure, and click the **Link to SAML** icon on the right side of the environment row. A dialog opens in which you must specify the SAML metadata URL. For example:
@@ -30,10 +30,10 @@ After enabling an environment for SAML authentication, users can log in to that 
 SAML Identity Provider (IDP) Configuration
 -------------------------------------------
 
-Configure your SAML identity provider to work with the AIMMS Cloud Platform service provider:
+Configure your SAML identity provider to work with the aimms Cloud Platform service provider:
 
-* Your AIMMS Cloud instance must run over HTTPS (this is always the case for Cloud).
-* Add the AIMMS Cloud Platform metadata to your IDP. You can retrieve the metadata from ``https://your-cloud-instance.aimms.cloud/sso/saml/metadata.xml``.
+* Your aimms Cloud instance must run over HTTPS (this is always the case for Cloud).
+* Add the aimms Cloud Platform metadata to your IDP. You can retrieve the metadata from ``https://your-cloud-instance.aimms.cloud/sso/saml/metadata.xml``.
 * Configure your IDP to provide the following claims:
 
     * *Group* (``http://schemas.xmlsoap.org/claims/Group``) – required. Groups that the user is a member of. E.g. LDAP Token-Groups - Unqualified Names.
@@ -63,7 +63,7 @@ When a user logs in via a SAML-linked environment, the Cloud Platform does not p
 Project Publishing Rights for SAML Users
 -----------------------------------------
 
-For a SAML user to publish AIMMS projects, the user must be a member of the **AppPublishers** group in the ROOT environment. Because SAML users are only added to user groups after their first login, you must wait for a user to log in at least once before assigning publishing rights. To grant publishing rights:
+For a SAML user to publish aimms projects, the user must be a member of the **AppPublishers** group in the ROOT environment. Because SAML users are only added to user groups after their first login, you must wait for a user to log in at least once before assigning publishing rights. To grant publishing rights:
 
 * In the Portal, go to **User Management**.
 * Select the environment corresponding to the SAML configuration.
@@ -71,4 +71,4 @@ For a SAML user to publish AIMMS projects, the user must be a member of the **Ap
 * Switch to the *ROOT* environment (this retains the current user list).
 * Add the user to the *AppPublishers* group.
 
-Following the same steps but adding the user to the *AimmsPublishers* group will grant AIMMS version publishing rights.
+Following the same steps but adding the user to the *AimmsPublishers* group will grant aimms version publishing rights.

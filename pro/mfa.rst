@@ -1,11 +1,11 @@
-MFA for AIMMS PRO Portal 
+MFA for aimms PRO Portal 
 ************************
 
 .. meta::
    :description: Turn on multi-factor authentication for your aimms PRO Portal account, available since PRO 2.47.1, and how to turn it off again.
    :keywords: MFA, multi-factor authentication, aimms PRO Portal, security, sign-in, account
 
-Starting with **AIMMS PRO 2.47.1** each user can enable MFA for his/her AIMMS PRO user account. It is not yet possible to enforce MFA for all user accounts in a customer account. We decided not to add that complexity as we will be replacing the entire user management component in the foreseeable future.
+Starting with **aimms PRO 2.47.1** each user can enable MFA for his/her aimms PRO user account. It is not yet possible to enforce MFA for all user accounts in a customer account. We decided not to add that complexity as we will be replacing the entire user management component in the foreseeable future.
 
 Enable MFA
 ==========

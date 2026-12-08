@@ -12,7 +12,7 @@ If you are an administrator, you will not only see your own sessions but also al
 Tabs Overview
 ^^^^^^^^^^^^^
 
-**WebUI**: View and manage sessions involving the the use of AIMMS WebUI applications.
+**WebUI**: View and manage sessions involving the the use of aimms WebUI applications.
 
 **Solver**: View and manage sessions related to solver activities (e.g., optimization sessions).
 

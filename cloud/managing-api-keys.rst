@@ -30,8 +30,8 @@ Operations supported by the User Manager REST API to manage API Keys,
 Available scopes that can be assigned to an API key,
 
 * **Authentication** - Allows operations on Environments, Groups, and Users
-* **PublishApp** - Allows management of AIMMS applications (e.g., publishing, updating, editing, and deleting apps)
-* **PublishAimms** - Allows publishing of AIMMS versions to the Cloud Portal
+* **PublishApp** - Allows management of aimms applications (e.g., publishing, updating, editing, and deleting apps)
+* **PublishAimms** - Allows publishing of aimms versions to the Cloud Portal
 * **Tasks** - Allows management of Tasks
 * **APIKey** - Permits operations on API keys themselves (e.g., creating and deleting keys)
 * **Session** - Enables operations related to WebUI, Solve, and Task sessions (e.g., retrieving session information, logs, terminating, or deleting a session)

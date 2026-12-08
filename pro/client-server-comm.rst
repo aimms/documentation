@@ -8,7 +8,7 @@ Communication Between client-side and Server-side Sessions
 Bidirectional Communication Between Sessions
 ++++++++++++++++++++++++++++++++++++++++++++
 
-AIMMS PRO allows two sessions to communicate in a bidirectional, asynchronous way. This is accomplished by sending messages that serialize procedure calls made in one session, to a queue to which the other session is listening. When a listening session receives such a message it will deserialize the message, and execute the corresponding procedure call. The PRO library provides this basic functionality through the procedure 
+aimms PRO allows two sessions to communicate in a bidirectional, asynchronous way. This is accomplished by sending messages that serialize procedure calls made in one session, to a queue to which the other session is listening. When a listening session receives such a message it will deserialize the message, and execute the corresponding procedure call. The PRO library provides this basic functionality through the procedure 
 
 .. code::
 
@@ -46,11 +46,11 @@ The following functions allow you to retrieve information about the latest start
 Message Flags
 +++++++++++++
 
-When delegating a procedure call through :token:`pro::DelegateToPeer`, you can modify the way in which the message is being handled by AIMMS PRO by adding one or more message flags:
+When delegating a procedure call through :token:`pro::DelegateToPeer`, you can modify the way in which the message is being handled by aimms PRO by adding one or more message flags:
 
 * :token:`pro::PROMFLAG_PRIORITY`, indicates priority message which is also dealt with in between statements in your model, when your model is already running a procedure.
 * :token:`pro::PROMFLAG_SYNC_ONLY`, indicates that the message should not be handled asynchronously, but only through an explicit call to :token:`pro::WaitForHandledMessages` in your model.
-* :token:`pro::PROMFLAG_LIVE`, indicates that AIMMS PRO will only pass this message to any session that is currently listening on the indicated queue, and will not store the message for later retrieval when there are no such sessions.
+* :token:`pro::PROMFLAG_LIVE`, indicates that aimms PRO will only pass this message to any session that is currently listening on the indicated queue, and will not store the message for later retrieval when there are no such sessions.
 * :token:`pro::PROMFLAG_REQUEST`, message flag used to indicate a request to initiate a session. When the session-initiating procedure call is handled, the PRO library will also handle any additional messages with this flag set that are sent from within your model.
 * :token:`pro::PROMFLAG_RESPONSE`, message flag used to indicate that the server-side session completed.
 * :token:`pro::PROMFLAG_ERROR`, message flag used to indicate an error response, that the server-side session timed-out.
@@ -77,14 +77,14 @@ By waiting for messages, you can create a synchronous workflow around the optimi
 
 .. warning::
 
-	PRO messages are limited in size and frequency in AIMMS PRO. Default characteristics are as follows:
+	PRO messages are limited in size and frequency in aimms PRO. Default characteristics are as follows:
 		- less than 3 messages per seconds.
-		- messages should not exceed 1000 AIMMS elements. In other words, the cardinality of each argument from a delegated procedure should be less than 1000. Please remember that DelegateToServer procedures should not transfer data, but only adjustment parameters. Data are optimally transferred through an AIMMS case.
+		- messages should not exceed 1000 aimms elements. In other words, the cardinality of each argument from a delegated procedure should be less than 1000. Please remember that DelegateToServer procedures should not transfer data, but only adjustment parameters. Data are optimally transferred through an aimms case.
 	
 	* If the number of messages exceeds 3 per seconds, they will be queued up. **Please mind that if those are live messages (using** :token:`PROMFLAG_LIVE` **tag, see above), only the last 3 messages within the second will be available (the others are actually overridden).**
 	* One may change the number of messages per seconds by calling the procedure :token:`pro::messaging::SetMaxMessagesPerSecond(20);` in your model (in the :doc:`lr:data-communication-components/data-initialization-verification-and-control/model-initialization-and-termination` procedure for example). The maximum value is 20 messages per seconds.
-	* If any delegated procedure argument would exceed 1000 AIMMS elements, AIMMS will raise an error when using the Cloud AIMMS PRO platform, thus **aborting the execution of the delegated procedure**. Using a PRO platform on premise, AIMMS will write a warning in the PRO log files.
+	* If any delegated procedure argument would exceed 1000 aimms elements, aimms will raise an error when using the Cloud aimms PRO platform, thus **aborting the execution of the delegated procedure**. Using a PRO platform on premise, aimms will write a warning in the PRO log files.
 
 .. seealso::
     
-    About the **PostMainInitialization** procedure, and the AIMMS startup sequence: :doc:`lr:data-communication-components/data-initialization-verification-and-control/model-initialization-and-termination`
+    About the **PostMainInitialization** procedure, and the aimms startup sequence: :doc:`lr:data-communication-components/data-initialization-verification-and-control/model-initialization-and-termination`

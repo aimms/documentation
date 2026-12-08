@@ -5,10 +5,10 @@ System Requirements
    :description: What your network needs to work with the aimms Cloud Platform: the URLs and ports to allow for production, non-production and the app database.
    :keywords: system requirements, network, firewall, URLs, ports, aimms Cloud, whitelist
 
-To access and work with the AIMMS Cloud Platform the customer’s network must meet the following requirements:
+To access and work with the aimms Cloud Platform the customer’s network must meet the following requirements:
 
 
-* URLs for the Production and Non-Production set-up and optional AIMMS Cloud Platform Application Databases must be white-listed on all network access control and security systems for the customer network.
+* URLs for the Production and Non-Production set-up and optional aimms Cloud Platform Application Databases must be white-listed on all network access control and security systems for the customer network.
 * Use of Web Sockets must be permitted on the customer network.
 * Sufficient network bandwidth to run typical web-applications and transfer data files: at least 4 Mbit/s per user.
 * Sufficiently powerful client device. Apps with the Windows UI require Windows 7 or higher, at least 8 GB of RAM, at least 10 GB of free disk space. Apps with the new Web User Interface require a ‘browser device’ with at least 8 GB of RAM.

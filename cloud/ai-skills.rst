@@ -5,8 +5,8 @@ AI Skills
    :description: View, filter, export and create the AI skills available on your aimms Cloud account on the AI Skills page of the Portal.
    :keywords: AI skills, SENSAI, aimms Cloud Portal, AI assistant, skills table, create skill
 
-The **AI Skills** page in the AIMMS Cloud Portal lists the AI skills
-available on your AIMMS Cloud Platform account. From this page you can
+The **AI Skills** page in the aimms Cloud Portal lists the AI skills
+available on your aimms Cloud Platform account. From this page you can
 view, filter and export skills, and create new ones.
 
 The page is available to all users:
@@ -34,7 +34,7 @@ to show more columns, such as **Body**, **Account**, **Environment**,
 Some columns have specific values:
 
 - **Source** shows ``user`` for skills created by a user and
-  ``platform`` for skills provided by AIMMS.
+  ``platform`` for skills provided by aimms.
 - **Mine** shows ``Yes`` for skills you created. This helps
   administrators, who see the skills of all users in the account, find
   their own skills.
@@ -84,12 +84,12 @@ required.
 - **Surface**: Where the skill is used. Defaults to **portal**. The
   surface cannot be changed after the skill is created. Choose one of:
 
-  - **AIMMS IDE**: The AI assistant in the AIMMS development environment.
+  - **aimms IDE**: The AI assistant in the aimms development environment.
     Shown as ``aimms_ide`` in the skills table.
-  - **aimms_session**: The AI assistant in running AIMMS app sessions.
+  - **aimms_session**: The AI assistant in running aimms app sessions.
   - **Data Ready**: The AI assistant in Data Ready. Shown as
     ``data_ready`` in the skills table.
-  - **portal**: SENSAI in the AIMMS Cloud Portal (see :doc:`portal-sensai`).
+  - **portal**: SENSAI in the aimms Cloud Portal (see :doc:`portal-sensai`).
 - **Required feature**: The name of an account feature that must be
   enabled for the skill to be used. Leave empty if the skill should be
   available without a specific feature. See the warning below.
@@ -141,7 +141,7 @@ The scopes you can choose from depend on your role:
    * - Scope
      - The skill applies to
    * - **Global - every account on this deployment**
-     - All accounts on the AIMMS Cloud deployment. Only available to
+     - All accounts on the aimms Cloud deployment. Only available to
        global administrators.
    * - **Account - everyone in one account**
      - All users in the selected account.

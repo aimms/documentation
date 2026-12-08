@@ -5,13 +5,13 @@ Managing Apps
    :description: Publish, update and delete aimms PRO apps with the REST API, with Postman examples, and set resource profiles for each application.
    :keywords: manage apps, REST API, publish app, Postman, resource profiles, aimms PRO, aimms Cloud
 
-This REST API Service allows you to Publish, Update and Delete your AIMMS PRO Applications. Please see the following examples and API specs (*Application* section) for the detailed usage.
+This REST API Service allows you to Publish, Update and Delete your aimms PRO Applications. Please see the following examples and API specs (*Application* section) for the detailed usage.
 
 Setting up Postman for REST API calls for publishing apps
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 This is an example on how to use `Postman <https://www.postman.com/>`_ in order
-to perform operations an AIMMS applications using the PRO REST API:
+to perform operations an aimms applications using the PRO REST API:
 
 1. Start in the Postman request view:
 
@@ -73,7 +73,7 @@ The ``metadata`` example is provided below:
             "projectCategory": "cat_1"
         }  
 
-* Starting with **AIMMS PRO 24.2.2** above metadata to publish an application is extended with:
+* Starting with **aimms PRO 24.2.2** above metadata to publish an application is extended with:
 
 .. code-block:: php
 

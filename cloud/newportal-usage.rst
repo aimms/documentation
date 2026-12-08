@@ -6,7 +6,7 @@ Usage
    :keywords: usage, quotas, contract, aimms Cloud Portal, features, consumption
 
 The **Usage** page gives all users a view of the features and quotas
-included in their AIMMS Cloud Platform contract, if one is configured
+included in their aimms Cloud Platform contract, if one is configured
 for their account.
 
 .. note::

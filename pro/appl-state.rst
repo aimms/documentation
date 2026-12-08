@@ -10,18 +10,18 @@ In many cases, it is not necessary to transfer the entire state of your client a
 Specifying Case Content
 +++++++++++++++++++++++
 
-To reduce the amount of data that is sent between the server and the client, or to prevent that data is transferred at all, you can provide the AIMMS PRO library with information about what data should be stored in the case files sent back and forth. The mechanisms are slightly different for projects using the data management style storing all cases in a single ``.dat`` file, as opposed to the data management style where all individual cases are directly stored in separate files on disk. The latter option is only available in AIMMS 3.12 and later.
+To reduce the amount of data that is sent between the server and the client, or to prevent that data is transferred at all, you can provide the aimms PRO library with information about what data should be stored in the case files sent back and forth. The mechanisms are slightly different for projects using the data management style storing all cases in a single ``.dat`` file, as opposed to the data management style where all individual cases are directly stored in separate files on disk. The latter option is only available in aimms 3.12 and later.
 
 Specifying Case Types
 ^^^^^^^^^^^^^^^^^^^^^
 
-For the single ``.dat`` file data management style, you can instruct the AIMMS PRO library to use a specific case type by setting the following element parameters:
+For the single ``.dat`` file data management style, you can instruct the aimms PRO library to use a specific case type by setting the following element parameters:
 
 * :token:`pro::ManagedSessionInputCaseType`, denoting which case type should be used for data transfer from the client to the server
 * :token:`pro::ManagedSessionOutputCaseType`, denoting which case type should be used for data transfer from the server to the client
 
 
-If you do not set these two element parameters explicitly, the AIMMS PRO library will use the predefined case type :any:`AllIdentifiers` by default. This means that the values of all identifiers that do not have the ``NoSave`` property set will be transferred back and forth. If you set any of the above element parameters explicitly to the empty element, AIMMS PRO will not create and transfer an input, and/or output case file respectively.
+If you do not set these two element parameters explicitly, the aimms PRO library will use the predefined case type :any:`AllIdentifiers` by default. This means that the values of all identifiers that do not have the ``NoSave`` property set will be transferred back and forth. If you set any of the above element parameters explicitly to the empty element, aimms PRO will not create and transfer an input, and/or output case file respectively.
 
 Specifying Case Content
 ^^^^^^^^^^^^^^^^^^^^^^^
@@ -31,7 +31,7 @@ For the data management style using separate files on disk for each case, case c
 * :token:`pro::ManagedSessionInputCaseIdentifierSet`, for input cases
 * :token:`pro::ManagedSessionOutputCaseIdentifierSet`, for output cases
  
-If not specified explicitly, both sets will default to AllIdentifiers. If you assign the empty set to any of these sets, AIMMS PRO will not create and transfer an input, and/or output case file respectively. Starting with AIMMS 4.50.1, AIMMS PRO will always remove the set AllDefinedParameters from the above sets before saving the case for performance reasons because of smaller files and lower transfer times. As of AIMMS 4.59.2 it is possible to change this behavior by indicating which identifiers will be removed by specifying that in the set: 
+If not specified explicitly, both sets will default to AllIdentifiers. If you assign the empty set to any of these sets, aimms PRO will not create and transfer an input, and/or output case file respectively. Starting with aimms 4.50.1, aimms PRO will always remove the set AllDefinedParameters from the above sets before saving the case for performance reasons because of smaller files and lower transfer times. As of aimms 4.59.2 it is possible to change this behavior by indicating which identifiers will be removed by specifying that in the set: 
 
 * :token:`pro::ManagedSessionRemoveFromCaseIdentifierSet`
 

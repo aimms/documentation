@@ -5,7 +5,7 @@ Security Events
    :description: Review the security events of your aimms Cloud account in the Portal: sign-ins, sign-outs, sessions and client tokens, with filters and statistics.
    :keywords: security events, audit log, sign-in history, aimms Cloud Portal, account administrator, client tokens
 
-The **Events** page in the AIMMS Cloud Portal lists security-related
+The **Events** page in the aimms Cloud Portal lists security-related
 activity in your account, such as sign-ins, sign-outs, session creation
 and tokens issued to clients. Use it to review who accessed your account,
 when, and from where.

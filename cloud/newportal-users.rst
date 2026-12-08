@@ -5,7 +5,7 @@ Users (User Management)
    :description: Manage environments, groups, users and roles in the aimms Cloud Portal, from the ROOT environment to new environments for your teams.
    :keywords: user management, environments, groups, roles, ROOT environment, aimms Cloud Portal
 
-In the Users area of the portal, you can perform all user management tasks related to AIMMS PRO. The following user management concepts are supported:
+In the Users area of the portal, you can perform all user management tasks related to aimms PRO. The following user management concepts are supported:
 
 * Environments
 * Groups
@@ -21,11 +21,11 @@ In the Users area of the portal, you can perform all user management tasks relat
 Environments
 ------------
 
-An environment within AIMMS PRO represents a distinct collection of users separated from users in other environments. Environments allow you to provide AIMMS applications to multiple companies or departments, and optionally delegate cloud user administration to specific users, assigning them ROOT admin privileges
+An environment within aimms PRO represents a distinct collection of users separated from users in other environments. Environments allow you to provide aimms applications to multiple companies or departments, and optionally delegate cloud user administration to specific users, assigning them ROOT admin privileges
 
-* Each environment can make its own distinguishable set of AIMMS applications available to its users.
+* Each environment can make its own distinguishable set of aimms applications available to its users.
 * Environments can be linked to a SAML identity provider (e.g., ADFS) for Single Sign-On (SSO).
-* AIMMS PRO supports up to 127 environments.
+* aimms PRO supports up to 127 environments.
 
 Groups
 ------
@@ -39,7 +39,7 @@ Within each environment, you can define one or more user groups, to which you ca
 Users
 -----
 
-Users are individuals who access and interact with AIMMS PRO.
+Users are individuals who access and interact with aimms PRO.
 
 * Each user must belong to at least one group.
 * User roles are currently limited to two system-defined roles, Admin and App Publisher. A user’s role is assigned automatically based on their membership in one of these predefined groups.
@@ -48,20 +48,20 @@ Users are individuals who access and interact with AIMMS PRO.
 Roles
 -----
 
-Roles determine the access and privileges a user has within the AIMMS PRO portal. User roles are currently limited to two system-defined roles — *Admin* and *App Publisher*.  A user’s role is assigned automatically based on their group membership in one of these system-defined groups. For example:
+Roles determine the access and privileges a user has within the aimms PRO portal. User roles are currently limited to two system-defined roles — *Admin* and *App Publisher*.  A user’s role is assigned automatically based on their group membership in one of these system-defined groups. For example:
 
 * If a user is a member of the *Admin* group, they are assigned the Admin role.
 * If a user is a member of the *App Publisher* group, they are assigned the App Publisher role.
 
 Available Roles
 
-* **Admin**: Full access across AIMMS PRO, including user management and configuration.
+* **Admin**: Full access across aimms PRO, including user management and configuration.
 * **App Publisher**: Can publish and manage their own applications. Access to apps is determined by group membership.
 
 The ROOT Environment
 --------------------
 
-By default, AIMMS PRO includes a pre-installed ROOT environment with system-defined groups:
+By default, aimms PRO includes a pre-installed ROOT environment with system-defined groups:
 
 * **Admin**: Users with Admin group membership have full administrative privilege
 * **App Publisher**: Users with App Publisher group membership can publish and manage their applications.
@@ -88,14 +88,14 @@ Admins can:
 Default Environment for login
 -----------------------------
 
-* There can be only one default environment for your AIMMS PRO Portal.
+* There can be only one default environment for your aimms PRO Portal.
 * Admin user can anytime unmark or change the default environment. 
 * The environment marked as 'Default' will be always selected on the login screen so that user does not need to select the environment each time when login to the portal. 
 
 Linked Environment
 ------------------
 
-AIMMS PRO allows you to link any environment to a SAML identity provider (e.g., ADFS), enabling user authentication through your own user management system. To set up a linked environment, specify the *Linked Environment URL* when creating or editing an environment.
+aimms PRO allows you to link any environment to a SAML identity provider (e.g., ADFS), enabling user authentication through your own user management system. To set up a linked environment, specify the *Linked Environment URL* when creating or editing an environment.
 
 For detailed instructions on configuring a SAML environment, please refer to the full SAML configuration documentation [link].
 

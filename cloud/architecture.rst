@@ -5,7 +5,7 @@ General Architecture
    :description: The architecture of the aimms Cloud Platform: what users see, the AKS cluster, customer-specific services, and high availability and failover.
    :keywords: aimms Cloud, architecture, AKS, Kubernetes, high availability, failover, cloud services
 
-To provide you with a better understanding of what's going on in an AIMMS Cloud Platform setup in terms of communication between the various components, we created the following schema. 
+To provide you with a better understanding of what's going on in an aimms Cloud Platform setup in terms of communication between the various components, we created the following schema. 
 
 .. image:: images/gen-cloud-architecture.png
     :align: center
@@ -20,8 +20,8 @@ To provide you with a better understanding of what's going on in an AIMMS Cloud 
 Overview from left to right
 ----------------------------
 
-1.	On the left we have the AIMMS PRO PORTAL in a browser.  Via this portal, a user can logon and subsequently launch either a WebUI data session or a Desktop client session. There is also the `AIMMS PRO REST API <https://documentation.aimms.com/cloud/rest-api.html>`_. Any call to this API goes to our AKS cluster.
-2.	In the middle we have our `AIMMS Azure Kubernetes Service (AKS) cluster <https://azure.microsoft.com/en-us/products/kubernetes-service>`_, which provides high availability, automatic scaling, and robust security. 
+1.	On the left we have the aimms PRO PORTAL in a browser.  Via this portal, a user can logon and subsequently launch either a WebUI data session or a Desktop client session. There is also the `aimms PRO REST API <https://documentation.aimms.com/cloud/rest-api.html>`_. Any call to this API goes to our AKS cluster.
+2.	In the middle we have our `aimms Azure Kubernetes Service (AKS) cluster <https://azure.microsoft.com/en-us/products/kubernetes-service>`_, which provides high availability, automatic scaling, and robust security. 
 3.	On the right we have the customer specific services; some default, some optional.
 
 The users' view
@@ -31,17 +31,17 @@ Let’s zoom in to the left and detail the user requirements met.
 
 The user starts with the PRO portal via a browser. When logged in to this portal, the following actions are supported:
 
-*	Uploading an AIMMS version. These versions are signed by AIMMS B.V.   
-*	Uploading an AIMMS end-user application, a so-called app.  An app is created from within the AIMMS development environment from an AIMMS project by using SSL based encryption of the project.  
+*	Uploading an aimms version. These versions are signed by aimms B.V.   
+*	Uploading an aimms end-user application, a so-called app.  An app is created from within the aimms development environment from an aimms project by using SSL based encryption of the project.  
 *	Launch a desktop application. Here a Windows computer is required.  We support Windows 7 and later. A desktop application runs its own data session. This is still a viable route when only Internet Explorer is available.
-*	Launch a WebUI application. Here a Chrome browser is required. Since AIMMS 4.31.1 we also support IE 11 and Microsoft Edge.
+*	Launch a WebUI application. Here a Chrome browser is required. Since aimms 4.31.1 we also support IE 11 and Microsoft Edge.
 *	Finally, the packages, apps, and running jobs are managed via this portal.
 
 
 The AKS cluster
 --------------------
 
-The AIMMS Cloud Platform runs on an Azure Kubernetes Service (AKS) cluster, designed based on our and our users' needs with functionalities deployed in docker containers. Each session (that is; a user, solver and/or task session) starts in its own pod. We auto-scale nodes whenever needed. 
+The aimms Cloud Platform runs on an Azure Kubernetes Service (AKS) cluster, designed based on our and our users' needs with functionalities deployed in docker containers. Each session (that is; a user, solver and/or task session) starts in its own pod. We auto-scale nodes whenever needed. 
 
 Customer specific services
 ----------------------------
@@ -51,7 +51,7 @@ Every cloud account is by default equipped with an Azure Data Lake Gen2 Storage 
 High availability and failover
 ------------------------------
 
-The AIMMS Cloud Platform itself is designed for high availability and failover. `Find more information about our platform and its (information) security on this page <https://documentation.aimms.com/infosec/cloud-platform-azure.html>`_.
+The aimms Cloud Platform itself is designed for high availability and failover. `Find more information about our platform and its (information) security on this page <https://documentation.aimms.com/infosec/cloud-platform-azure.html>`_.
 
 .. rubric:: Footnotes
 

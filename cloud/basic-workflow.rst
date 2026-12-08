@@ -1,4 +1,4 @@
-Basic AIMMS Cloud Workflow
+Basic aimms Cloud Workflow
 ==========================
 
 .. meta::
@@ -8,12 +8,12 @@ Basic AIMMS Cloud Workflow
 Basic Usage
 -----------
 
-In its most basic form, the AIMMS Cloud Platform allows you to dispatch an optimization request from within a PRO client application to a server-side AIMMS session, which the Cloud Platform schedules for execution. By default, the PRO client library transfers the application state between client- and server-side sessions using AIMMS case files, causing the server-side session to start from exactly the same state as where the request was made. When the server-side session finishes, the output results are stored for the client session to retrieve, and the client session is notified that the request has completed. The end-user can then load the output results via the *Request Manager* dialog that is part of the PRO GUI library.
+In its most basic form, the aimms Cloud Platform allows you to dispatch an optimization request from within a PRO client application to a server-side aimms session, which the Cloud Platform schedules for execution. By default, the PRO client library transfers the application state between client- and server-side sessions using aimms case files, causing the server-side session to start from exactly the same state as where the request was made. When the server-side session finishes, the output results are stored for the client session to retrieve, and the client session is notified that the request has completed. The end-user can then load the output results via the *Request Manager* dialog that is part of the PRO GUI library.
 
 Other Workflows
 ---------------
 
-The AIMMS PRO framework allows you to implement other workflows between client- and server-side sessions. The additional features for controlling that interaction are described in `Advanced AIMMS Cloud Workflows <advanced-workflows.html>`_.
+The aimms PRO framework allows you to implement other workflows between client- and server-side sessions. The additional features for controlling that interaction are described in `Advanced aimms Cloud Workflows <advanced-workflows.html>`_.
 
 Modify Procedures
 -----------------
@@ -45,9 +45,9 @@ When the Cloud backend receives the request, it queues the job and eventually st
 Displaying the Request Manager
 ------------------------------
 
-The final modification required in your AIMMS model is to add an action somewhere (for example, a button on a page or toolbar) that opens the Request Manager from the PRO GUI library. Call the procedure ``guipro::OpenRequestManagement`` to open the Request Manager as a dialog. This allows end-users to see an overview of all running and finished tasks, download results of finished jobs into the current session, terminate running jobs, and delete finished jobs.
+The final modification required in your aimms model is to add an action somewhere (for example, a button on a page or toolbar) that opens the Request Manager from the PRO GUI library. Call the procedure ``guipro::OpenRequestManagement`` to open the Request Manager as a dialog. This allows end-users to see an overview of all running and finished tasks, download results of finished jobs into the current session, terminate running jobs, and delete finished jobs.
 
 Create a ``.aimmspack`` File and Publish
 -----------------------------------------
 
-After making the above modifications, create a ``.aimmspack`` file of the project and publish it via the Portal. For full details on publishing via the Portal, see `Apps (AIMMS Application Management) <newportal-apps.html>`_.
+After making the above modifications, create a ``.aimmspack`` file of the project and publish it via the Portal. For full details on publishing via the Portal, see `Apps (aimms Application Management) <newportal-apps.html>`_.

@@ -5,7 +5,7 @@ Tasks
    :description: See and manage the scheduled and background tasks of your aimms apps on the Tasks page of the Cloud Portal, create tasks and run batch actions.
    :keywords: tasks, aimms Cloud Portal, scheduled tasks, background tasks, create task, batch operations
 
-The Tasks page shows scheduled or background `tasks <https://documentation.aimms.com/cloud/tasks.html>`_ configured within the AIMMS app. Each task entry includes the following information:
+The Tasks page shows scheduled or background `tasks <https://documentation.aimms.com/cloud/tasks.html>`_ configured within the aimms app. Each task entry includes the following information:
 
 .. csv-table::
    :header: "Column", "Description"
@@ -50,7 +50,7 @@ When creating a task, fill in the following fields:
    :header: "Field", "Description"
    :widths: 40, 60
 
-	App name , Dropdown to select the AIMMS application you want to schedule as a task. This list displays all applications you have access to.
+	App name , Dropdown to select the aimms application you want to schedule as a task. This list displays all applications you have access to.
 	App version , "Select which version of the app to use. Typically this will be the latest (e.g., 2.0 <latest>), but older versions may be available."
 	Service name (required) , Enter the name of the service that should handle this task.
 	Schedule for , "(Optional) The time point after which the task should run. The task will not start until this time has passed."

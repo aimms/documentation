@@ -5,8 +5,8 @@ Managing Environments, Groups and Users
    :description: Manage environments, groups and users of your aimms Cloud account with the User Manager REST API service and its OpenAPI specification.
    :keywords: user management, environments, groups, users, REST API, aimms Cloud, OpenAPI
 
-The AIMMS PRO REST API is extended with the User Manager API service, which provides APIs for managing
-environments, groups and users within your AIMMS Cloud account.
+The aimms PRO REST API is extended with the User Manager API service, which provides APIs for managing
+environments, groups and users within your aimms Cloud account.
 
 The full OpenAPI specification of this service can be downloaded in YAML/JSON format from the link
 ``https://[account-name].aimms.cloud/pro/user-manager/v1/openapi.yaml``.
