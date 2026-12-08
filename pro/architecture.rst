@@ -7,9 +7,9 @@ General Architecture
 
 .. note::
 
-    This section of the AIMMS PRO documentation does *not* apply to the `AIMMS Cloud Platform <../cloud/index.html>`_. See `here <../cloud/architecture.html>`_ for AIMMS Cloud Platform specific architecture.
+    This section of the aimms PRO documentation does *not* apply to the :doc:`aimms Cloud Platform </cloud/index>`. See :doc:`here </cloud/architecture>` for aimms Cloud Platform specific architecture.
 
-To provide you with a better understanding of what's going on in an AIMMS PRO setup in terms of communication between the various components, we created the following schema. Please click on it to see a larger version.
+To provide you with a better understanding of what's going on in an aimms PRO setup in terms of communication between the various components, we created the following schema. Please click on it to see a larger version.
 
 .. image:: images/latestaimms-pro-architecture.png
     :align: center
@@ -27,10 +27,10 @@ Overview from left to right
 
 This discuss this overview as it corresponds by going from the user view to the realization view.
 
-1.	On the left we have the AIMMS PRO PORTAL in a browser.  Via this portal, a user can logon and subsequently launch either a WebUI data session or a Desktop client session.  
+1.	On the left we have the aimms PRO PORTAL in a browser.  Via this portal, a user can logon and subsequently launch either a WebUI data session or a Desktop client session.  
 2.	In the middle we have the enterprise firewall which is passed through, always, via HTTPS. As you know, HTTPS bases its encryption on SSL.
 3.	On the right we have the PRO Cluster consisting of one or more PRO servers running Windows. Each server has three processes at the front: “WebUI Service”, “Portal Service”, and “Secure Websocket Proxy”. These three processes are serviced by a Jetty Application Server.  The central service at the backend is the “PRO Service”. The PRO service invokes zero, one or more data sessions and zero, one or more optimization sessions. The communication between these four services, data sessions and optimization sessions is via ARMI/SSL.
-4.	On the far right we have three resources shared by the servers: the PRO Storage, the PRO Administrative database, and the license service. The PRO Storage stores the AIMMS packages, the apps, and the cases and is only accessed via the PRO Service.  Here SMB or CIFS is used to communicate. The PRO Admin Database is a PostgreSQL database storing information about users and apps, and is only accessed by the PRO Service via a secure database connection. The License Service is a service that connects to the other services via a binary proprietary protocol. 
+4.	On the far right we have three resources shared by the servers: the PRO Storage, the PRO Administrative database, and the license service. The PRO Storage stores the aimms packages, the apps, and the cases and is only accessed via the PRO Service.  Here SMB or CIFS is used to communicate. The PRO Admin Database is a PostgreSQL database storing information about users and apps, and is only accessed by the PRO Service via a secure database connection. The License Service is a service that connects to the other services via a binary proprietary protocol. 
 
 The users view
 --------------
@@ -39,10 +39,10 @@ Let’s zoom in to the left and detail the user requirements met.
 
 The user starts with the PRO portal via a browser such as Chrome or Internet Explorer 8+. At this portal, the following actions are supported:
 
-*	Uploading an AIMMS version. These versions are signed by AIMMS B.V.   
-*	Uploading an AIMMS end-user application, a so-called app.  An app is created from within the AIMMS development environment from an AIMMS project by using SSL based encryption of the project.  
+*	Uploading an aimms version. These versions are signed by aimms B.V.   
+*	Uploading an aimms end-user application, a so-called app.  An app is created from within the aimms development environment from an aimms project by using SSL based encryption of the project.  
 *	Launch a desktop application. Here a Windows computer is required.  We support Windows 7 and later. A desktop application runs its own data session. This is still a viable route when only Internet Explorer is available.
-*	Launch a WebUI application. Here a Chrome browser is required. Since AIMMS 4.31.1 we also support IE 11 and Microsoft Edge.
+*	Launch a WebUI application. Here a Chrome browser is required. Since aimms 4.31.1 we also support IE 11 and Microsoft Edge.
 *	Finally, the packages, apps, and running jobs are managed via this portal.
 
 
@@ -77,9 +77,9 @@ Third let’s zoom in to the far right and detail the resources.
 
 The PRO Servers in the PRO cluster make use of three unique resources
 
-*	The PRO Storage: disk space where the AIMMS packages, the apps, and cases (binary compressed data snapshots) are stored.
+*	The PRO Storage: disk space where the aimms packages, the apps, and cases (binary compressed data snapshots) are stored.
 *	The PRO Admin database, this is a PostgreSQL databases where administrative data concerning, users, apps, access rights and so forth are stored.
-*	The License service, this is a tool that allows you to monitor AIMMS usage.
+*	The License service, this is a tool that allows you to monitor aimms usage.
 
 
 High availability and failover

@@ -11,15 +11,15 @@ Launching Python, R and other services
 
    ``pro::service::LaunchService`` and ``pro::service::LaunchServiceJson`` described on this page are deprecated. See the :doc:`/deprecation-table` for details. We recommend migrating to `Python Bridge <https://documentation.aimms.com/python-bridge/index.html>`__.
 
-Starting with AIMMS version 24.1 and PRO version 24.1 it is possible to launch Python, R and other services on the AIMMS PRO platform. This allows you to run Python and R scripts on the AIMMS PRO platform, and to use the results in your AIMMS models. This document describes how to set up and use these services.
+Starting with aimms version 24.1 and PRO version 24.1 it is possible to launch Python, R and other services on the aimms PRO platform. This allows you to run Python and R scripts on the aimms PRO platform, and to use the results in your aimms models. This document describes how to set up and use these services.
 
 
 Create the Python service
 -------------------------
 
-When you want to expose e.g. a Python script as a REST service such that it can be called from AIMMS, we recommend using Fast API (https://fastapi.tiangolo.com/). Fast API is a Python framework for building APIs. It is easy to use, and it is very fast. It also has a built-in Swagger UI, which makes it easy to test your API.
+When you want to expose e.g. a Python script as a REST service such that it can be called from aimms, we recommend using Fast API (https://fastapi.tiangolo.com/). Fast API is a Python framework for building APIs. It is easy to use, and it is very fast. It also has a built-in Swagger UI, which makes it easy to test your API.
 
-Below is an example of a Python script that can be called from AIMMS. It takes a list of numbers as input, and returns a list of the squares of these numbers as output.
+Below is an example of a Python script that can be called from aimms. It takes a list of numbers as input, and returns a list of the squares of these numbers as output.
 
 .. code-block:: python
 
@@ -52,13 +52,13 @@ Below is an example of a Python script that can be called from AIMMS. It takes a
     if __name__ == "__main__":
         uvicorn.run("main:app", host="", port=8000, log_level="info")
 
-When you run this server, you can navigate to <http://localhost:8000/docs> to get a swagger UI to test your python rest server. Additional navigating to <http://localhost:8000/openapi.json> will result in the OpenAPI json specification that can be used together with AIMMS DEX to generate an AIMMS runtime library that will facilitate calling and retrieving the results of your HTTP REST service.
+When you run this server, you can navigate to <http://localhost:8000/docs> to get a swagger UI to test your python rest server. Additional navigating to <http://localhost:8000/openapi.json> will result in the OpenAPI json specification that can be used together with aimms DEX to generate an aimms runtime library that will facilitate calling and retrieving the results of your HTTP REST service.
 
 
-Integrating with an AIMMS model
+Integrating with an aimms model
 -------------------------------
 
-You can use the following AIMMS code snippet to generate the AIMMS runtime library:
+You can use the following aimms code snippet to generate the aimms runtime library:
 
 .. code-block:: aimms
 
@@ -70,7 +70,7 @@ You can use the following AIMMS code snippet to generate the AIMMS runtime libra
         generateXMLData :  0);
 
 
-Here we chose to set explodeDefault to 2 which means that we do not need to generate separate requests for each time we call the service, please refer to the AIMMS DEX documentation for more information.
+Here we chose to set explodeDefault to 2 which means that we do not need to generate separate requests for each time we call the service, please refer to the aimms DEX documentation for more information.
 In our example we copy over the set S and parameter P into the generated input structure and retrieve the result into the parameter Q, as shown below:
 
 .. code-block:: aimms
@@ -83,7 +83,7 @@ In our example we copy over the set S and parameter P into the generated input s
     Q( i ) := mulpy::_MultiplyOutput::_q::q( i );
 
 
-Starting the service in the AIMMS Cloud
+Starting the service in the aimms Cloud
 ---------------------------------------
 
 For your application to become available in our cloud, you can upload to PRO storage. 

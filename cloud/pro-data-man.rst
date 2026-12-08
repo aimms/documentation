@@ -1,4 +1,4 @@
-AIMMS Cloud and Data Management
+aimms Cloud and Data Management
 ================================
 
 .. meta::
@@ -13,25 +13,25 @@ You can read data from files contained in the same directory as the published mo
 Cloud Data Considerations
 --------------------------
 
-The AIMMS Cloud Platform runs in a managed cloud environment. Keep the following in mind when designing your data architecture:
+The aimms Cloud Platform runs in a managed cloud environment. Keep the following in mind when designing your data architecture:
 
 * **Cloud storage (PRO Central Storage):** The PRO Central Storage area on the Cloud backend is the recommended location for persistent files shared across sessions. Use ``pro::SaveFileToCentralStorage`` and ``pro::RetrieveFileFromCentralStorage`` to transfer files between local and cloud storage.
 
 * **Database connections:** If your app connects to an external database that is not directly reachable from the Cloud, use tunneling to proxy the connection securely. See :doc:`tunneling` for details.
 
-* **VPN / private databases:** For Cloud-hosted databases (e.g. a database provisioned alongside your Cloud environment), WebUI sessions running on the Cloud server can connect directly without a tunnel. WinUI sessions and AIMMS IDE sessions running on end-user desktops require a tunnel.
+* **VPN / private databases:** For Cloud-hosted databases (e.g. a database provisioned alongside your Cloud environment), WebUI sessions running on the Cloud server can connect directly without a tunnel. WinUI sessions and aimms IDE sessions running on end-user desktops require a tunnel.
 
 * **Network shares:** On-premises network shares are generally not accessible from Cloud sessions. Prefer PRO Central Storage or a cloud-hosted database.
 
 PRO Central Storage
 -------------------
 
-PRO Central Storage is a central file storage area on the Cloud backend. Each folder and file can have read, write, and execute access rights assigned to specific users and groups. The AIMMS Case Manager filters out all files and folders to which you have no access.
+PRO Central Storage is a central file storage area on the Cloud backend. Each folder and file can have read, write, and execute access rights assigned to specific users and groups. The aimms Case Manager filters out all files and folders to which you have no access.
 
 PRO User Cases
 --------------
 
-The *PRO User Cases* area in the AIMMS Case Manager is a private, application-specific storage location on the Cloud backend. The storage location is the same for all published versions of the same application, so data from previous versions remains available when you upgrade. Only you (and members of the admin group) can access this location.
+The *PRO User Cases* area in the aimms Case Manager is a private, application-specific storage location on the Cloud backend. The storage location is the same for all published versions of the same application, so data from previous versions remains available when you upgrade. Only you (and members of the admin group) can access this location.
 
 PRO Shared Cases
 ----------------
@@ -41,7 +41,7 @@ The *PRO Shared Cases* area is an application-specific storage location accessib
 Central Case URLs
 -----------------
 
-You can programmatically load or save cases in PRO Central Storage through AIMMS data management functions such as ``CaseFileLoad`` and ``CaseFileSave``. Use the prefix ``PRO:`` to indicate that the path refers to PRO Central Storage:
+You can programmatically load or save cases in PRO Central Storage through aimms data management functions such as ``CaseFileLoad`` and ``CaseFileSave``. Use the prefix ``PRO:`` to indicate that the path refers to PRO Central Storage:
 
 .. code::
 
@@ -55,7 +55,7 @@ Checking Files and Folders in PRO Storage
 * ``pro::storage::ExistsBucket(path, bucketExists)`` — checks whether a folder exists.
 * ``pro::storage::ExistsObject(path, objectExists)`` — checks whether a file exists.
 
-Do not include the ``PRO:`` prefix in the path argument for these functions. Use ``pro::NormalizeStoragePath`` to strip the prefix if needed. These functions are available from AIMMS PRO 2.33.1 and AIMMS 4.69.1 onwards.
+Do not include the ``PRO:`` prefix in the path argument for these functions. Use ``pro::NormalizeStoragePath`` to strip the prefix if needed. These functions are available from aimms PRO 2.33.1 and aimms 4.69.1 onwards.
 
 Transferring Files
 ------------------

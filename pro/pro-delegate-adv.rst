@@ -26,17 +26,17 @@ So far, we have only discussed a basic workflow when using :token:`pro::Delegate
 Specifying a Procedure
 ^^^^^^^^^^^^^^^^^^^^^^
 
-Through the argument ``procedureName`` you can indicate which procedure you want to be called from within the server-side session, after the session has been initialized by AIMMS PRO. If you do not specify a procedure name, AIMMS PRO will take the name of the procedure from which the call to :token:`pro::DelegateToServer` was made. It can, however, be any procedure currently on your execution stack. AIMMS PRO will determine the current content of all the arguments of the specified procedure, and use these to serialize the procedure call, so that it can be re-executed in the server-side session.
+Through the argument ``procedureName`` you can indicate which procedure you want to be called from within the server-side session, after the session has been initialized by aimms PRO. If you do not specify a procedure name, aimms PRO will take the name of the procedure from which the call to :token:`pro::DelegateToServer` was made. It can, however, be any procedure currently on your execution stack. aimms PRO will determine the current content of all the arguments of the specified procedure, and use these to serialize the procedure call, so that it can be re-executed in the server-side session.
 
 Specifying a Description
 ^^^^^^^^^^^^^^^^^^^^^^^^
 
-Through the argument ``requestDescription`` you can specify a description of how you want the request to be described in the Request Manager or the AIMMS PRO portal. If you do not specify a description yourself, AIMMS will take the name of the current case, followed by the time at which the request was made.
+Through the argument ``requestDescription`` you can specify a description of how you want the request to be described in the Request Manager or the aimms PRO portal. If you do not specify a description yourself, aimms will take the name of the current case, followed by the time at which the request was made.
 
 Specifying a Callback
 ^^^^^^^^^^^^^^^^^^^^^
 
-By providing a callback procedure to the :token:`pro::DelegateToServer` function, specified through the ``completionCallback`` argument, you can instruct AIMMS to automatically execute the provided callback procedure, whenever the server notifies the client that it has finished solving the submitted request. The callback procedure that you supply must have a single string parameter as its input argument. This string parameter will contain the session id of the PRO session. So, execution on the client side of the following statement
+By providing a callback procedure to the :token:`pro::DelegateToServer` function, specified through the ``completionCallback`` argument, you can instruct aimms to automatically execute the provided callback procedure, whenever the server notifies the client that it has finished solving the submitted request. The callback procedure that you supply must have a single string parameter as its input argument. This string parameter will contain the session id of the PRO session. So, execution on the client side of the following statement
 
 .. code::
 
@@ -44,12 +44,12 @@ By providing a callback procedure to the :token:`pro::DelegateToServer` function
         return 1 ;
     endif ;
 
-will save a case of the current state, send it to the server, and instruct the server to load the input case and execute the same procedure on the server. After the server is finished, a message is sent back by the server to the client, notifying the client that the server is finished. This notification triggers the AIMMS PRO library to call the procedure you provided as the ``completionCallback`` argument.
+will save a case of the current state, send it to the server, and instruct the server to load the input case and execute the same procedure on the server. After the server is finished, a message is sent back by the server to the client, notifying the client that the server is finished. This notification triggers the aimms PRO library to call the procedure you provided as the ``completionCallback`` argument.
 
 Predefined Callbacks
 ^^^^^^^^^^^^^^^^^^^^
 
-The AIMMS PRO library already provides a number of predefined callbacks that you can use. They are:
+The aimms PRO library already provides a number of predefined callbacks that you can use. They are:
  
 * :token:`pro::session::DefaultCallback`, notifies the user via the status bar.
 * :token:`pro::session::LoadResultsCallback`, automatically loads the results after completion of the request.
@@ -87,7 +87,7 @@ By setting the ``waitForCompletion`` argument to 1, the call to :token:`pro::Del
 Using a Shared Input Case
 +++++++++++++++++++++++++
 
-By default, AIMMS PRO will save your application state prior to every request. This is a fine approach if each request operates on different input data. However, if you want to use PRO, for instance, to run a large number of scenarios all based on the same input data, saving the same application state for every scenario is unnecessary and will introduce considerable overhead in space and time to schedule and execute all requests. In such cases, you can pass a shared input case file reference to be used for all execution requests through the ``inputCase`` argument, and indicate which scenario based on this input case to execute through the arguments of the procedure call to be run within the server-side session.
+By default, aimms PRO will save your application state prior to every request. This is a fine approach if each request operates on different input data. However, if you want to use PRO, for instance, to run a large number of scenarios all based on the same input data, saving the same application state for every scenario is unnecessary and will introduce considerable overhead in space and time to schedule and execute all requests. In such cases, you can pass a shared input case file reference to be used for all execution requests through the ``inputCase`` argument, and indicate which scenario based on this input case to execute through the arguments of the procedure call to be run within the server-side session.
 
 Accepted Values
 ^^^^^^^^^^^^^^^
@@ -117,7 +117,7 @@ By specifying values > 0, you can enforce that :token:`pro::DelegateToServer` wi
     As the value of :token:`pro::CurrentDelegationLevel` increases in a session in which a delegated call is executed compared to the session from which is was delegated, you should not use :token:`pro::CurrentDelegationLevel` directly in the call to :token:`pro::DelegateToServer`. More specifically, the call
     :token:`pro::DelegateToServer(delegationOverride: pro::CurrentDelegationLevel + 1)`
 
-    will effectively start up new sessions recursively until you reach the number of available AIMMS licenses. Rather, you should pass :token:`pro::CurrentDelegationLevel` as an argument of the procedure you want to be delegated, or assign it to a parameter that is part of your input case, and use either of these in the ``delegationOverride`` argument.
+    will effectively start up new sessions recursively until you reach the number of available aimms licenses. Rather, you should pass :token:`pro::CurrentDelegationLevel` as an argument of the procedure you want to be delegated, or assign it to a parameter that is part of your input case, and use either of these in the ``delegationOverride`` argument.
 
 Overriding the License Profile
 ++++++++++++++++++++++++++++++
@@ -126,12 +126,12 @@ Through the ``licenseName`` argument you can override the default license profil
 
 .. note::
 
-    Starting from AIMMS PRO 2.12.1, if ``licenseName`` does not refer to an existing license profile then AIMMS will give error message and it will not use default license profile.
+    Starting from aimms PRO 2.12.1, if ``licenseName`` does not refer to an existing license profile then aimms will give error message and it will not use default license profile.
 
 Adjusting the Job Priority
 ++++++++++++++++++++++++++
 
-By default, your execution requests will be scheduled with a priority that is set by the administrators of your AIMMS PRO installation. This priority can be dependent on a specific application, on specific users, or combinations thereof. Through the ``priorityAdjustment`` argument, you can instruct the PRO framework to lower the priority of the request you want to initiate by the specified amount. Note, that you can only lower the priority of your requests in this way. Attempts to increase the priority of your request will cause the call to :token:`pro::DelegateToServer` to fail.
+By default, your execution requests will be scheduled with a priority that is set by the administrators of your aimms PRO installation. This priority can be dependent on a specific application, on specific users, or combinations thereof. Through the ``priorityAdjustment`` argument, you can instruct the PRO framework to lower the priority of the request you want to initiate by the specified amount. Note, that you can only lower the priority of your requests in this way. Attempts to increase the priority of your request will cause the call to :token:`pro::DelegateToServer` to fail.
 
 When to use
 ^^^^^^^^^^^

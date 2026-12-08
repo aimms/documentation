@@ -1,11 +1,11 @@
-Apps (AIMMS Application Management)
+Apps (aimms Application Management)
 ===================================
 
 .. meta::
    :description: Create, organize and publish apps in the aimms Cloud Portal: app categories, new versions, app access and setting the latest version.
    :keywords: aimms Cloud Portal, apps, publish app, app categories, app access, latest version
 
-The Apps page is the central hub for accessing/managing all available applications in your AIMMS Cloud Platform. It allows Admins and App Publishers to interact with and manage app deployments efficiently. And end users can access the apps available to them from this page.
+The Apps page is the central hub for accessing/managing all available applications in your aimms Cloud Platform. It allows Admins and App Publishers to interact with and manage app deployments efficiently. And end users can access the apps available to them from this page.
 
 .. image:: images/newportal-app1.png
     :align: center
@@ -19,7 +19,7 @@ Key Features
 * View Available Applications: Browse all deployed applications organized by name or category.
 * Search Bar: Use the search bar to find a specific app among the list of available applications. You can filter results by **Tags**, **App name**, **App version**, **App description** or **Category** to quickly narrow down the list.
 * Launch App: Click on any app tile to launch it directly (based on your access permissions).
-* Publishing Details: View AIMMS version and architecture details of the application.
+* Publishing Details: View aimms version and architecture details of the application.
 
 
 *For Admin or App Publishers*
@@ -31,7 +31,7 @@ By clicking the three-dot menu on any app tile:
 
 Available options include:
 
-* Publishing details: View AIMMS Version and architecture info.
+* Publishing details: View aimms Version and architecture info.
 * Update: Upload a new version of the existing application.
 * Edit:	Change the name, icon, description or resource profile of the app.
 * App access: Manage which groups have access to the application.
@@ -58,7 +58,7 @@ Create and Organize Apps
 App Categories
 --------------
 
-You can categorize your AIMMS PRO applications. Admin users can add categories using New category button and edit/delete category by hovering on category name on the apps page. There is always one default category 'other'. Once you have added some categories to your portal, category field is available while publishing, updating or editing the application. If you do not assign any category to your application then by default it has 'other' category. Also on the apps page apps are shown in the alphabetic order of categories, applications with the 'other' category comes last on the page. 
+You can categorize your aimms PRO applications. Admin users can add categories using New category button and edit/delete category by hovering on category name on the apps page. There is always one default category 'other'. Once you have added some categories to your portal, category field is available while publishing, updating or editing the application. If you do not assign any category to your application then by default it has 'other' category. Also on the apps page apps are shown in the alphabetic order of categories, applications with the 'other' category comes last on the page. 
 
 .. image:: images/newportal-app4.png
     :align: center
@@ -66,15 +66,15 @@ You can categorize your AIMMS PRO applications. Admin users can add categories u
 Publish New App
 ---------------
 
-Any PRO-enabled AIMMS project can be published onto an AIMMS PRO Portal. PRO-enabled projects must be made available in the form of a ``.aimmspack`` file (In AIMMS developer using menu **File** then **Export End User Project...** ), and can be published through the **Apps** area of the portal. Any user with 'Admin' or 'App Publisher' role will have a **New app** button available in the **Apps** area, through which they can publish PRO-enabled ``.aimmspack`` files.  You have to provide these information about the application:
+Any PRO-enabled aimms project can be published onto an aimms PRO Portal. PRO-enabled projects must be made available in the form of a ``.aimmspack`` file (In aimms developer using menu **File** then **Export End User Project...** ), and can be published through the **Apps** area of the portal. Any user with 'Admin' or 'App Publisher' role will have a **New app** button available in the **Apps** area, through which they can publish PRO-enabled ``.aimmspack`` files.  You have to provide these information about the application:
  
-* App aimmspack: .aimmspack file of an AIMMS project. 
+* App aimmspack: .aimmspack file of an aimms project. 
 * App name: the name by which the application will be identified.
 * App version: the application version. The combination of the name and version should be unique.
 * App description: a descriptive text to be displayed in the portal.
-* App category: using this you can categorized your AIMMS PRO applications. This field is available only if you have added categories on your Portal.
+* App category: using this you can categorized your aimms PRO applications. This field is available only if you have added categories on your Portal.
 * App icon: icon of an app to be displayed on Apps, when not selected it will use the default app icon.
-* AIMMS version: Available AIMMS version used to deploy the AIMMS application.
+* aimms version: Available aimms version used to deploy the aimms application.
 * Resource profiles:  select the size of resources (e.g. memory / vCPU) for the application version. The options include a set of predefined profiles or the account-level default. If no resource profile is specified, the account-level default will be used.
 	
 
@@ -113,13 +113,13 @@ You can tag application as 'latest' from the App options menu. The idea behind t
 
 .. note::
 
-	This URL is case sensitive. i.e. MainProject(folder name), ``pagename`` specified in the link should match in case sensitive manner with the folder name, ``pagename`` inside your App for AIMMS PRO to recognize it correctly. 
+	This URL is case sensitive. i.e. MainProject(folder name), ``pagename`` specified in the link should match in case sensitive manner with the folder name, ``pagename`` inside your App for aimms PRO to recognize it correctly. 
 
 
 Update App
 ----------
 
-Allows you to upload a new version of the existing application. When updating an application, after uploading a new ``.aimmspack`` file, the AIMMS PRO will already copy all the settings and app access of the application version you wish to upgrade, allowing you to change only those values that really need to be changed. You have the option to keep or to hide the previous version of the application. If you hide it, it will become invisible to all users, except those with global administrative privileges, but existing queued jobs will still be able to access it. If you delete an application, queued jobs may fail altogether. You are therefore strongly advised to select the option to hide the previous version, and only delete it after all queued requests have been completed successfully.
+Allows you to upload a new version of the existing application. When updating an application, after uploading a new ``.aimmspack`` file, the aimms PRO will already copy all the settings and app access of the application version you wish to upgrade, allowing you to change only those values that really need to be changed. You have the option to keep or to hide the previous version of the application. If you hide it, it will become invisible to all users, except those with global administrative privileges, but existing queued jobs will still be able to access it. If you delete an application, queued jobs may fail altogether. You are therefore strongly advised to select the option to hide the previous version, and only delete it after all queued requests have been completed successfully.
 
 .. image:: images/newportal-app7.png
     :align: center
@@ -127,15 +127,15 @@ Allows you to upload a new version of the existing application. When updating an
 Direct App Launch
 -----------------
 
-It is possible to directly launch an application (desktop/WebUI) without first going to Portal's apps page after login. Any AIMMS application on your AIMMS PRO Portal is accessible by direct launch link i.e. *https://aimmsproserver/launch/AppName/AppVersion*
+It is possible to directly launch an application (desktop/WebUI) without first going to Portal's apps page after login. Any aimms application on your aimms PRO Portal is accessible by direct launch link i.e. *https://aimmsproserver/launch/AppName/AppVersion*
 
 By default it will open default start page of an App. It is also possible to open a specific page by adding  */Main%20Project/Pagename*  to this link. i.e.  *https://aimmsproserver/launch/AppName/AppVersion/Main%20Project/Pagename*. 
 
 .. note::
 
-	This URL is case sensitive. i.e. MainProject(folder name), ``pagename`` specified in the link should match in case sensitive manner with the folder name, ``pagename`` inside your App for AIMMS PRO to recognize it correctly.
+	This URL is case sensitive. i.e. MainProject(folder name), ``pagename`` specified in the link should match in case sensitive manner with the folder name, ``pagename`` inside your App for aimms PRO to recognize it correctly.
 
- Once you have bookmarked this link or created a desktop shortcut then you can directly open an app. This means AD/SAML users can start an AIMMS application in a single click (as login would be automatic for them) and other users will be first redirected to login page and after successful login it will directly load that particular app.
+ Once you have bookmarked this link or created a desktop shortcut then you can directly open an app. This means AD/SAML users can start an aimms application in a single click (as login would be automatic for them) and other users will be first redirected to login page and after successful login it will directly load that particular app.
  
 Resource Profiles
 -----------------
@@ -146,7 +146,7 @@ When publishing or updating an app, Admins or App Publishers can select a resour
 
 .. note::
 
-	The Resource Profiles feature can be enabled or disabled through database settings in the PRO Cloud Database. To enable this feature for your AIMMS Cloud Platform, please contact AIMMS User Support. 
+	The Resource Profiles feature can be enabled or disabled through database settings in the PRO Cloud Database. To enable this feature for your aimms Cloud Platform, please contact aimms User Support. 
 	
 * Resource profiles are predefined configurations specifying all supported resource limits, such as CPU and memory limits.
 * Each profile is assigned a unique name and is stored globally in the PRO Database.
@@ -154,7 +154,7 @@ When publishing or updating an app, Admins or App Publishers can select a resour
 
 In addition, the following special profiles exist:
 
-* "<account>": Uses the account-level resource limits configured for your AIMMS Cloud account. This is the default profile.
+* "<account>": Uses the account-level resource limits configured for your aimms Cloud account. This is the default profile.
 * "<unknown>": Indicates that the app has custom resource limits not tied to any of the predefined profile. When editing an app with the "<unknown>" profile, the service will retain the existing resource limits without modifying them.
 * Apps that already had custom resource settings will appear with the <unknown> profile. These apps retain their existing limits unless explicitly changed.
 

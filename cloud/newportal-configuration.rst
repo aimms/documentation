@@ -18,7 +18,7 @@ The Account Settings page allows administrators to manage portal appearance, ret
 Portal Customization
 ^^^^^^^^^^^^^^^^^^^^
 
-These settings allows you to customize your AIMMS PRO Portal where you can upload Image for Login page and your Company logo. You can also specify in-house support contact details which will be displayed on all Portal Pages. (see below).
+These settings allows you to customize your aimms PRO Portal where you can upload Image for Login page and your Company logo. You can also specify in-house support contact details which will be displayed on all Portal Pages. (see below).
 
 You need to specify following fields:
 
@@ -35,7 +35,7 @@ This section allows you to set retention time (in days) after which a sessions (
 Multi-Factor Authentication (MFA)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Multi-Factor Authentication (MFA) enhances account security by requiring a second verification factor during sign-in. MFA can be configured either by individual users or enforced at the account level by an administrator for all users within the same AIMMS Cloud account.
+Multi-Factor Authentication (MFA) enhances account security by requiring a second verification factor during sign-in. MFA can be configured either by individual users or enforced at the account level by an administrator for all users within the same aimms Cloud account.
 
 **Admin Configuration**
 
@@ -54,7 +54,7 @@ When an administrator enforces MFA for a cloud account:
 Tunnels
 -------
 
-AIMMS PRO allows the AIMMS PRO Client to connect to the AIMMS license server and the AIMMS PRO backend via a websockets proxy running on the web port of PRO (the only port that needs to be opened in case PRO is running behind a firewall, by default 8080). By using the PRO Configurator to enable the tunneling functionality, any port and host reachable by PRO (but not by the client) can be made available via the websockets proxy.
+aimms PRO allows the aimms PRO Client to connect to the aimms license server and the aimms PRO backend via a websockets proxy running on the web port of PRO (the only port that needs to be opened in case PRO is running behind a firewall, by default 8080). By using the PRO Configurator to enable the tunneling functionality, any port and host reachable by PRO (but not by the client) can be made available via the websockets proxy.
 
 .. image:: images/newportal-tunnels.png
     :align: center

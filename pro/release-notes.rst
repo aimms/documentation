@@ -1,19 +1,19 @@
-AIMMS PRO On-Premise Release Notes
+aimms PRO On-Premise Release Notes
 ==================================
 
 .. meta::
    :description: Release notes of aimms PRO on-premise builds: new features, fixes and changes per release, newest first, since Cloud and on-premise were split.
    :keywords: aimms PRO, on-premise, release notes, changelog, bug fixes, new features
 
-This page lists everything released on the AIMMS PRO on-premise build pipeline going forward. For Cloud Platform releases (Portal, PRO Cloud builds, and REST API), see :doc:`AIMMS Cloud Platform Release Notes </cloud/release-notes>`. For everything released before the Cloud and on-premise pipelines diverged, see the :doc:`AIMMS PRO Release Notes Archive </pro-release-notes>`.
+This page lists everything released on the aimms PRO on-premise build pipeline going forward. For Cloud Platform releases (Portal, PRO Cloud builds, and REST API), see :doc:`aimms Cloud Platform Release Notes </cloud/release-notes>`. For everything released before the Cloud and on-premise pipelines diverged, see the :doc:`aimms PRO Release Notes Archive </pro-release-notes>`.
 
 PRO 26.6
 ########
 
-AIMMS PRO 26.6.15 Release
+aimms PRO 26.6.15 Release
 --------------------------
 
-On November 20, 2026 we released AIMMS PRO 26.6.15(*On-prem build*: 26.6.15.1)
+On November 20, 2026 we released aimms PRO 26.6.15(*On-prem build*: 26.6.15.1)
 
 You can download the installer `here <https://download.aimms.com/aimms/download/data/PRO/AimmsPRO-26.6.15.1.exe>`__.
 
@@ -25,10 +25,10 @@ You can download the installer `here <https://download.aimms.com/aimms/download/
    -  Upgraded ``proton-j``, the AMQP library used by the ``qpid-jms`` client, from 0.34.1 to 0.35.0, resolving a pre-authentication stack overflow (**CVE-2026-66274**).
    -  Upgraded Hibernate Validator from 8.0.2.Final to 8.0.6.Final, resolving **CVE-2026-93879**.
 
-AIMMS PRO 26.6.14 Release
+aimms PRO 26.6.14 Release
 --------------------------
 
-On November 5, 2026 we released AIMMS PRO 26.6.14(*On-prem build*: 26.6.14.1)
+On November 5, 2026 we released aimms PRO 26.6.14(*On-prem build*: 26.6.14.1)
 
 You can download the installer `here <https://download.aimms.com/aimms/download/data/PRO/AimmsPRO-26.6.14.1.exe>`__.
 
@@ -40,12 +40,12 @@ You can download the installer `here <https://download.aimms.com/aimms/download/
 
 **Resolved Issues**
 
-   -  The AIMMS PRO AppLauncher (``AimmsPROAppLauncher.exe``, used for example to run WinUI apps) is now signed with a time stamp. Before, the signature had no time stamp, so it became invalid once the signing certificate expired, and Windows showed the launcher as coming from an unknown publisher during installation.
+   -  The aimms PRO AppLauncher (``AimmsPROAppLauncher.exe``, used for example to run WinUI apps) is now signed with a time stamp. Before, the signature had no time stamp, so it became invalid once the signing certificate expired, and Windows showed the launcher as coming from an unknown publisher during installation.
 
-AIMMS PRO 26.6.13 Release
+aimms PRO 26.6.13 Release
 --------------------------
 
-On October 29, 2026 we released AIMMS PRO 26.6.13(*On-prem build*: 26.6.13.1)
+On October 29, 2026 we released aimms PRO 26.6.13(*On-prem build*: 26.6.13.1)
 
 You can download the installer `here <https://download.aimms.com/aimms/download/data/PRO/AimmsPRO-26.6.13.1.exe>`__.
 
@@ -55,10 +55,10 @@ You can download the installer `here <https://download.aimms.com/aimms/download/
    -  Upgraded Jetty from 12.0.36 to 12.0.39, resolving an incorrect authorization issue (**CVE-2026-18661**), case-sensitive proxy host filtering (**CVE-2026-18660**) and an information exposure in the HTTP client (**CVE-2026-76184**).
    -  Upgraded the Apache Directory LDAP API, used for Kerberos ticket decoding, from 2.1.5 to 2.1.9, resolving a denial-of-service issue (**CVE-2026-103885**).
 
-AIMMS PRO 26.6.12 Release
+aimms PRO 26.6.12 Release
 --------------------------
 
-On October 21, 2026 we released AIMMS PRO 26.6.12(*On-prem build*: 26.6.12.1)
+On October 21, 2026 we released aimms PRO 26.6.12(*On-prem build*: 26.6.12.1)
 
 You can download the installer `here <https://download.aimms.com/aimms/download/data/PRO/AimmsPRO-26.6.12.1.exe>`__.
 
@@ -72,10 +72,10 @@ You can download the installer `here <https://download.aimms.com/aimms/download/
 
    -  Fixed saving the configuration in the Configurator after uploading a new PKCS#12 (``.pfx``) certificate, which failed with a ``NoSuchFileException`` for a file in the Windows ``TEMP`` folder. The uploaded certificate is now validated without consuming the upload, so it can still be stored when the configuration is saved.
 
-AIMMS PRO 26.6.11 Release (On-prem build 26.6.11.4)
+aimms PRO 26.6.11 Release (On-prem build 26.6.11.4)
 ----------------------------------------------------
 
-On October 8, 2026 we released an update of AIMMS PRO 26.6.11(*On-prem build*: 26.6.11.4)
+On October 8, 2026 we released an update of aimms PRO 26.6.11(*On-prem build*: 26.6.11.4)
 
 You can download the installer `here <https://download.aimms.com/aimms/download/data/PRO/AimmsPRO-26.6.11.4.exe>`__.
 
@@ -89,16 +89,16 @@ You can download the installer `here <https://download.aimms.com/aimms/download/
    -  Fixed uploading a PKCS#12 (``.pfx``) certificate in the Configurator failing with ``Illegal char <:>`` when the browser (for example Internet Explorer, or Edge in IE mode) sends the full client-side path as the file name. Only the file name itself is now used.
    -  A failed certificate upload in the Configurator no longer removes the previously configured certificate; the old certificate file is only replaced after the new file has been stored successfully.
 
-AIMMS PRO 26.6.11 Release
+aimms PRO 26.6.11 Release
 --------------------------
 
-On October 5, 2026 we released AIMMS PRO 26.6.11(*On-prem build*: 26.6.11.1)
+On October 5, 2026 we released aimms PRO 26.6.11(*On-prem build*: 26.6.11.1)
 
 You can download the installer `here <https://download.aimms.com/aimms/download/data/PRO/AimmsPRO-26.6.11.1.exe>`__.
 
 **Security Fixes**
 
-   -  Upgraded the bundled OpenSSL library from 3.5.7 to 3.5.9, staying on the 3.5 long-term support line, resolving multiple vulnerabilities, including a critical integrity-check validation issue (**CVE-2026-75803**) and an out-of-bounds read (**CVE-2026-84782**). This applies to the OpenSSL used by AIMMS PRO itself; the separate copy shipped with the bundled PostgreSQL in ``pgsql16\bin`` remained at 3.5.7 until AIMMS PRO 26.6.13.
+   -  Upgraded the bundled OpenSSL library from 3.5.7 to 3.5.9, staying on the 3.5 long-term support line, resolving multiple vulnerabilities, including a critical integrity-check validation issue (**CVE-2026-75803**) and an out-of-bounds read (**CVE-2026-84782**). This applies to the OpenSSL used by aimms PRO itself; the separate copy shipped with the bundled PostgreSQL in ``pgsql16\bin`` remained at 3.5.7 until aimms PRO 26.6.13.
    -  Upgraded the bundled Expat XML parser from 2.8.2 to 2.8.5, resolving four vulnerabilities, including an out-of-bounds read (**CVE-2026-76641**) and a use-after-free (**CVE-2026-76957**).
    -  Upgraded Netty to 4.1.137.Final, resolving a critical TLS server-name routing bypass caused by fragmented handshake messages.
    -  Upgraded Jackson to 2.18.11, resolving several denial-of-service vulnerabilities in Jackson Core and Jackson Databind (including **CVE-2026-68497**).
@@ -106,19 +106,19 @@ You can download the installer `here <https://download.aimms.com/aimms/download/
    -  Upgraded BouncyCastle (``bcpkix-jdk18on`` and ``bcutil-jdk18on``) to 1.85, replacing older versions that were still pulled in transitively.
    -  Upgraded the ``c3p0`` connection pool library to 0.14.2, resolving a known vulnerability.
 
-AIMMS PRO 26.6.10 Release
+aimms PRO 26.6.10 Release
 --------------------------
 
-On August 26, 2026 we released AIMMS PRO 26.6.10(*On-prem build*: 26.6.10.1)
+On August 26, 2026 we released aimms PRO 26.6.10(*On-prem build*: 26.6.10.1)
 
 **Security Fixes**
 
    -  Upgraded the bundled ``net4cxx`` networking library to 2.2.1-44 (``net4cxx-dev`` 2.1.1-35), which now disables TLS 1.0 and TLS 1.1 by default, reducing exposure to legacy, insecure TLS protocol handshakes.
 
-AIMMS PRO 26.6.9 Release
+aimms PRO 26.6.9 Release
 -------------------------
 
-On August 25, 2026 we released AIMMS PRO 26.6.9(*On-prem build*: 26.6.9.1)
+On August 25, 2026 we released aimms PRO 26.6.9(*On-prem build*: 26.6.9.1)
 
 **Security Fixes**
 
@@ -128,10 +128,10 @@ On August 25, 2026 we released AIMMS PRO 26.6.9(*On-prem build*: 26.6.9.1)
 
    -  Fixed nightly Configurator backups failing with ``STATUS_DLL_NOT_FOUND``, caused by a missing ``libiconv-2.dll`` in the bundled PostgreSQL EDB 16.14-2 build; the bundled PostgreSQL was bumped to EDB 16.15-1, which restores the missing DLL.
 
-AIMMS PRO 26.6.8 Release
+aimms PRO 26.6.8 Release
 -------------------------
 
-On August 14, 2026 we released AIMMS PRO 26.6.8(*On-prem build*: 26.6.8.1)
+On August 14, 2026 we released aimms PRO 26.6.8(*On-prem build*: 26.6.8.1)
 
 **Security Fixes**
 
@@ -157,10 +157,10 @@ On August 14, 2026 we released AIMMS PRO 26.6.8(*On-prem build*: 26.6.8.1)
 
    -  Fixed PostgreSQL checkpoint failures after a fresh install, failing it to start properly, caused by missing ``pg_logical/snapshots`` and ``pg_logical/mappings`` directories.
 
-AIMMS PRO 26.6.7 Release
+aimms PRO 26.6.7 Release
 -------------------------
 
-On July 13, 2026 we released AIMMS PRO 26.6.7(*On-prem build*: 26.6.7.7)
+On July 13, 2026 we released aimms PRO 26.6.7(*On-prem build*: 26.6.7.7)
 
 **Improvements**
 

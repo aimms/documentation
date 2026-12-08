@@ -5,7 +5,7 @@ AI Memories
    :description: Manage the memories the aimms AI assistant keeps for you or your account: view, create, edit and delete them on the AI Memories page.
    :keywords: AI memories, SENSAI, AI assistant, aimms Cloud Portal, instructions, memory scope
 
-The **AI Memories** page in the AIMMS Cloud Portal lists the memories
+The **AI Memories** page in the aimms Cloud Portal lists the memories
 the AI assistant uses. A memory is an instruction or fact that the AI
 assistant keeps in mind in every conversation it applies to, for example
 how to address you or which data to check before making a suggestion.
@@ -85,10 +85,10 @@ left and the memory details on the right. Fields marked with an asterisk
 - **Surface**: Where the AI assistant uses the memory. Defaults to
   **Every surface**. To limit the memory to one surface, choose one of:
 
-  - **AIMMS IDE**: The AI assistant in the AIMMS development environment.
-  - **aimms_session**: The AI assistant in running AIMMS app sessions.
+  - **aimms IDE**: The AI assistant in the aimms development environment.
+  - **aimms_session**: The AI assistant in running aimms app sessions.
   - **Data Ready**: The AI assistant in Data Ready.
-  - **portal**: SENSAI in the AIMMS Cloud Portal (see :doc:`portal-sensai`).
+  - **portal**: SENSAI in the aimms Cloud Portal (see :doc:`portal-sensai`).
 - **Note**: An optional note about the memory, for example why it was
   added.
 

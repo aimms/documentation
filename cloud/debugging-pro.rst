@@ -5,7 +5,7 @@ Debugging Cloud-enabled Projects
    :description: Debug an aimms Cloud project: open it in developer mode, log on, debug the client session and find out why a server-side session fails.
    :keywords: debugging, aimms Cloud, aimms PRO, developer mode, server session, client session, AppLauncher
 
-When you start an application via the Portal, the AIMMS AppLauncher downloads the ``.aimmspack`` file from the Cloud, extracts the contents, and starts the installation-free PRO client version of AIMMS with an end-user license obtained from the Cloud backend. Because a PRO client uses an end-user license, you cannot use the AIMMS debugging tools to inspect the client-side project in case of problems. To debug a Cloud-enabled AIMMS project, use the development version of your project with an AIMMS developer license.
+When you start an application via the Portal, the aimms AppLauncher downloads the ``.aimmspack`` file from the Cloud, extracts the contents, and starts the installation-free PRO client version of aimms with an end-user license obtained from the Cloud backend. Because a PRO client uses an end-user license, you cannot use the aimms debugging tools to inspect the client-side project in case of problems. To debug a Cloud-enabled aimms project, use the development version of your project with an aimms developer license.
 
 Connecting With the Cloud
 --------------------------
@@ -36,7 +36,7 @@ To connect a developer version of your project to the Cloud backend, the followi
 Opening the Project
 -------------------
 
-When you open the project with an AIMMS developer license and a ``pro_arguments.txt`` file is present, the PRO library uses the file's contents to initialize the project's connection with the Cloud backend, as if it were started through the Portal.
+When you open the project with an aimms developer license and a ``pro_arguments.txt`` file is present, the PRO library uses the file's contents to initialize the project's connection with the Cloud backend, as if it were started through the Portal.
 
 Logging on
 ----------
@@ -46,7 +46,7 @@ The first time the PRO library tries to connect to the Cloud backend, you will b
 Debugging the Client Session
 ----------------------------
 
-After connecting, you can use the AIMMS debugger to step through your model code and the PRO library to follow execution within the client session and detect any errors.
+After connecting, you can use the aimms debugger to step through your model code and the PRO library to follow execution within the client session and detect any errors.
 
 Server-side Session Debugging is Hard
 -------------------------------------
@@ -60,9 +60,9 @@ By checking the additional flag "I want to manually start up a server-side debug
 
 .. warning::
 
-    When the argument ``waitForCompletion`` of ``pro::DelegateToServer`` is set to 1, AIMMS will not return during debug session setup. Set this argument to 0 when setting up a server-side debug session.
+    When the argument ``waitForCompletion`` of ``pro::DelegateToServer`` is set to 1, aimms will not return during debug session setup. Set this argument to 0 when setting up a server-side debug session.
 
 Debugging a Server-side Session
 --------------------------------
 
-If you choose to debug the prepared server-side session, the project starts up in exactly the same way as it would when started by the Cloud backend. At the beginning of the procedure called by the PRO framework to initiate the server-side session, AIMMS execution stops at a breakpoint. From there you can use the AIMMS debugger to track any problems caused by the server-side execution context: inspect input cases, verify that expected data is present, and observe how Cloud execution affects your optimization tasks.
+If you choose to debug the prepared server-side session, the project starts up in exactly the same way as it would when started by the Cloud backend. At the beginning of the procedure called by the PRO framework to initiate the server-side session, aimms execution stops at a breakpoint. From there you can use the aimms debugger to track any problems caused by the server-side execution context: inspect input cases, verify that expected data is present, and observe how Cloud execution affects your optimization tasks.

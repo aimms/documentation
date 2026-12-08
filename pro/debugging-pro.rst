@@ -5,7 +5,7 @@ Debugging PRO-enabled Projects
    :description: Debug a PRO-enabled aimms project: open it in developer mode, log on, debug the client session and find out why server-side sessions fail.
    :keywords: debugging, aimms PRO, developer mode, client session, server session, AppLauncher
 
-When you start an application via the portal, the AIMMS PRO AppLauncher will download the ``.aimmspack`` file from the server, extract the contents, and start the installation-free PRO client version of AIMMS with an end-user license obtained from the AIMMS PRO server. Because a PRO client uses an end-user license, you are not able to use any of the AIMMS debugging tools to see what is going on in the client-side of the project in case of problems. To debug a PRO-enabled AIMMS project, you should start using the development version of your project, using the AIMMS developer version.
+When you start an application via the portal, the aimms PRO AppLauncher will download the ``.aimmspack`` file from the server, extract the contents, and start the installation-free PRO client version of aimms with an end-user license obtained from the aimms PRO server. Because a PRO client uses an end-user license, you are not able to use any of the aimms debugging tools to see what is going on in the client-side of the project in case of problems. To debug a PRO-enabled aimms project, you should start using the development version of your project, using the aimms developer version.
 
 Connecting With the PRO Server
 ------------------------------
@@ -31,7 +31,7 @@ where the various fields should match the model name and version published on th
 
 .. tip::
     
-    Please note that debugging a project in combination with AIMMS WebUI is supported, but you should first publish the app as a WinUI app and launch it once. By launching the WinUI app you get two things: 
+    Please note that debugging a project in combination with aimms WebUI is supported, but you should first publish the app as a WinUI app and launch it once. By launching the WinUI app you get two things: 
 	
 	#.  an example ``pro_arguments.txt`` file
 	
@@ -39,7 +39,7 @@ where the various fields should match the model name and version published on th
 	
 .. note::
 
-    Older AIMMS PRO (on premise) systems may need to connect using TCP. 
+    Older aimms PRO (on premise) systems may need to connect using TCP. 
 	
     .. code::
 	
@@ -49,7 +49,7 @@ where the various fields should match the model name and version published on th
 Opening the Project
 -------------------
 
-When you open the project with an AIMMS developer license in the presence of a "pro arguments.txt" file, this file will define all the relevant command-line arguments necessary to setup the project's connection with the server. When such a file is present, opening the project with a developer license will cause the PRO library to use the contents of this file to properly initialize the project, as if it were started through the portal.
+When you open the project with an aimms developer license in the presence of a "pro arguments.txt" file, this file will define all the relevant command-line arguments necessary to setup the project's connection with the server. When such a file is present, opening the project with a developer license will cause the PRO library to use the contents of this file to properly initialize the project, as if it were started through the portal.
 
 Logging on
 ----------
@@ -63,7 +63,7 @@ The first time the PRO library actually tries to connect to the PRO server, you 
 Debugging the Client Session
 ----------------------------
 
-After this step has completed, you can use the AIMMS debugger to walk through the AIMMS code of your model and of the PRO library, to actually follow the flow of execution within a client session of your project, and to detect any errors that may occur at this stage of your project.
+After this step has completed, you can use the aimms debugger to walk through the aimms code of your model and of the PRO library, to actually follow the flow of execution within a client session of your project, and to detect any errors that may occur at this stage of your project.
 
 Server-side Session Debugging is Hard
 -------------------------------------
@@ -73,7 +73,7 @@ When you initiate a server-side session from within your client session, it is n
 Server-side Debugging in Developer Mode
 ---------------------------------------
 
-By checking the additional flag "I want to manually start up a server-side debug session" in the PRO Logon dialog box, however, the PRO framework will allow you to debug a server-side session within an AIMMS developer session. By checking the debug option, calls to pro::DelegateToServer will prepare a server-side session, but will not actually queue it for execution at the PRO server. Instead, it will create an additional file "debug arguments.txt" in the project folder. If you startup the project again, the dialog box below will appear. Here you can select whether you want to debug the server-side session you just created, or want to return to a regular client session.
+By checking the additional flag "I want to manually start up a server-side debug session" in the PRO Logon dialog box, however, the PRO framework will allow you to debug a server-side session within an aimms developer session. By checking the debug option, calls to pro::DelegateToServer will prepare a server-side session, but will not actually queue it for execution at the PRO server. Instead, it will create an additional file "debug arguments.txt" in the project folder. If you startup the project again, the dialog box below will appear. Here you can select whether you want to debug the server-side session you just created, or want to return to a regular client session.
 
 .. image:: images/debug.jpg
     :align: center
@@ -81,12 +81,12 @@ By checking the additional flag "I want to manually start up a server-side debug
 
 .. warning::
 
-    When the argument ``waitForCompletion`` of ``pro::DelegateToServer`` is set to 1, during the setup of the debug session, AIMMS will not return. Therefore you will need to set this argument to 0 when you setup a server side debug session.
+    When the argument ``waitForCompletion`` of ``pro::DelegateToServer`` is set to 1, during the setup of the debug session, aimms will not return. Therefore you will need to set this argument to 0 when you setup a server side debug session.
 
 Debugging a Server-side Session
 -------------------------------
 
-If you requested to debug the server-side session you just prepared, the project will start up in exactly the same way as it would when it would have been started by the PRO server. At the beginning of the procedure that will be called by the PRO framework to initiate the server-side session, the AIMMS execution will stop at the breakpoint illustrated in the figure below.
+If you requested to debug the server-side session you just prepared, the project will start up in exactly the same way as it would when it would have been started by the PRO server. At the beginning of the procedure that will be called by the PRO framework to initiate the server-side session, the aimms execution will stop at the breakpoint illustrated in the figure below.
 
 .. image:: images/breakpoint.png
     :align: center
@@ -95,4 +95,4 @@ If you requested to debug the server-side session you just prepared, the project
 Debugging Your Model
 --------------------
 
-From here on, you can use the AIMMS debugger to track any problems that may occur in your model due to it being run in a server-side session. You can see what input cases will be read, you can examine whether all data that you expect to be present actually is, and how running your project under PRO will influence the optimization tasks that you want to be executed.
+From here on, you can use the aimms debugger to track any problems that may occur in your model due to it being run in a server-side session. You can see what input cases will be read, you can examine whether all data that you expect to be present actually is, and how running your project under PRO will influence the optimization tasks that you want to be executed.

@@ -5,7 +5,7 @@ Sessions
    :description: See every app session of your aimms Cloud environment in one list on the Sessions page: filter, inspect the data tab and find external sessions.
    :keywords: sessions, aimms Cloud Portal, session list, WebUI, solve, tasks, external sessions
 
-The Sessions page in the AIMMS Cloud Portal gives you a centralized overview of all application sessions that have run in your environment. The new Sessions page replaces the previous three-tab view (WebUI, Solver, Task) with a unified session list, bringing all session types i.e. WebUI, solve, external, verify sessions together in one place with significantly more data, filtering capabilities, and new analysis tools. 
+The Sessions page in the aimms Cloud Portal gives you a centralized overview of all application sessions that have run in your environment. The new Sessions page replaces the previous three-tab view (WebUI, Solver, Task) with a unified session list, bringing all session types i.e. WebUI, solve, external, verify sessions together in one place with significantly more data, filtering capabilities, and new analysis tools. 
 
 .. note::
 	
@@ -15,7 +15,7 @@ The Sessions page in the AIMMS Cloud Portal gives you a centralized overview of 
 How Concurrent Users are Counted
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Client license sessions on the AIMMS Cloud Platform are counted per **user per device** combination, not per session. This means that a single user running multiple apps simultaneously from the same device occupies only one client license session — not one per app.
+Client license sessions on the aimms Cloud Platform are counted per **user per device** combination, not per session. This means that a single user running multiple apps simultaneously from the same device occupies only one client license session, not one per app.
 
 For example, if a user opens App A and App B at the same time on their laptop, that counts as one concurrent user. A second user opening any app on their own device counts as a second concurrent user.
 

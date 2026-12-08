@@ -1,11 +1,11 @@
-AIMMS PRO REST API Updates
+aimms PRO REST API Updates
 ==========================
 
 .. meta::
    :description: What changed in the aimms PRO REST API services on the Cloud, such as the Task Scheduler and Secret Manager: new features and fixes per version.
    :keywords: aimms PRO REST API, release notes, Task Scheduler, Secret Manager, aimms Cloud, changelog
 
-The AIMMS PRO REST API is available only on the AIMMS Cloud Platform; it is not supported on on-premise PRO installations.
+The aimms PRO REST API is available only on the aimms Cloud Platform; it is not supported on on-premise PRO installations.
 
 Task Scheduler (Version 26.2.3.0 - Novemeber 23, 2026)
 ------------------------------------------------------
@@ -53,7 +53,7 @@ Secret Manager (Version 26.2.1.0 - January 29, 2026)
 Secret Manager (Version 26.1.1.1 - January 9, 2026)
 ---------------------------------------------------
 
-The AIMMS PRO REST API is extended with the secret-manager service, enabling secure management of customer and user secrets within the PRO environment.
+The aimms PRO REST API is extended with the secret-manager service, enabling secure management of customer and user secrets within the PRO environment.
 
 Please see the `documentation <https://documentation.aimms.com/cloud/managing-secrets.html>`__ and API Specs for more details.
 
@@ -62,7 +62,7 @@ Session Manager (Version 25.6.1.0 - December 12, 2025)
 
 **New**
 
-   -  **Session ID retrieval**: New procedure ``pro::sessionmanager::GetSessionId`` allows programmatic access to the active AIMMS session ID.
+   -  **Session ID retrieval**: New procedure ``pro::sessionmanager::GetSessionId`` allows programmatic access to the active aimms session ID.
    -  **Unified service access**: ``pro::sessionmanager::GetServiceAccess`` now provides both the service URI and bearer token in a single call.
    -  **Service URI API**: New endpoint ``GET /pro/session-manager/v1/sessions/{session_id}/{service}/uri`` to retrieve service endpoints via REST.
    -  **Token exchange API**: New endpoint ``POST /pro/auth/v1/token/exchange`` for obtaining scoped bearer tokens with configurable path and access level.
@@ -76,7 +76,7 @@ Session Manager (Version 25.6.1.0 - December 12, 2025)
 
 **Use Case**
 
-   - These enhancements directly support MCP, which relies on the new session-based access flow to securely obtain service URIs and bearer tokens. MCP can now interact with AIMMS cloud services using the standardized and fully supported API workflow. A key example of this is the upcoming release of SENSAI Pro in AIMMS SCNavigator, where these improvements enable seamless and secure integration.
+   - These enhancements directly support MCP, which relies on the new session-based access flow to securely obtain service URIs and bearer tokens. MCP can now interact with aimms cloud services using the standardized and fully supported API workflow. A key example of this is the upcoming release of SENSAI Pro in aimms SCNavigator, where these improvements enable seamless and secure integration.
 
 
 Session Manager (Version 25.2.1.0 - April 15, 2025)

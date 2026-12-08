@@ -5,11 +5,11 @@ Managing Tasks
    :description: Run, schedule and follow tasks that DEX exposes as a REST API on the aimms Cloud: the latest app version, callbacks and the Tasks API v2.
    :keywords: tasks, Tasks API, DEX, REST API, schedule tasks, callback, aimms Cloud
 
-The Data Exchange (DEX) library is capable of exposing procedures in an AIMMS model as a REST API. Invoking such
-procedures via this (DEX-exposed) REST API creates ``tasks`` which run in the same AIMMS session as the DEX library
-exposing them. Consuming and providing REST APIs using the DEX library is documented `here <../dataexchange/rest-server.html>`__.
+The Data Exchange (DEX) library is capable of exposing procedures in an aimms model as a REST API. Invoking such
+procedures via this (DEX-exposed) REST API creates ``tasks`` which run in the same aimms session as the DEX library
+exposing them. Consuming and providing REST APIs using the DEX library is documented :doc:`here </dataexchange/rest-server>`.
 
-The AIMMS PRO REST API allows users to perform operations on DEX-exposed tasks, supporting the following:
+The aimms PRO REST API allows users to perform operations on DEX-exposed tasks, supporting the following:
 
 * ``POST /pro-api/v2/tasks/{appName}/{appVersion}/{serviceName}`` - To run a task inside an application.
 * ``POST /pro-api/v2/tasks/{appName}/{serviceName}`` - To run a task inside the latest version of the application.
@@ -23,7 +23,7 @@ The AIMMS PRO REST API allows users to perform operations on DEX-exposed tasks, 
 * ``PUT /pro-api/v2/tasks/{id}`` - To interrupt a task. This allows the task to complete earlier or terminate it.
 * ``DELETE /pro-api/v2/tasks/{id}`` - To delete a task. It can delete 'QUEUED' or 'COMPLETED' tasks.
 
-These Task operations supported by the AIMMS PRO REST API closely mirror the REST API exposed by DEX.
+These Task operations supported by the aimms PRO REST API closely mirror the REST API exposed by DEX.
 
 PRO will attempt to parallelize task execution, potentially having multiple tasks running at the same time up to
 a maximum degree of task parallelism (configurable per account). When all task slots of an account are in use, new tasks
@@ -31,21 +31,21 @@ are queued and started in first-in-first-out order across all apps of the accoun
 
 A PRO account needs special configuration in order to use the Tasks REST API. Essentially, such configuration
 will create a special license profile specifying the number of concurrent tasks a user may run via the API (by default this is zero).
-To enable this special "REST" profile please contact the AIMMS Customer Support.
+To enable this special "REST" profile please contact the aimms Customer Support.
 
 Once this "REST" profile has been enabled for an account, users for that account can start making task-related calls via the
 PRO REST API. Such calls are authenticated via the same types of API keys as all the other PRO REST API calls. In order to be allowed to perform
 task-related operations, a given API key needs to have the "Task" scope as explained `here <https://documentation.aimms.com/cloud/rest-api.html#api-keys-and-scopes>`_
 
 Finally, authorization to perform task-related calls is linked to the permissions the user (for whom the API key is used for authentication)
-has with respect to the AIMMS App that is exposing the DEX REST API:
+has with respect to the aimms App that is exposing the DEX REST API:
 
 1. Create/Interrupt/Delete operations require that user to have ``Read`` and ``Execute`` permissions on that app.
 2. Retrieve operations require that user to have ``Read`` permissions on that app.
 
 **REST Session Idle Time**
 
-1. There is a "Max REST Session Idle Time" parameter at account level which will determine, per account, how much longer to keep a REST session in Idle state (e.g. waiting for potential new tasks for the same app/version so they can start right away for ). By default this will be 5min, so there will be no visible change compared to the current task execution behavior. (Please contact AIMMS Customer Support if you want to change this for your cloud account)
+1. There is a "Max REST Session Idle Time" parameter at account level which will determine, per account, how much longer to keep a REST session in Idle state (e.g. waiting for potential new tasks for the same app/version so they can start right away for ). By default this will be 5min, so there will be no visible change compared to the current task execution behavior. (Please contact aimms Customer Support if you want to change this for your cloud account)
 2. Model developers will be able to alter the behavior of their REST DEX sessions via the DEX API, for example specifying the maximum number of tasks that should be run on a given session, and potentially reducing this Idle running time, up to a minimum (set to the current default of 5 minutes) which is required to ensure we can always collect task status from a session before it terminates.
 3. The REST Server will no longer automatically terminate Idle sessions, but rather let them run idle until they automatically terminate. An exception applies when all task slots of the account are in use: if the oldest waiting task belongs to a different app, an Idle session is ended so that the waiting task can start (see `Task queue order`_). The REST Server will pass the "Max REST Session Idle Time" value for the account to the DEX session via a special "X-Aimms-Max-Idle-Time" header each time a new task is launched.
 4. As part of the task status response, the DEX session will include one additional field "Accept-More-Tasks" (true/false), which will determine if that session is willing to accept more task requests once the current task completes.
@@ -107,7 +107,7 @@ Service Endpoint: ``https://[account-name].aimms.cloud/pro-api/v2/tasks``
 
 .. note::
 
-   The Tasks REST API **v2** is supported starting from AIMMS PRO **2.52**, AIMMS version 4.89 or higher with DEX library **2.1.2.48** or higher.
+   The Tasks REST API **v2** is supported starting from aimms PRO **2.52**, aimms version 4.89 or higher with DEX library **2.1.2.48** or higher.
 
 .. note::
 

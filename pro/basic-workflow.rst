@@ -1,4 +1,4 @@
-Basic AIMMS PRO Workflow
+Basic aimms PRO Workflow
 ========================
 
 .. meta::
@@ -8,12 +8,12 @@ Basic AIMMS PRO Workflow
 Basic Usage
 -----------
 
-In its most basic form, AIMMS PRO allows you, from within the PRO client application, to dispatch an optimization request to the server, which will be scheduled for execution by a server-side AIMMS session. By default, the PRO client library will transfer the application state between the client- and server-side session by means of AIMMS case files. This will cause the server-side session to start from exactly the same state as where the request was made in the client-side session. When the server-side session is finished, the output results will be stored for the client session to retrieve, and the client session will be notified that the request has completed. The end-user will then be able to load the output results via the *Request Manager* dialog that is part of the PRO GUI library.
+In its most basic form, aimms PRO allows you, from within the PRO client application, to dispatch an optimization request to the server, which will be scheduled for execution by a server-side aimms session. By default, the PRO client library will transfer the application state between the client- and server-side session by means of aimms case files. This will cause the server-side session to start from exactly the same state as where the request was made in the client-side session. When the server-side session is finished, the output results will be stored for the client session to retrieve, and the client session will be notified that the request has completed. The end-user will then be able to load the output results via the *Request Manager* dialog that is part of the PRO GUI library.
 
 Other Workflows
 ---------------
 
-Obviously, the AIMMS PRO framework allows you to implement other workflows between the client- and server-side sessions. The additional features that are necessary to take more control over the interaction between the client-side and the server-side sessions are described in `Advanced AIMMS PRO workflows <advanced-workflows.html>`_.
+Obviously, the aimms PRO framework allows you to implement other workflows between the client- and server-side sessions. The additional features that are necessary to take more control over the interaction between the client-side and the server-side sessions are described in :doc:`Advanced aimms PRO workflows <advanced-workflows>`.
 
 Modify Procedures
 -----------------
@@ -33,11 +33,11 @@ The behavior of this function varies, depending on whether it is running client-
 Client-side Behavior of pro::DelegateToServer
 +++++++++++++++++++++++++++++++++++++++++++++
 
-The following section explains what happens on the client side when the pro::DelegateToServer procedure is called from the AIMMS application.
+The following section explains what happens on the client side when the pro::DelegateToServer procedure is called from the aimms application.
 When the pro::DelegateToServer statement is encountered, behind the scenes, it:
  
-* creates a case of type AllIdentifiers containing the current state of the application and sends to the AIMMS PRO server.
-* prepares a message containing the name of the procedure (containing the DelegateToServer statement) and all its arguments and sends to the AIMMS PRO server. This message will lead to a complete re-execution of the procedure at the server-side worker session.
+* creates a case of type AllIdentifiers containing the current state of the application and sends to the aimms PRO server.
+* prepares a message containing the name of the procedure (containing the DelegateToServer statement) and all its arguments and sends to the aimms PRO server. This message will lead to a complete re-execution of the procedure at the server-side worker session.
 * Because it is running client-side, the statement will return the numeric value 1. Since this value is used in an if condition that has 'return 1' on the true branch, the statements after DelegateToClient will not be executed.
 
 
@@ -49,9 +49,9 @@ When the PRO server receives the request, it queues the job, and eventually star
 Displaying the Request Manager
 ------------------------------
 
-The final modification required in your AIMMS model is that at some place (for example, a button on a page, or a button on the toolbar) you should add an action that opens the Request Manager contained in the PRO GUI library. To open the Request Manager, you should call the procedure ``guipro::OpenRequestManagement``, which will open the Request Manager as a dialog. This will allow end-users to get an overview of all the tasks that are finished or still running. Furthermore, the Request Manager allows the end-user to download the results of finished jobs into the current session, to terminate running jobs, and to delete finished jobs.
+The final modification required in your aimms model is that at some place (for example, a button on a page, or a button on the toolbar) you should add an action that opens the Request Manager contained in the PRO GUI library. To open the Request Manager, you should call the procedure ``guipro::OpenRequestManagement``, which will open the Request Manager as a dialog. This will allow end-users to get an overview of all the tasks that are finished or still running. Furthermore, the Request Manager allows the end-user to download the results of finished jobs into the current session, to terminate running jobs, and to delete finished jobs.
 
 Create a ``.aimmspack`` File and Publish
 ----------------------------------------
 
-After you made the above modifications to your project, the only step that is left is to create a ``.aimmspack`` file of the project and publish it via the AIMMS PRO Portal. For more details about publishing via the portal, see `AIMMS Application Management <appl-man.html>`_.
+After you made the above modifications to your project, the only step that is left is to create a ``.aimmspack`` file of the project and publish it via the aimms PRO Portal. For more details about publishing via the portal, see :doc:`aimms Application Management <appl-man>`.

@@ -7,9 +7,9 @@ Using Solver leases instead of DelegateToServer
 
 .. note::
 
-	This feature is ONLY available on the AIMMS Cloud Platform starting with AIMMS 4.57 or higher for WebUI applications.
+	This feature is ONLY available on the aimms Cloud Platform starting with aimms 4.57 or higher for WebUI applications.
 
-On the AIMMS Cloud platform it takes several seconds (typically about 5-8 seconds) to spin up a solver session at the server. The solve itself might however take only 2 or 3 seconds or even less. Obviously the overhead involved with starting a new solver session is way bigger then actual solve time. In order to solve this problem we introduced the notion of temporarily leasing a solver license in your running WebUI session to execute the solving inside that WebUI session. This removes the overhead of starting a solve session and the involved case I/O.
+On the aimms Cloud platform it takes several seconds (typically about 5-8 seconds) to spin up a solver session at the server. The solve itself might however take only 2 or 3 seconds or even less. Obviously the overhead involved with starting a new solver session is way bigger then actual solve time. In order to solve this problem we introduced the notion of temporarily leasing a solver license in your running WebUI session to execute the solving inside that WebUI session. This removes the overhead of starting a solve session and the involved case I/O.
 
 However, beware that using the solver lease is not a general replacement for using DelegateToServer calls. The most important difference with the DelegateToServer call is that leasing a solver can fail because there are no licenses available within a short amount of time. If there is no license available within ``acquireTimeout`` seconds, the request for a license will fail.
 
@@ -69,7 +69,7 @@ If you do want to provide feedback on progress to the end user during the solve 
 Specifying the solve using solver leases
 ++++++++++++++++++++++++++++++++++++++++++++
 
-In the AIMMS PRO Library we provide a wrapper procedure called ``pro::solverlease::solveModel`` that neatly wraps the underlying solver-lease primitives, solving and error handling in one go. As an example, you could use it like this:
+In the aimms PRO Library we provide a wrapper procedure called ``pro::solverlease::solveModel`` that neatly wraps the underlying solver-lease primitives, solving and error handling in one go. As an example, you could use it like this:
 
 .. code:: 
 
@@ -83,7 +83,7 @@ In the AIMMS PRO Library we provide a wrapper procedure called ``pro::solverleas
         
 where all arguments are optional except the ``mathematicalProgrammingProblem`` argument. 
 The ``solveMode`` and ``selecteSolver`` are the only options that need to be specified 
-in :doc:`optimization-modeling-components/solving-mathematical-programs/the-solve-statement` explicitly for AIMMS to pick up. Other options can be set using the BLOCK statement:
+in :doc:`optimization-modeling-components/solving-mathematical-programs/the-solve-statement` explicitly for aimms to pick up. Other options can be set using the BLOCK statement:
 
 .. code:: 
 

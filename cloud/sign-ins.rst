@@ -5,7 +5,7 @@ Sign-ins
    :description: See who is signed in to your aimms Cloud account, from where and with which browser, and end a sign-in or sign out a user when needed.
    :keywords: sign-ins, active sessions, sign out user, aimms Cloud Portal, security, account administrator
 
-The **Sign-ins** page in the AIMMS Cloud Portal lists the active sign-ins
+The **Sign-ins** page in the aimms Cloud Portal lists the active sign-ins
 in your account. Use it to see who is signed in, from where and with
 which browser or tool, and to end a sign-in or sign out a user when needed, for example
 when a device is lost or an account may be compromised.

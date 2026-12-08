@@ -1,4 +1,4 @@
-AIMMS Cloud Portal Updates
+aimms Cloud Portal Updates
 ==========================
 
 .. meta::
@@ -54,9 +54,9 @@ Portal 26.15.1.2 (October 26, 2026)
 
 - **New AI Memories page:** You can now manage AI memories from the new **AI Memories** page under **AI** in the Portal sidebar. A memory is an instruction the AI assistant keeps in mind in every conversation it applies to, for example how to address you. Users see and manage their own memories. Administrators see the memories of all users in the account. Every change creates a new version, and earlier versions can be restored. See `AI Memories <https://documentation.aimms.com/cloud/ai-memories.html>`_ for details.
 
-- **SENSAI chat panel improvements:** SENSAI can now suggest a reply you can send with one click, ask clarifying questions with options to choose from, and ask for your approval before changing data. You can stop an answer while it is being generated, reuse earlier questions with the Up arrow key, rate answers with an optional comment, and see a warning in the chat panel when your AI quota is used up or in overage billing. These improvements apply in the Portal, in the AIMMS IDE and in WebUI apps. See `SENSAI on AIMMS Cloud <https://documentation.aimms.com/cloud/sensai-chat.html>`_ for details.
+- **SENSAI chat panel improvements:** SENSAI can now suggest a reply you can send with one click, ask clarifying questions with options to choose from, and ask for your approval before changing data. You can stop an answer while it is being generated, reuse earlier questions with the Up arrow key, rate answers with an optional comment, and see a warning in the chat panel when your AI quota is used up or in overage billing. These improvements apply in the Portal, in the aimms IDE and in WebUI apps. See `SENSAI on aimms Cloud <https://documentation.aimms.com/cloud/sensai-chat.html>`_ for details.
 
-- **Skills on demand in SENSAI:** Type ``/`` in the message box of the SENSAI chat panel to see the skills available to you, and select one to use in your message. This works in the Portal, in the AIMMS IDE and in running AIMMS app sessions. See `SENSAI on AIMMS Cloud <https://documentation.aimms.com/cloud/sensai-chat.html>`_ for details.
+- **Skills on demand in SENSAI:** Type ``/`` in the message box of the SENSAI chat panel to see the skills available to you, and select one to use in your message. This works in the Portal, in the aimms IDE and in running aimms app sessions. See `SENSAI on aimms Cloud <https://documentation.aimms.com/cloud/sensai-chat.html>`_ for details.
 
 - **Page Search:** The **Search pages** box now finds every page you can open directly, such as *Change Password*, *Create Task* and *About*, with each result labelled by its section. When the box is empty, it lists your recently visited pages. This includes sub-pages for specific items, for example a session's log or an app's edit page, so you can reopen them in one click.
 
@@ -187,8 +187,8 @@ Portal 26.6.2.3 (May 4, 2026)
 
 **Improvements**
 
-	- **Sessions** (requires AIMMS PRO 26.3.1): We have introduced several enhancements to improve session visibility and resource insight,
-		- *Legacy Solver Sessions*: Solver sessions started from WinUI apps and solver sessions started from WebUI or WinUI apps published with AIMMS version lower than 4.88 are now also managed by the new Session Manager and will no longer appear under **Legacy Sessions > Solver**.
+	- **Sessions** (requires aimms PRO 26.3.1): We have introduced several enhancements to improve session visibility and resource insight,
+		- *Legacy Solver Sessions*: Solver sessions started from WinUI apps and solver sessions started from WebUI or WinUI apps published with aimms version lower than 4.88 are now also managed by the new Session Manager and will no longer appear under **Legacy Sessions > Solver**.
 		- *Peak Resource Columns*: Added four new columns to the Sessions **Data** overview: **Peak Memory [Mi]**, **Peak CPU [m]**, **Peak Memory Utilization [%]** and **Peak CPU Utilization [%]**, providing better insight into resource consumption per session. Columns can be toggled via **Manage Columns**.
 		- *Peak Resource Stats*: Added corresponding statistical aggregates for the above columns in the Sessions **Stats** tab: avg, min, max, p50 and p95 variants are available and can be toggled via **Manage Stats**.
 
@@ -202,7 +202,7 @@ Auth-server 26.2.1.0 (April 21, 2026)
 
 **New**
 
-	- **Login Protection**: The AIMMS PRO Portal authentication service now includes brute-force login protection. The authentication server monitors login attempts and applies progressive safeguards when repeated failures are detected from the same source. Users who sign in normally are not affected.
+	- **Login Protection**: The aimms PRO Portal authentication service now includes brute-force login protection. The authentication server monitors login attempts and applies progressive safeguards when repeated failures are detected from the same source. Users who sign in normally are not affected.
 
 See `Portal Login Protection <https://documentation.aimms.com/cloud/newportal-login-protection.html>`_ for more information.
 
@@ -262,7 +262,7 @@ Portal 26.2.1.1 (January 29, 2026)
 **New**
 
 	- Updated the navigation menu layout to improve clarity and accessibility, with a streamlined sidebar and easier access to core sections such as Apps, Sessions, Secrets, and Configuration.
-	- Introduced a new **Secrets** page, a centralized interface in AIMMS PRO that allows authorized users to securely organize, store, and control access to directories and secrets required by applications.
+	- Introduced a new **Secrets** page, a centralized interface in aimms PRO that allows authorized users to securely organize, store, and control access to directories and secrets required by applications.
 
 	For more details, please see the `documentation <https://documentation.aimms.com/cloud/newportal-secrets.html>`__
 
@@ -303,7 +303,7 @@ Portal 25.10.1.4 (October 10, 2025)
 **Improvements**
 
 	- **Export Sessions Table**: Added an Export table option on the Sessions page, allowing users to download session data as a CSV file for offline analysis.
-	- **Resource Profiles**: Introduced Resource Profiles to manage CPU and memory allocation for applications. Admins/App publishers can now select predefined resource configurations when publishing,updating or editing apps. The Resource Profiles feature can be enabled or disabled through database settings in the PRO Cloud Database. To enable this feature for your AIMMS Cloud Platform, please contact AIMMS User Support. For more details, please see the `documentation <https://documentation.aimms.com/cloud/newportal-apps.html#resource-profiles>`__
+	- **Resource Profiles**: Introduced Resource Profiles to manage CPU and memory allocation for applications. Admins/App publishers can now select predefined resource configurations when publishing,updating or editing apps. The Resource Profiles feature can be enabled or disabled through database settings in the PRO Cloud Database. To enable this feature for your aimms Cloud Platform, please contact aimms User Support. For more details, please see the `documentation <https://documentation.aimms.com/cloud/newportal-apps.html#resource-profiles>`__
 
 Portal 25.9.1.0 (September 9, 2025)
 -----------------------------------

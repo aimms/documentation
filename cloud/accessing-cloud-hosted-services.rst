@@ -12,7 +12,7 @@ Getting a Service URI
 ^^^^^^^^^^^^^^^^^^^^^
 
 * Endpoint: ``GET /pro/session-manager/v1/sessions/{session_id}/{service}/uri``
-* session_id: The Session ID that can be retrieved inside AIMMS with ``pro::sessionmanager::GetSessionId(SessionId);``
+* session_id: The Session ID that can be retrieved inside aimms with ``pro::sessionmanager::GetSessionId(SessionId);``
 * service: Can be either a port number or a predefined service.
 * Port numbers: Can be any port numbers between 12000 and 12010 (inclusive).
 * Predefined services: Webui (port 12002), Dex (port 12003)
@@ -55,10 +55,10 @@ key is not accepted; presenting one returns:
 
 	403 Invalid authentication method for token exchange.
 
-Accessing a Service from within AIMMS Session or via API
+Accessing a Service from within aimms Session or via API
 --------------------------------------------------------
 
-The AIMMS way
+The aimms way
 ^^^^^^^^^^^^^
 
 The `GetServiceAccess(service, serviceUri, bearerToken)` procedure provides all necessary information.
@@ -95,7 +95,7 @@ The API way
 Calling from outside a session
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-The two ways above assume you already have a running AIMMS session
+The two ways above assume you already have a running aimms session
 (``GetSessionId``, ``GetServiceAccess``). A script or automated harness
 with no session — one authenticating with an API key, for example — does
 not need the token exchange step at all.
@@ -118,7 +118,7 @@ header:
 	arranged with the PRO team.
 
 
-AIMMS Implementation
+aimms Implementation
 --------------------
 
 **Getting a Session ID**:

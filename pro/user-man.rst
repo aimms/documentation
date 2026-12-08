@@ -7,7 +7,7 @@ User Management
 
 .. |star-environment| image:: images/cog-star-environment.png
 
-In the Users area of the portal, you can perform all user management tasks related to AIMMS PRO. The following user management concepts are supported:
+In the Users area of the portal, you can perform all user management tasks related to aimms PRO. The following user management concepts are supported:
 
 
 * Environments
@@ -18,34 +18,34 @@ In the Users area of the portal, you can perform all user management tasks relat
 Environments
 ------------
 
-An *environment* within AIMMS PRO denotes an entity of users which is clearly separated from the users in all other environments. For instance, through the concept of environments you may provide AIMMS applications to multiple companies or departments within a company, where you can (but need not) delegate the user administration of a particular environment to a user within that environment. Each environment can make its own distinguishable set of AIMMS applications available to its users. Each environment can be linked to a separate Active Directory domain, to allow a single sign-on experience for the users of that environment. AIMMS PRO supports up to 127 environments.
+An *environment* within aimms PRO denotes an entity of users which is clearly separated from the users in all other environments. For instance, through the concept of environments you may provide aimms applications to multiple companies or departments within a company, where you can (but need not) delegate the user administration of a particular environment to a user within that environment. Each environment can make its own distinguishable set of aimms applications available to its users. Each environment can be linked to a separate Active Directory domain, to allow a single sign-on experience for the users of that environment. aimms PRO supports up to 127 environments.
 
 Groups
 ------
 
-Within each environment, you can define one or more user groups, to which you can assign one or more users from within the same environment (but, if you see the need, also from other environments). Groups allow you to introduce *role-based* authorization within AIMMS PRO, because the authorizations of all AIMMS PRO objects are defined in terms of users groups as well as individual users.
+Within each environment, you can define one or more user groups, to which you can assign one or more users from within the same environment (but, if you see the need, also from other environments). Groups allow you to introduce *role-based* authorization within aimms PRO, because the authorizations of all aimms PRO objects are defined in terms of users groups as well as individual users.
 
 Users
 -----
 
-*Users* represent the users of the AIMMS PRO Framework. You can assign particular roles to a user by associating that user with a user group corresponding to the intended role. For each user, you can specify such information as their full name and email address. Any user must be part of at least one user group. User accounts are either password protected for standalone environments, or are authenticated against a linked Active Directory domain to provide a single sign-on experience.
+*Users* represent the users of the aimms PRO Framework. You can assign particular roles to a user by associating that user with a user group corresponding to the intended role. For each user, you can specify such information as their full name and email address. Any user must be part of at least one user group. User accounts are either password protected for standalone environments, or are authenticated against a linked Active Directory domain to provide a single sign-on experience.
 
-Starting with AIMMS PRO 2.23.0, strong passwords are enforced when you change the existing password or create new user. Your password must be at least 12 characters long, must contain at least 1 letter, 1 digit and 1 special symbol.
+Starting with aimms PRO 2.23.0, strong passwords are enforced when you change the existing password or create new user. Your password must be at least 12 characters long, must contain at least 1 letter, 1 digit and 1 special symbol.
 
 The ROOT Environment
 --------------------
 
-By default, AIMMS PRO comes with a single environment installed, the ROOT environment. The global admin account is part of the ROOT environment, as well as a number of system groups. These associations cannot be changed and the permissions cannot be revoked for this user through the AIMMS PRO permission mechanism.
+By default, aimms PRO comes with a single environment installed, the ROOT environment. The global admin account is part of the ROOT environment, as well as a number of system groups. These associations cannot be changed and the permissions cannot be revoked for this user through the aimms PRO permission mechanism.
 
 * The admin group: all users in the admin group have global administrative privileges equal to the admin account.
-* The AIMMSPublishers group: all users in this group are allowed to publish AIMMS versions. These AIMMS versions can be used to run published AIMMS applications.
-* The AppPublishers group: all users in this group are allowed to publish AIMMS applications.
+* The AIMMSPublishers group: all users in this group are allowed to publish aimms versions. These aimms versions can be used to run published aimms applications.
+* The AppPublishers group: all users in this group are allowed to publish aimms applications.
 
 Please note that these system accounts and groups cannot be deleted.
 
 .. note::
 
-	If you are running your AIMMS PRO on AIMMS Cloud Platform then starting with AIMMS PRO **2.47.1**, AIMMSPublishers group is not shown as all the latest AIMMS versions are automatically available on cloud when publishing an App and thus AIMMS Versions does not need to be activated by AIMMSPublishers users.
+	If you are running your aimms PRO on aimms Cloud Platform then starting with aimms PRO **2.47.1**, AIMMSPublishers group is not shown as all the latest aimms versions are automatically available on cloud when publishing an App and thus aimms Versions does not need to be activated by AIMMSPublishers users.
 	
 Creating a New Environment
 --------------------------
@@ -63,10 +63,10 @@ The admin group and user associated with an environment cannot be deleted.
 Default Environment for login
 -----------------------------
 
-Starting with **AIMMS PRO 2.24**, members of the admin group in the ROOT environment can mark any environment as the 'Default' environment for login to the AIMMS PRO Portal by clicking the 'star' icon |star-environment| on the right side of the environment box. 
+Starting with **aimms PRO 2.24**, members of the admin group in the ROOT environment can mark any environment as the 'Default' environment for login to the aimms PRO Portal by clicking the 'star' icon |star-environment| on the right side of the environment box. 
 
 * Default environment is always marked with  |star-environment| icon.
-* There can be only one default environment for your AIMMS PRO Portal.
+* There can be only one default environment for your aimms PRO Portal.
 * Administrator can anytime unmark or change the default environment. 
 * The environment marked as 'Default' will be always selected on the login screen so that user does not need to select the environment each time when login to the portal. 
 
