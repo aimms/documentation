@@ -36,4 +36,4 @@ You can open the PRO progress window through the PRO request manager. If you sel
 Implemented Using Messages
 ++++++++++++++++++++++++++
 
-The PRO progress window is completely implemented using the messaging functionality discussed in `Using Messages in Your PRO Applications  <pro-messaging.html>`_. You can actually examine the underlying code in the PRO GUI library as an example of how delegated procedure calls are used to communicate between the client and server session.
+The PRO progress window is completely implemented using the messaging functionality discussed in :doc:`Using Messages in Your PRO Applications <pro-messaging>`. You can actually examine the underlying code in the PRO GUI library as an example of how delegated procedure calls are used to communicate between the client and server session.

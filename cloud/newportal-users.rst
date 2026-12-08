@@ -48,7 +48,7 @@ Users are individuals who access and interact with aimms PRO.
 Roles
 -----
 
-Roles determine the access and privileges a user has within the aimms PRO portal. User roles are currently limited to two system-defined roles — *Admin* and *App Publisher*.  A user’s role is assigned automatically based on their group membership in one of these system-defined groups. For example:
+Roles determine the access and privileges a user has within the aimms PRO portal. User roles are currently limited to two system-defined roles: *Admin* and *App Publisher*.  A user’s role is assigned automatically based on their group membership in one of these system-defined groups. For example:
 
 * If a user is a member of the *Admin* group, they are assigned the Admin role.
 * If a user is a member of the *App Publisher* group, they are assigned the App Publisher role.

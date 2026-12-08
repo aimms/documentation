@@ -7,7 +7,7 @@ Link to Active Directory for AD Member Servers
 
 .. note::
 
-    This section of the aimms PRO documentation does *not* apply to the `aimms Cloud Platform <../cloud/index.html>`_. AD integration into the aimms Cloud Platform always need to follow the `Active Directory integration for non-AD member servers <ad-man-non-member.html>`_.
+    This section of the aimms PRO documentation does *not* apply to the :doc:`aimms Cloud Platform </cloud/index>`. AD integration into the aimms Cloud Platform always need to follow the :doc:`Active Directory integration for non-AD member servers <ad-man-non-member>`.
 
 If your PRO server is a member server of your Active Directory domain, setting up the link is straightforward: push the link icon on the right side of the environment box in the users tab of the aimms PRO Portal. This will open a dialog in which you must specify the Netbios name of the Active Directory (For example MYDOMAIN, not a DNS name like mydomain.somewhere.com). 
 

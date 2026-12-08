@@ -48,6 +48,8 @@ aimms PRO allows the aimms PRO Client to connect to the aimms license server and
 .. image:: images/tunnels-new.jpg
     :align: center
 
+.. _pro-queue-priorities:
+
 Queue Priorities
 ----------------
 

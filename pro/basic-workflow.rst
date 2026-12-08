@@ -13,7 +13,7 @@ In its most basic form, aimms PRO allows you, from within the PRO client applica
 Other Workflows
 ---------------
 
-Obviously, the aimms PRO framework allows you to implement other workflows between the client- and server-side sessions. The additional features that are necessary to take more control over the interaction between the client-side and the server-side sessions are described in `Advanced aimms PRO workflows <advanced-workflows.html>`_.
+Obviously, the aimms PRO framework allows you to implement other workflows between the client- and server-side sessions. The additional features that are necessary to take more control over the interaction between the client-side and the server-side sessions are described in :doc:`Advanced aimms PRO workflows <advanced-workflows>`.
 
 Modify Procedures
 -----------------
@@ -54,4 +54,4 @@ The final modification required in your aimms model is that at some place (for e
 Create a ``.aimmspack`` File and Publish
 ----------------------------------------
 
-After you made the above modifications to your project, the only step that is left is to create a ``.aimmspack`` file of the project and publish it via the aimms PRO Portal. For more details about publishing via the portal, see `aimms Application Management <appl-man.html>`_.
+After you made the above modifications to your project, the only step that is left is to create a ``.aimmspack`` file of the project and publish it via the aimms PRO Portal. For more details about publishing via the portal, see :doc:`aimms Application Management <appl-man>`.

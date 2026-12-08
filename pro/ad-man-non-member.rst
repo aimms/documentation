@@ -8,7 +8,7 @@ Link to Active Directory for Non-AD Member Servers
 The aimms PRO framework also allows setting up a link to an Active Directory domain, if the PRO server is not a member of the Active Directory domain. In that case, some additional steps are required:
 
 * Your IT department needs to *set up a service account*, with rights to delegate to any service using Kerberos.
-* You need to specify the credentials of this service account in the `AD settings <admin-config.html#ad-settings>`_ section under the Configuration Menu of aimms PRO Portal.
+* You need to specify the credentials of this service account in the :doc:`AD settings <admin-config-1>` section under the Configuration Menu of aimms PRO Portal.
 * You need to *associate the Service Principal Name* of your PRO server with this service account through the *setspn* command.
 * The users' browsers need to be properly configured.
  
@@ -22,7 +22,7 @@ But let's assume that now you have such an account with username ``ADUser`` and 
 Set Active directory settings under Configuration menu of PRO Portal
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
-1. Navigate to `AD settings <admin-config.html#ad-settings>`_ under the Configuration menu of the aimms PRO Portal.
+1. Navigate to :doc:`AD settings <admin-config-1>` under the Configuration menu of the aimms PRO Portal.
 2. Enter ``ADDomain`` in domain field, ``ADUser`` in Username field, ``ADPassword`` in Password field.
 3. Save your configuration by clicking the corresponding button.
 

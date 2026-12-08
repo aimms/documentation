@@ -40,7 +40,7 @@ Deletion
 
 On the aimms Versions section of the aimms PRO Portal, you can also delete aimms Versions that you don't need anymore. In case the version that you want to delete it still in use by one or more apps, an error message will tell you so, and the version is not deleted.
 
-aimms PRO Portal allows you to delete all unused aimms Versions in one go by using 'Delete unused AIMMS Version' button. This will check if there are any unused aimms Versions and if so then it will delete all such aimms versions.
+aimms PRO Portal allows you to delete all unused aimms Versions in one go by using :menuselection:`Delete unused AIMMS Version` button. This will check if there are any unused aimms Versions and if so then it will delete all such aimms versions.
 
 .. note::
  

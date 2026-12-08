@@ -13,7 +13,7 @@ In its most basic form, the aimms Cloud Platform allows you to dispatch an optim
 Other Workflows
 ---------------
 
-The aimms PRO framework allows you to implement other workflows between client- and server-side sessions. The additional features for controlling that interaction are described in `Advanced aimms Cloud Workflows <advanced-workflows.html>`_.
+The aimms PRO framework allows you to implement other workflows between client- and server-side sessions. The additional features for controlling that interaction are described in :doc:`Advanced aimms Cloud Workflows <advanced-workflows>`.
 
 Modify Procedures
 -----------------
@@ -50,4 +50,4 @@ The final modification required in your aimms model is to add an action somewher
 Create a ``.aimmspack`` File and Publish
 -----------------------------------------
 
-After making the above modifications, create a ``.aimmspack`` file of the project and publish it via the Portal. For full details on publishing via the Portal, see `Apps (aimms Application Management) <newportal-apps.html>`_.
+After making the above modifications, create a ``.aimmspack`` file of the project and publish it via the Portal. For full details on publishing via the Portal, see :doc:`Apps (aimms Application Management) <newportal-apps>`.

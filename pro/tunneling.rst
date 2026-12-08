@@ -119,8 +119,8 @@ If your application uses aimms PRO Tunneling then the only port that needs to be
 How to setup HTTPS connection to aimms PRO Portal/AIMMS PRO Configurator
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
-Refer to `this section <config-config.html#web-configuration>`_ of the aimms PRO manual for information on HTTP/HTTPS setup for aimms PRO Portal.
-If you also want to secure access to aimms PRO Configurator then change configurator.properties file in Config subfolder of your aimms PRO data folder (by default that would be C:\\ProgramData\\AimmsPro\\Config\) and restart AIMMS PRO Configurator Service.
+Refer to :ref:`this section <pro-config-web>` of the aimms PRO manual for information on HTTP/HTTPS setup for aimms PRO Portal.
+If you also want to secure access to aimms PRO Configurator then change configurator.properties file in Config subfolder of your aimms PRO data folder (by default that would be C:\\ProgramData\\AimmsPro\\Config\) and restart the *AIMMS PRO Configurator Service*.
 
 How to make sure that tunnels configuration is not altered
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
@@ -159,7 +159,7 @@ aimms PRO Configurator requires login using username and password for admin user
 Monitoring the PRO Configurator logs
 ++++++++++++++++++++++++++++++++++++
 
-aimms PRO Configurator logs all changes to PRO configuration at debug level. In your log file (by default that would be C:\\ProgramData\\AimmsPRO\\Log\\ AimmsPROConfigurator.log, see corresponding `Server-side Logging <logging.html>`_ section of the PRO manual for details) you will see messages similar to this one:
+aimms PRO Configurator logs all changes to PRO configuration at debug level. In your log file (by default that would be C:\\ProgramData\\AimmsPRO\\Log\\ AimmsPROConfigurator.log, see corresponding :doc:`Server-side Logging <logging>` section of the PRO manual for details) you will see messages similar to this one:
 
 .. code-block:: none
 

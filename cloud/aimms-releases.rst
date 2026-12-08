@@ -10,7 +10,7 @@ On the aimms Cloud Platform, aimms version management is handled automatically. 
 How it works
 ------------
 
-**No version activation needed.** When you publish an app via the Portal, you will see all available aimms major releases in the version selector. You no longer need to check for hotfix versions or verify whether a newer version is available — we take care of that for you.
+**No version activation needed.** When you publish an app via the Portal, you will see all available aimms major releases in the version selector. You no longer need to check for hotfix versions or verify whether a newer version is available. We take care of that for you.
 
 **Automatic hotfix updates.** Whenever an app session starts, the Cloud Platform automatically selects the latest hotfix of the major release you chose at publish time. For example, if you published with aimms 4.88, your app will run on 4.88.6 (or whichever is the latest hotfix) without you needing to republish. The feature release association is never changed without your action.
 

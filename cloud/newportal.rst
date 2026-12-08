@@ -47,7 +47,7 @@ The following sections are available to all users of the aimms Cloud Platform.
 Administrators
 --------------
 
-As an administrator of the aimms Cloud Platform, you have access to all pages listed above, plus the following admin-only sections for user management and platform configuration. Log in with your administrator account and navigate to the relevant section — all areas of the Portal are accessible from the sidebar.
+As an administrator of the aimms Cloud Platform, you have access to all pages listed above, plus the following admin-only sections for user management and platform configuration. Log in with your administrator account and navigate to the relevant section. All areas of the Portal are accessible from the sidebar.
 
 * :doc:`newportal-users`
 * :doc:`newportal-configuration`

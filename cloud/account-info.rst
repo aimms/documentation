@@ -3,6 +3,10 @@
 Retrieving Account Information
 ==============================
 
+.. meta::
+   :description: Use the aimms PRO library to check whether your app runs on the aimms Cloud Platform and to read your Cloud account details, such as solver session limits.
+   :keywords: aimms Cloud, PRO library, account information, IsRunningOnCloud, RetrieveAccountInfo, solver sessions
+
 The aimms PRO library offers procedures that let your app find out where it is running and what the characteristics of your aimms Cloud Platform account are. This is useful, for instance, when your app has to construct URLs that point to your own Cloud account, or when it has to adapt its behavior to the number of solver sessions it can run in parallel.
 
 Checking whether your app runs on the Cloud

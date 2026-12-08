@@ -46,7 +46,7 @@ Eventually, when you have inspected the results or log files, you should delete 
 
 Please know that deleting many jobs (i.e. hundreds) may be a slow process. You may have to wait a bit, or even restart your browser window in extreme cases. This is a known issue.
 
-Completed jobs can also be automatically deleted. By default, all jobs that are older than 30 days will be deleted. You can change this setting by modifying the Job retention time value through the Retention Settings under the `Configuration menu <config-sections.html#general-settings>`_.
+Completed jobs can also be automatically deleted. By default, all jobs that are older than 30 days will be deleted. You can change this setting by modifying the Job retention time value through the Retention Settings under the :ref:`Configuration menu <pro-config-general-settings>`.
 
 Application Statistics
 ======================

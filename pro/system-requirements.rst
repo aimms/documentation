@@ -7,7 +7,7 @@ System Requirements
 
 .. note::
 
-    This section of the aimms PRO documentation does *not* apply to the `aimms Cloud Platform <../cloud/index.html>`_. See `here <../cloud/requirements.html>`_ for aimms Cloud Platform specific system requirements.
+    This section of the aimms PRO documentation does *not* apply to the :doc:`aimms Cloud Platform </cloud/index>`. See :doc:`here </cloud/requirements>` for aimms Cloud Platform specific system requirements.
 
 aimms PRO comprises both server- and client-side components. In this section we will describe the minimum server requirements for running aimms PRO, as well as requirements for desktop users connecting to the aimms PRO Server through the aimms PRO client.
 

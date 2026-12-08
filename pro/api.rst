@@ -5,7 +5,7 @@ aimms PRO Java/C# API
    :description: The legacy aimms PRO Java and C# API: client libraries to call PRO from your own apps, now superseded by the aimms PRO REST API.
    :keywords: aimms PRO, Java API, C# API, legacy API, client library, REST API
 
-This is the legacy PRO API where client libraries for Java/C# are provided by aimms. The functionality of this API has been superseded by the `aimms PRO REST API <../cloud/rest-api.html>`_. This API will be deprecated in the near future.
+This is the legacy PRO API where client libraries for Java/C# are provided by aimms. The functionality of this API has been superseded by the :doc:`aimms PRO REST API </cloud/rest-api>`. This API will be deprecated in the near future.
 
 The aimms PRO API allows you to build custom Apps in Java or C# code using the aimms PRO platform e.g. submit ‘solve jobs’ from these Apps. Next to aimms Windows and Web Apps, this means you can now deploy aimms inside Apps, ideal for e.g. closed loop optimization. In addition, the aimms PRO API allows you to perform most tasks supported by the aimms PRO job request manager. For details, please visit `aimms PRO API Documentation <http://download.aimms.com/aimms/PROAPI/frames.html?frmname=topic&frmfile=index.html>`__.
 

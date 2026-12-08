@@ -34,7 +34,7 @@ Configuration Parameters
 +++++++++++++++++++++++++
 
 * **URI context path** — path in the WebSockets proxy URI that this tunnel is mapped to. URI context paths are case-insensitive.
-* **Socket address (TCP)** — the combination of an IP address (or hostname) and port number for the proxied application. Format: ``host:port`` (e.g. ``myDatabaseHost:1433``).
+* **Socket address (TCP)**: the combination of an IP address (or hostname) and port number for the proxied application. Format: ``host:port`` (e.g. ``myDatabaseHost:1433``).
 * **User Groups** — semicolon-separated list of Cloud user groups authorized to use this tunnel. Do not include spaces (e.g. ``group1@ROOT;group2@Test`` is valid; ``group1@ROOT; group2@Test`` is not).
 
     * The default ``.*@.*`` means all Cloud users are authorized.
@@ -144,9 +144,9 @@ WebUI vs WinUI vs IDE considerations
 
 The need for a tunnel depends on how the aimms app is run:
 
-1. **Published WebUI app** — the aimms session runs on the Cloud itself and can connect directly to Cloud-hosted databases. No tunnel needed.
-2. **Published WinUI app** — the aimms session runs on the user's desktop and needs a tunnel to reach Cloud-hosted or private databases.
-3. **aimms IDE** — the session runs locally and needs a tunnel, either via a running Tunnel App or via a ``pro_arguments.txt`` connection to the Cloud.
+1. **Published WebUI app**: the aimms session runs on the Cloud itself and can connect directly to Cloud-hosted databases. No tunnel needed.
+2. **Published WinUI app**: the aimms session runs on the user's desktop and needs a tunnel to reach Cloud-hosted or private databases.
+3. **aimms IDE**: the session runs locally and needs a tunnel, either via a running Tunnel App or via a ``pro_arguments.txt`` connection to the Cloud.
 
 Sample code handling all three cases:
 
@@ -210,4 +210,4 @@ Use the following aimms PRO Library procedure:
 Known issues
 ------------
 
-The so-called *happy flow* is operational. Error handling is not yet user-friendly: if an error occurs at the PRO level (e.g. the user is not authorized to use the tunnel), no descriptive error message is given — the socket is closed and the connecting client gives a connection error. You must also always explicitly close any tunnel you open; failing to do so will cause a hang when aimms exits. You can use ``pro::tunnel::TunnelStopAll()`` in ``pro::LibraryTermination`` to ensure all tunnels are closed.
+The so-called *happy flow* is operational. Error handling is not yet user-friendly: if an error occurs at the PRO level (e.g. the user is not authorized to use the tunnel), no descriptive error message is given: the socket is closed and the connecting client gives a connection error. You must also always explicitly close any tunnel you open; failing to do so will cause a hang when aimms exits. You can use ``pro::tunnel::TunnelStopAll()`` in ``pro::LibraryTermination`` to ensure all tunnels are closed.

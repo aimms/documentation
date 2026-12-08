@@ -15,7 +15,7 @@ The Sessions page in the aimms Cloud Portal gives you a centralized overview of 
 How Concurrent Users are Counted
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Client license sessions on the aimms Cloud Platform are counted per **user per device** combination, not per session. This means that a single user running multiple apps simultaneously from the same device occupies only one client license session — not one per app.
+Client license sessions on the aimms Cloud Platform are counted per **user per device** combination, not per session. This means that a single user running multiple apps simultaneously from the same device occupies only one client license session, not one per app.
 
 For example, if a user opens App A and App B at the same time on their laptop, that counts as one concurrent user. A second user opening any app on their own device counts as a second concurrent user.
 

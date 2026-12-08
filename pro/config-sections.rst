@@ -5,12 +5,14 @@ Various sections of the configurator
    :description: The sections of the aimms PRO Configurator: database connection, PRO configuration, migration from PRO 1.0, services and backup management.
    :keywords: aimms PRO, Configurator, PostgreSQL, database connection, services, backup management
 
+.. _pro-config-connection:
+
 Connection configuration
 ------------------------
 
 In the Connection configuration section, you can configure the PostgreSQL database that aimms PRO connects to for storing its internal data. PostgreSQL comes bundled with the aimms PRO installation, so there is no need to set it up separately. The bundled PostgreSQL installation works out of the box. You need to enter the host (in JDBC format). You may also need to change the username, the password and the schema name in the corresponding fields.
 
-You can use the buttons at the bottom of the window to either save your database connection settings, to test them **(without saving)** or to reset the changes that you have made to the settings without saving. If the connection cannot be established with the settings you provided, you will see an error message describing what went wrong. **If you want your PRO to work in a cluster setup, you need to make sure that all your cluster nodes are connecting to the same database.** Please refer to the section `Setting up a cluster <cluster.html>`_ for further information.
+You can use the buttons at the bottom of the window to either save your database connection settings, to test them **(without saving)** or to reset the changes that you have made to the settings without saving. If the connection cannot be established with the settings you provided, you will see an error message describing what went wrong. **If you want your PRO to work in a cluster setup, you need to make sure that all your cluster nodes are connecting to the same database.** Please refer to the section :doc:`Setting up a cluster <cluster>` for further information.
 
 .. image:: images/connection-configuration.png
     :align: center
@@ -23,6 +25,8 @@ In this section, you can change all settings related to your PRO instance(s). Th
 .. note::
 
     Please note that after the fresh installation of aimms PRO, PRO configuration page is pre-loaded with some default information. Hence as an Administrator it is required to check this information and click "Save" before starting PRO services.
+
+.. _pro-config-general-settings:
 
 General settings
 ++++++++++++++++
@@ -41,6 +45,8 @@ Here you may change the following settings:
 * URL of the JMS broker: URI of the server where JMS broker is running. Change this value only if your JMS broker is on a separate server when using aimms PRO Cluster functionality.
 
 Please note that the last field 'URL of the JMS broker' is available in aimms PRO 2.17.1 or higher.
+
+.. _pro-config-web:
 
 Web configuration
 +++++++++++++++++
@@ -85,7 +91,7 @@ If a request matches multiple priority rules, the highest priority (i.e. the low
 
 .. note::
     
-    Starting with aimms PRO 2.17.2, this section has been moved to the `Configuration <admin-config.html#queue-priorities>`_ menu of the aimms PRO Portal.
+    Starting with aimms PRO 2.17.2, this section has been moved to the :ref:`Configuration <pro-queue-priorities>` menu of the aimms PRO Portal.
 
 Queue rules
 +++++++++++
@@ -124,10 +130,12 @@ You may specify several ports – separate for internal and external connections
 * Key store password: the password (if any) by which the SSL Key store file is protected.
 
 
+.. _pro-config-separate-nodes:
+
 Configuration specific for separate nodes
 +++++++++++++++++++++++++++++++++++++++++
 
-A list of settings for the servers that can be used by the aimms PRO server to dispatch server-side aimms sessions to. Each node automatically appears in this list when you are `adding it to your cluster <cluster.html>`_. You cannot add or remove server nodes from within the aimms PRO Configurator.
+A list of settings for the servers that can be used by the aimms PRO server to dispatch server-side aimms sessions to. Each node automatically appears in this list when you are :doc:`adding it to your cluster <cluster>`. You cannot add or remove server nodes from within the aimms PRO Configurator.
 
 .. image:: images/configurationspecific-separatenodes.png
     :align: center
@@ -146,7 +154,7 @@ For each node you can change the following settings:
 Migration from aimms PRO 1.0.x
 ------------------------------
 
-The migration from aimms PRO 1.0.x is facilitated by the `aimms PRO Configurator <configurator.html>`_.
+The migration from aimms PRO 1.0.x is facilitated by the :doc:`aimms PRO Configurator <configurator>`.
 
 .. image:: images/migration.png
     :align: center
@@ -163,6 +171,8 @@ The aimms PRO configurator will check these criteria for you and will show an er
 ..  note::
 
     Starting with aimms PRO Version 2.19.0 (2.19.0.303), Migration tab has been removed from the aimms PRO Configurator. If you need to migrate from PRO 1 to PRO 2, please migrate first to aimms PRO 2.0 and then upgrade to the latest version.
+
+.. _pro-config-start-stop-services:
 
 Start/stop services
 -------------------

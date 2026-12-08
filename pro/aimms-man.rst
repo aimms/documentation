@@ -7,7 +7,7 @@ aimms Version Management
 
 .. note::
 
-    This section of the aimms PRO documentation does *not* apply to the `aimms Cloud Platform <../cloud/index.html>`_. See `here <../cloud/activation.html>`_ for aimms Cloud Platform specific instructions for activating aimms versions.
+    This section of the aimms PRO documentation does *not* apply to the :doc:`aimms Cloud Platform </cloud/index>`. See :doc:`here </cloud/activation>` for aimms Cloud Platform specific instructions for activating aimms versions.
 
 As part of every aimms release, so-called aimms PRO Server packages will be made available. Through the aimms PRO portal, all users with global administrative privileges and users who are member of the AIMMSPublishers group can publish aimms PRO Server packages to aimms PRO. You can use published aimms PRO Server packages to deploy aimms applications that are developed and tested using the corresponding aimms developer releases. Each aimms PRO Server package contains:
 
@@ -27,11 +27,11 @@ All published aimms versions are available for deployment of end-user applicatio
     
 .. note::
 
-    On aimms Cloud, you only need to "Activate" a new aimms version, going to the aimms Versions menu tab. See also `here <../cloud/activation.html>`_ for more details.
+    On aimms Cloud, you only need to "Activate" a new aimms version, going to the aimms Versions menu tab. See also :doc:`here </cloud/activation>` for more details.
 
 Deletion
 --------
 
 On the aimms Versions section of the PRO Portal, you can also delete aimms PRO Server packages that you don't need anymore. In case the version that you want to delete it still in use by one or more apps, an error message will tell you so, and the version is not deleted.
 
-Starting from PRO 2.16, Portal allows you to delete all unused aimms Versions in one go by using 'Delete unused AIMMS Version' button. This will check if there are any unused aimms Versions and if so then it will delete all such aimms versions.
+Starting from PRO 2.16, Portal allows you to delete all unused aimms Versions in one go by using :menuselection:`Delete unused AIMMS Version` button. This will check if there are any unused aimms Versions and if so then it will delete all such aimms versions.

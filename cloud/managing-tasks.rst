@@ -7,7 +7,7 @@ Managing Tasks
 
 The Data Exchange (DEX) library is capable of exposing procedures in an aimms model as a REST API. Invoking such
 procedures via this (DEX-exposed) REST API creates ``tasks`` which run in the same aimms session as the DEX library
-exposing them. Consuming and providing REST APIs using the DEX library is documented `here <../dataexchange/rest-server.html>`__.
+exposing them. Consuming and providing REST APIs using the DEX library is documented :doc:`here </dataexchange/rest-server>`.
 
 The aimms PRO REST API allows users to perform operations on DEX-exposed tasks, supporting the following:
 

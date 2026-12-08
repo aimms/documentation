@@ -7,7 +7,7 @@ General Architecture
 
 .. note::
 
-    This section of the aimms PRO documentation does *not* apply to the `aimms Cloud Platform <../cloud/index.html>`_. See `here <../cloud/architecture.html>`_ for aimms Cloud Platform specific architecture.
+    This section of the aimms PRO documentation does *not* apply to the :doc:`aimms Cloud Platform </cloud/index>`. See :doc:`here </cloud/architecture>` for aimms Cloud Platform specific architecture.
 
 To provide you with a better understanding of what's going on in an aimms PRO setup in terms of communication between the various components, we created the following schema. Please click on it to see a larger version.
 

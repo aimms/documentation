@@ -30,9 +30,9 @@ After you're done, start the ``Aimms PRO Postgresql-x64-9.3`` Windows service ag
 
     Make sure that the firewall on the machine where you have your database server allows incoming connections to the specified database ports.
 
-In order to have all the aimms PRO nodes pointing to the same database, you need to run the aimms PRO Configurator on each node and change the settings in the `Connection configuration <config-sections.html#connection-configuration>`_ section. More specifically, the host field should point to the fully qualified domain name (FQDN) of the server on which the shared database resides. So, on the second node that you add to a cluster, replace the localhost part with the FQDN of the first node of the cluster.
+In order to have all the aimms PRO nodes pointing to the same database, you need to run the aimms PRO Configurator on each node and change the settings in the :ref:`Connection configuration <pro-config-connection>` section. More specifically, the host field should point to the fully qualified domain name (FQDN) of the server on which the shared database resides. So, on the second node that you add to a cluster, replace the localhost part with the FQDN of the first node of the cluster.
 
-The values in the PRO Configuration section are common for all your nodes. If you configured aimms PRO properly on one node, there is no need to go through this step on other nodes in your cluster, as the information is simply retrieved from the commonly accessed database. However, you may want to modify the capacity or the URI's for particular nodes as described in `Configuration specific for separate nodes <config-sections.html#configuration-specific-for-separate-nodes>`_.
+The values in the PRO Configuration section are common for all your nodes. If you configured aimms PRO properly on one node, there is no need to go through this step on other nodes in your cluster, as the information is simply retrieved from the commonly accessed database. However, you may want to modify the capacity or the URI's for particular nodes as described in :ref:`Configuration specific for separate nodes <pro-config-separate-nodes>`.
 
 Step 2: Shared storage directory
 --------------------------------
@@ -74,7 +74,7 @@ Depending on the way you will be using aimms PRO, the number of connections that
 
 The formula is: 16*N + 2*S, where N is the number of nodes in the cluster, S is the maximum number of sessions your cluster allows to run in parallel. For example: if you have a cluster of 4 nodes and you intend to run 10 sessions at the same time on that cluster you will need 264 connections. So you will need to allow 272 connections (272 is the closest bigger number than 264 is a multiple of 16).
 
-You will see a warning message in the `Start/stop services <config-sections.html#start-stop-services>`_ section of the aimms PRO Configurator if your database server allows less connections than the number required.
+You will see a warning message in the :ref:`Start/stop services <pro-config-start-stop-services>` section of the aimms PRO Configurator if your database server allows less connections than the number required.
 
 By default, the bundled PostgreSQL server that comes with your aimms PRO installation is configured to allow a maximum of 128 connections. If that is not enough, you will need to stop the ``Aimms PRO Postgresql-x64-9.3`` Windows service, modify the *postgresql.conf* file (located in ``dataDir\\pgsql\\data\\``; by default that would be ``C:\\ProgramData\\AimmsPRO 2.0\\pgsql\\data\\``) and start the Windows service again. The setting you need to modify is called *max_connections*.
 

@@ -10,7 +10,7 @@ To prepare an aimms project for use on the aimms Cloud Platform, perform the fol
 * Add the aimms PRO Client and GUI libraries to your project.
 * Modify the procedures that need to be executed on the server side.
 * Add an action to your GUI that opens the Request Manager page.
-* Create a ``.aimmspack`` file and publish it to the Cloud via the Portal, as described in `Apps (aimms Application Management) <newportal-apps.html>`_.
+* Create a ``.aimmspack`` file and publish it to the Cloud via the Portal, as described in :doc:`Apps (aimms Application Management) <newportal-apps>`.
 
 Each of these steps is described in the sections below. In addition, we describe the additional features offered by the aimms PRO framework that allow you to create customized workflows between your client application and a server-side session executing your (optimization) requests.
 
