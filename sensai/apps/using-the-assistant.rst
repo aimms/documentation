@@ -67,9 +67,35 @@ What you can ask it to do
 
     *Why is that order late?*
 
+**Go to a page.**
+
+    *Take me to Demand forecast.*
+
 Putting those together is where it helps most: change an assumption,
 recalculate, read the result, change something else. This is work that would
 otherwise need a new screen or a request to someone else.
+
+Going to a page
+---------------
+
+Ask for a page by the name you see in the menu or the workflow panel.
+
+- **It asks when it is not sure.** If more than one page fits, it lists them and
+  asks which one you mean. If your words are only close, it asks *"Did you mean
+  ...?"* first.
+- **It opens only what you could open yourself.** A page you cannot reach from
+  the menu or the workflow panel, such as a workflow step that is not available
+  yet, it cannot open either.
+- **It tells you where you are.** If the application keeps you on your current
+  page, for example because you have changes that are not saved yet, the
+  assistant says so and names the page you are still on.
+- **The browser Back button works as usual.** It returns you to the page you were
+  on.
+
+When a page cannot be opened, the assistant says the page does not exist or that
+you have no permission to open it. It does not yet say which of the two it is, or
+which workflow step you need to finish first. It cannot open side panels or
+dialogs: open those yourself.
 
 Does my change affect everyone?
 -------------------------------
