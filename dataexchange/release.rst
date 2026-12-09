@@ -17,6 +17,12 @@ The first public release of the DataExchange library was version 1.0.0.18, relea
 
 New Features and Bug Fixes
 --------------------------
+27.1.4.1 [09-12-2026]
+	- Writing large CSV and Parquet files with ``dex::WriteToFile`` needs far less memory. Rows are now written in batches of about one million rows, instead of first building the complete table in memory, and CSV files are written directly to disk, instead of first holding the complete file in memory. Columns of set elements store each distinct element name only once.
+	- Reading large CSV and Parquet files with ``dex::ReadFromFile`` needs less memory. String columns store each distinct value only once, and CSV files are read without keeping a parsed copy of the whole file in memory.
+	- CSV and Parquet data in memory streams is now read and written without an extra copy of the stream contents.
+	- Updated SQLite to version 3.55.0, which contains a security fix.
+
 27.1.3.1 [07-12-2026]
 	- 1024+ character string values read in into indexed parameters for labels not in their corresponding set yet, would result in an error.
 
