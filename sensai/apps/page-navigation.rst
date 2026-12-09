@@ -83,7 +83,7 @@ conversation so far.
   pages that fit. When the context makes one of them clear, it opens that page
   and names the others in its reply.
 - **The words are close but not exact.** For a typo or a different word for the
-  same thing, the assistant asks *"Did you mean Inventory?"* and opens the page
+  same thing, the assistant asks *"Did you mean ...?"* and opens the page
   after the user confirms.
 - **No page fits.** The assistant opens nothing and says that the page does not
   exist or that the user has no permission to open it.
@@ -102,7 +102,7 @@ the assistant opens the one that fits where the user is. If it cannot tell, it
 lists the pages and asks which one is meant.
 
 Users cannot yet see where each of those pages lives, so they may not know which
-one to pick. Give the pages your users open distinct names.
+one to pick. Give distinct names to the pages your users open.
 
 What runs when the assistant opens a page
 -----------------------------------------
@@ -111,12 +111,13 @@ Opening a page through the assistant is the same as clicking it in the menu:
 
 #. :aimms:elementparameter:`webui::CurrentPageId` and
    :aimms:elementparameter:`webui::TargetPageId` are set.
-#. The Action Upon Leave procedure of the current page runs. If it refuses to
-   leave the page, the user stays on the current page.
-#. The Action Upon Load procedure of the new page runs, then the one of its shown
-   tab page.
+#. If the current page has an Action Upon Leave procedure, it runs. If it
+   refuses to leave the page, the user stays on the current page.
+#. If the new page has an Action Upon Load procedure, it runs. Then the one of
+   its active tab page runs, if that page has one.
 
-See :doc:`webui:page-settings` for both procedures. If aimms is busy, for
+A page without these procedures opens straight away. See
+:doc:`webui:page-settings` for both procedures. If aimms is busy, for
 example solving, the assistant waits until it is done and then opens the page.
 
 The assistant opens the page only in the browser tab where the user chats with it.
@@ -154,9 +155,9 @@ Current limits
   step that is not Active yet. It does not say which step unlocks the page.
 - **No page locations.** The assistant cannot say where a page is in the menu or
   the workflow, or answer *"Where is page X?"*.
-- **No side panels or dialogs.** The assistant knows which side panels the current
-  page has and which one is open, but it cannot open or close them. It cannot
-  open dialog pages either. Users open these themselves.
+- **No side panels or dialogs.** The assistant does not yet know about the side
+  panels and dialogs of the current page, and it cannot open them. Users open
+  these themselves.
 
 .. seealso::
 
