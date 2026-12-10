@@ -124,7 +124,7 @@ files are Markdown (``.md``), plain text (``.txt``) and HTML
 Markdown or plain text first.
 
 Importing Files or a Folder
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 #. Click **Import folder** in the toolbar.
 #. Click **Choose files** or **Choose a folder**. Files of other types
@@ -146,14 +146,14 @@ Leave it cleared to add or update documents only.
    list or split it into smaller files.
 
 Writing a Single Document
-^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Click **New document** and enter a **Key**, a **Title** and the text.
 The optional **Locator** is a web address of the original page, which
 SENSAI can use to link to it.
 
 Following the Indexing
-^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~
 
 New documents show the state **pending** and then **indexed**. The
 **Runs** tab shows the progress of each indexing run and refreshes every
@@ -164,7 +164,7 @@ Managing Documents
 ------------------
 
 Viewing and Editing a Document
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Select a document and click **Open**. The document opens in read-only
 mode. Click **Switch to preview** to see the formatted content.
@@ -179,7 +179,7 @@ Portal, because the next sync brings the original back. Change them at
 their source instead.
 
 Downloading and Deleting Documents
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Select a document and click **Download** to save its text, or
 **Delete** to remove it. A deleted document is no longer found by search
@@ -221,7 +221,7 @@ documents it contains. A binding sets where in your account SENSAI may
 use the knowledge base.
 
 Creating a Binding
-^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~
 
 Open the knowledge base, select the **Bindings** tab and click **New
 binding**. For each part, select a value or leave it on **Any**:
@@ -263,7 +263,7 @@ You can add more than one binding to a knowledge base, for example one
 for each environment.
 
 Disabling and Restoring a Binding
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To stop SENSAI from using a knowledge base in a place, open the binding,
 click **Edit**, set it to **Disabled** and click **Save**. Every change
@@ -271,7 +271,7 @@ is kept under **Revisions**. Click **Roll back** next to an earlier
 revision to restore it.
 
 Example
-^^^^^^^
+~~~~~~~
 
 A knowledge base with a binding for environment ``Test`` only:
 
@@ -290,7 +290,7 @@ A knowledge base with a binding for environment ``Test`` only:
      - No, never.
 
 Checking It in SENSAI
-^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~
 
 Start a new conversation in a place the knowledge base is bound to and
 ask: "Do you have any documentation or knowledge base you can search?"
