@@ -54,4 +54,4 @@ As an administrator of the aimms Cloud Platform, you have access to all pages li
 * :doc:`newportal-configuration`
 * :doc:`security-events` (account administrators only)
 * :doc:`sign-ins` (account administrators only)
-* :doc:`ai-knowledge` (account administrators and knowledge viewers)
+* :doc:`ai-knowledge` (account administrators only)
