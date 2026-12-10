@@ -11,16 +11,12 @@ Portal indexes them, and you choose where in your account SENSAI may use
 them. When a question needs it, SENSAI searches the knowledge base and
 answers from what it finds, usually naming the page it used.
 
-The **Knowledge** pages are available to:
+The **Knowledge** pages are available to **account administrators**, who
+can create, change and delete the knowledge bases, documents and
+bindings of their own account.
 
-- **Account administrators**, who can create, change and delete the
-  knowledge bases, documents and bindings of their own account.
-- **Users with the knowledge viewer role** (``account_ai_knowledge_viewer``),
-  who can see the knowledge bases of their account and use the
-  **Search** tab, but cannot change anything.
-
-Other users do not see the Knowledge pages. They still get answers from
-the knowledge bases that are bound where they use SENSAI.
+**End users** do not see the Knowledge pages. They get answers from the
+knowledge bases that are bound where they use SENSAI.
 
 Knowledge bases belong to one account. Users in other accounts cannot
 see them, and SENSAI in other accounts does not use them.
