@@ -134,16 +134,11 @@ Importing Files or a Folder
 #. Click **Import**.
 
 Each document can be up to 768 KiB, and one import can hold up to 1,000
-documents.
+documents. Split larger files into smaller ones before you import them.
 
 Select **Replace every document with these** to import a complete set:
 documents that are not among the new files are taken out of search.
 Leave it cleared to add or update documents only.
-
-.. note::
-   If the **Import** button stays unavailable after you choose your
-   files, one of the files is larger than 768 KiB. Remove it from the
-   list or split it into smaller files.
 
 Writing a Single Document
 ~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -420,8 +415,6 @@ Troubleshooting
        conversation.
    * - SENSAI answers about the Portal page instead.
      - Click the **×** on the **Viewing** label and ask again.
-   * - The **Import** button stays unavailable.
-     - A file is larger than 768 KiB. Remove it or split it.
    * - A document shows **failed**.
      - Hover over the state to see the error. Fix the file and import it
        again.
