@@ -6,7 +6,7 @@ aimms Cloud Portal Updates
    :keywords: aimms Cloud Portal, release notes, portal updates, improvements, bug fixes, changelog
 
 Portal 27.1.2.0 (December 11, 2026)
-----------------------------------
+-----------------------------------
 
 **Improvements**
 
