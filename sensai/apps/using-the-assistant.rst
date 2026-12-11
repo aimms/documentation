@@ -80,10 +80,12 @@ Going to a page
 
 Ask for a page by the name you see in the menu or the workflow panel.
 
-- **It asks when it is not sure.** If more than one page fits, it lists them and
-  asks which one you mean. If your words are only close, it asks *"Did you mean
-  ...?"* first.
-- **It opens only what you could open yourself.** A page you cannot reach from
+- **It asks when it is not sure.** If your words are close but not exact, or
+  several pages fit equally well, it opens nothing. It shows a numbered list of
+  the pages you may mean: answer with the number. If one page is clearly nearest
+  to where you are, it opens that page and tells you which one it opened.
+- **Ask what you can open.** *"Which pages can I open?"* shows the pages as a
+  tree: your current page, the menu by folder, then each workflow.- **It opens only what you could open yourself.** A page you cannot reach from
   the menu or the workflow panel, such as a workflow step that is not available
   yet, it cannot open either.
 - **It tells you where you are.** If the application keeps you on your current
