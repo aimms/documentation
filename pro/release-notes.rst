@@ -10,6 +10,25 @@ This page lists everything released on the aimms PRO on-premise build pipeline g
 PRO 26.6
 ########
 
+aimms PRO 26.6.16 Release
+--------------------------
+
+On December 11, 2026 we released aimms PRO 26.6.16(*On-prem build*: 26.6.16.1)
+
+You can download the installer `here <https://download.aimms.com/aimms/download/data/PRO/AimmsPRO-26.6.16.1.exe>`__.
+
+**Security Fixes**
+
+   -  Upgraded the bundled PostgreSQL to EDB 16.16-2, which upgrades the separate copy of libcurl shipped with PostgreSQL (``pgsql16\bin\libcurl.dll``) from 8.21.0 to 8.23.0, resolving **CVE-2026-19931**. This is a minor PostgreSQL update (16.15 to 16.16): the service name and data directory are unchanged, and no database upgrade is needed. The display name of the PostgreSQL service and its firewall rule change to ``postgresql-x64-16.16``.
+   -  Upgraded the bundled Java runtime (Eclipse Temurin JDK) from 25.0.2+10 to 25.0.5.1+2, resolving **CVE-2026-91403**.
+   -  Upgraded Logback from 1.5.16 to 1.6.8, resolving a code execution issue in conditional configuration processing (**CVE-2026-13006**) and **CVE-2025-11226**, including its follow-up issues **CVE-2026-19880** and **CVE-2026-104721**.
+   -  Upgraded Netty from 4.1.139.Final to 4.1.142.Final, resolving two HTTP request smuggling issues (**CVE-2026-147419** and **CVE-2026-147420**).
+   -  Upgraded the OpenSSL library used by the aimms PRO server components from 3.5.9 to 3.5.10, resolving **CVE-2026-95692**. The separate copy of OpenSSL shipped with PostgreSQL remains at 3.5.9.
+
+**Resolved Issues**
+
+   -  Fixed custom images (the left logo and the loading image shown when opening a WebUI app, and the login page logo and background) not showing when aimms PRO is installed in a folder whose path contains a space, such as ``C:\Apps\Aimms Pro``.
+
 aimms PRO 26.6.15 Release
 --------------------------
 
