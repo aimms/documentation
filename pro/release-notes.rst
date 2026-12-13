@@ -10,6 +10,17 @@ This page lists everything released on the aimms PRO on-premise build pipeline g
 PRO 26.6
 ########
 
+aimms PRO 26.6.17 Release
+--------------------------
+
+On December 13, 2026 we released aimms PRO 26.6.17(*On-prem build*: 26.6.17.1)
+
+You can download the installer `here <https://download.aimms.com/aimms/download/data/PRO/AimmsPRO-26.6.17.1.exe>`__.
+
+**Improvements**
+
+   -  The installer now ships the Eclipse Temurin Java runtime (JRE) instead of the full Java development kit (JDK). The Java version stays at 25.0.5.1+2. Development tools such as ``javac``, ``jshell`` and ``jlink``, and the ``jwebserver`` launcher, are no longer installed, so they no longer show up in vulnerability scans of the aimms PRO server. The Java runtime now lives in the ``jre`` folder of the installation directory instead of ``jdk``. When you upgrade, the installer removes the ``jdk`` folder and updates the aimms PRO services to use the new location. Diagnostic tools that are only part of the JDK, such as ``jcmd``, ``jstack`` and ``jmap``, are no longer included.
+
 aimms PRO 26.6.16 Release
 --------------------------
 
