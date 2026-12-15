@@ -35,6 +35,7 @@ SC Navigator, for people who use that application. It is documented in the
    apps/overview
    apps/getting-started
    apps/design-guide
+   apps/page-navigation
    apps/annotations/index
    apps/testing
    apps/using-the-assistant

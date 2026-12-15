@@ -32,6 +32,9 @@ In an application with SENSAI Apps enabled, a user can:
   instructions for recurring work, such as the weekly planning routine.
 - **Run a fixed sequence.** A *flow* is a multi-step routine that runs the same
   way every time.
+- **Go to a page.** *"Take me to Demand forecast."* Starting with WebUI 27.1.2,
+  the assistant opens the pages the user can reach from the menu or the
+  workflow, under the same rules as a click. See :doc:`page-navigation`.
 
 Where the answers come from
 ---------------------------
