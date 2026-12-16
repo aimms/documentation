@@ -17,6 +17,9 @@ The first public release of the DataExchange library was version 1.0.0.18, relea
 
 New Features and Bug Fixes
 --------------------------
+27.1.5.1 [16-12-2026]
+	- Small fix with respect to using external procedure calls in expressions for future AIMMS versions.
+
 27.1.4.1 [09-12-2026]
 	- Writing large CSV and Parquet files with ``dex::WriteToFile`` needs far less memory. Rows are now written in batches of about one million rows, instead of first building the complete table in memory, and CSV files are written directly to disk, instead of first holding the complete file in memory. Columns of set elements store each distinct element name only once.
 	- Reading large CSV and Parquet files with ``dex::ReadFromFile`` needs less memory. String columns store each distinct value only once, and CSV files are read without keeping a parsed copy of the whole file in memory.
