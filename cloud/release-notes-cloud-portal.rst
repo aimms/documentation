@@ -5,6 +5,21 @@ aimms Cloud Portal Updates
    :description: What changed in the aimms Cloud Portal in each release: new pages, improvements and fixes for apps, sessions, tasks and user management.
    :keywords: aimms Cloud Portal, release notes, portal updates, improvements, bug fixes, changelog
 
+Portal 27.1.2.0 (December 11, 2026)
+-----------------------------------
+
+**Improvements**
+
+- **Group members load reliably for large groups**: The group page now loads its member list in pages from the server instead of all at once. Groups with many members, and environments with thousands of users, now open quickly instead of failing with an error.
+- Faster member search on the group page. Searching for a member on the group page now searches on the server, so results stay quick in large groups.
+
+**Resolved Issues**
+
+- User API Keys whose name contains a forward slash (``/``), for example ``CI/CD Pipeline``,
+  can now be deleted from the User API Keys page and through the API. Previously, deleting
+  such a key failed with the message "Unknown error. Please refresh the page." and the key
+  stayed active until it expired.
+
 Portal 27.1.1.3 (December 4, 2026)
 ----------------------------------
 
