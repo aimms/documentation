@@ -17,6 +17,31 @@ AIMMS 27.1
 
 
 
+AIMMS 27.1.3 Release (December 22, 2026 - build 27.1.3.18).
+------------------------------------------------------------------------------------------
+
+Download `here <https://www.aimms.com/support/downloads/#aimms-dev-download>`__.
+
+AIMMS Improvements
++++++++++++++++++++++++++
+
+-  The new CPLEX 22.1 option MIP_free_solve_data can be used to free the memory of the MIP search before AIMMS solves the postsolve LP. Note that a next solve of the same GMP then starts a new search.
+
+Resolved AIMMS Issues
++++++++++++++++++++++++++
+
+-  When the AIMMS IDE runs in the background, for instance while a WebUI in the browser has focus, Windows could throttle the AIMMS process depending on the Windows power mode. Solves and other computations started from the WebUI then took considerably longer than when started from the IDE in the foreground. AIMMS now opts out of this power throttling by default. The new AIMMS Tuning option 'Disable power throttling' (default on) can be switched off to let Windows decide again. Note that in the Windows power mode 'Best power efficiency', Windows still favors the application in the foreground, so this power mode is not recommended for computers that perform heavy computations.
+-  Since aimms 26.6.1 the function SubString counted a negative position from the end of the string also when the other position was positive, which changed the result of existing calls such as SubString(myString, 0, -1). The new option 'substring_mixed_sign_compatibility' controls such calls: with the default 'unsupported_with_warning' the behaviour from before aimms 26.6.1 is restored and a warning is issued when this gives a different result than aimms 26.6.1, with 'silently_unsupported' it is restored without a warning, and with 'supported' each negative position counts from the end of the string, as in aimms 26.6.1.
+-  The default of the GUROBI option Log to Console is now 'Yes', so the GUROBI log appears in the session log on AIMMS Cloud.
+-  Making model edit changes in a runtime library could mark the application dirty, resulting in an unnecessary "do you want to save?" dialog box.
+-  The function SetLoggerLevel to change the level of a logger did not work for some loggers.
+
+--------------
+
+
+
+
+
 AIMMS 27.1.2 Release (December 03, 2026 - build 27.1.2.1).
 ------------------------------------------------------------------------------------------
 
