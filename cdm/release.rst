@@ -11,6 +11,10 @@ Versions with the same major and minor release number use the same protocol betw
 
 New Features and Bug Fixes
 --------------------------
+27.1.2.1 [22-12-2026]
+	- Fixed a performance regression, introduced in version 26.4.1.1, for CDM databases stored in SQLite. Checking out data for identifiers with many indices could take extremely long. Other databases were not affected.
+	- Updated SQLite to version 3.55.0.
+
 27.1.1.1 [03-12-2026]
 	- Released with the aimms 27.1 version number, for the aimms 27.1 release.
 	- Updated third-party libraries to versions with security fixes.
