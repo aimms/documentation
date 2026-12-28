@@ -20,6 +20,7 @@ The aimms Cloud Portal provides a modern, intuitive interface for managing your 
    portal-sensai
    ai-skills
    ai-memories
+   ai-knowledge
    newportal-usersettings
    newportal-user-api-keys
    newportal-users
@@ -53,3 +54,4 @@ As an administrator of the aimms Cloud Platform, you have access to all pages li
 * :doc:`newportal-configuration`
 * :doc:`security-events` (account administrators only)
 * :doc:`sign-ins` (account administrators only)
+* :doc:`ai-knowledge` (account administrators only)
